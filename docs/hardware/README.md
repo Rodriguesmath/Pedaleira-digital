@@ -15,6 +15,10 @@ O CS4272 disponível é o CI TSSOP-28 em adaptador passivo, sem componentes auxi
 
 KiCad: 0 violações no ERC da entrega; conectividade comparada pino a pino com o modelo. A simulação ngspice é linear, não valida saturação/ruído/partida nem substitui ensaio. Permanecem cinco bloqueadores de firmware, documentados sem alterar seu código: AF, prazo de reset, ATAPI, formato ADC e SAI/clocks/DMA.
 
+## PCB do MVP Rev. A
+
+PCB de 2 faces para fresagem na CNC Bungard CCD, gerada do modelo MVP Rev. A: [documentação, premissas e scripts](mvp_revA/pcb/README.md); arquivos de fabricação em `output/MVP_REVA/pcb/`.
+
 ## Reprodução
 
 Com Python e reportlab: `python docs/hardware/rev4_8/build_rev4_8.py`. Com KiCad 10: executar `export_kicad.py` e depois ERC/export de netlist, conforme README da entrega. A fonte elétrica canônica é o JSON, não os scripts anteriores. Não há projeto de PCB ou liberação de footprints para fabricação.
