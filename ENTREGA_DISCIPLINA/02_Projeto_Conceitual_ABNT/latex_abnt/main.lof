@@ -15,4 +15,4 @@
 \contentsline {figure}{\numberline {13}{\ignorespaces Simulação DSP C++17: curva \texttt {SoftLimit}, espectro FFT do \textit {Overdrive} e resposta do EQ 3 bandas.}}{27}{figure.5.13}%
 \contentsline {figure}{\numberline {14}{\ignorespaces Simulação DSP C++17: comparação entre chaveamento abrupto e \textit {crossfade} de potência constante.}}{27}{figure.5.14}%
 \contentsline {figure}{\numberline {15}{\ignorespaces Simulação de sinais: resposta temporal do \texttt {DspDelay} e cadeia completa dos três efeitos mapeados.}}{28}{figure.5.15}%
-\contentsline {figure}{\numberline {16}{\ignorespaces Estratégia incremental de prototipagem em três ciclos (V0, V1 e V2).}}{30}{figure.6.16}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Estratégia de desenvolvimento em três ciclos das etapas obrigatórias (E1, E2 e E3).}}{30}{figure.6.16}%
