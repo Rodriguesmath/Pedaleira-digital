@@ -6,14 +6,14 @@
 \contentsline {table}{\numberline {4}{\ignorespaces Requisitos Funcionais (RF01 a RF07) do sistema \texttt {PED-DIGITAL}.}}{12}{table.2.4}%
 \contentsline {table}{\numberline {5}{\ignorespaces Requisitos Não Funcionais (RNF01 a RNF06) do sistema \texttt {PED-DIGITAL}.}}{13}{table.2.5}%
 \contentsline {table}{\numberline {6}{\ignorespaces Divisão do projeto em subsistemas e responsáveis.}}{16}{table.3.6}%
-\contentsline {table}{\numberline {7}{\ignorespaces Resumo da lista de materiais (BOM consolidada, 183 itens).}}{17}{table.3.7}%
+\contentsline {table}{\numberline {7}{\ignorespaces Resumo da lista de materiais (BOM consolidada do protótipo, 92 itens).}}{17}{table.3.7}%
 \contentsline {table}{\numberline {8}{\ignorespaces Parâmetros principais extraídos dos datasheets oficiais.}}{17}{table.3.8}%
 \contentsline {table}{\numberline {9}{\ignorespaces Tecnologias e ferramentas de software empregadas.}}{18}{table.3.9}%
 \contentsline {table}{\numberline {10}{\ignorespaces Mapeamento geométrico dos controles e conectores no gabinete 3D.}}{19}{table.4.10}%
 \contentsline {table}{\numberline {11}{\ignorespaces Resumo das simulações elétricas (SPICE) e funcionais (DSP) do protótipo.}}{23}{table.5.11}%
-\contentsline {table}{\numberline {12}{\ignorespaces Orçamento inicial estimado da pedaleira digital.}}{29}{table.6.12}%
-\contentsline {table}{\numberline {13}{\ignorespaces Planejamento e cronograma de desenvolvimento (12 semanas).}}{30}{table.6.13}%
-\contentsline {table}{\numberline {14}{\ignorespaces Plano inicial de testes experimentais em bancada.}}{31}{table.6.14}%
-\contentsline {table}{\numberline {15}{\ignorespaces Matriz de riscos técnicos e estratégias de mitigação.}}{31}{table.6.15}%
-\contentsline {table}{\numberline {16}{\ignorespaces Organização da equipe e subsistemas associados.}}{32}{table.6.16}%
-\contentsline {table}{\numberline {17}{\ignorespaces Checklist de conformidade com o Roteiro de Entrega IFPB (\S 32).}}{33}{table.6.17}%
+\contentsline {table}{\numberline {12}{\ignorespaces Organização da equipe e alocação de subsistemas.}}{29}{table.6.12}%
+\contentsline {table}{\numberline {13}{\ignorespaces Cronograma das etapas obrigatórias da disciplina.}}{29}{table.6.13}%
+\contentsline {table}{\numberline {14}{\ignorespaces Orçamento unitário estimado de referência da pedaleira digital.}}{30}{table.6.14}%
+\contentsline {table}{\numberline {15}{\ignorespaces Plano de verificação por simulação e revisão de CAD (etapas obrigatórias).}}{31}{table.6.15}%
+\contentsline {table}{\numberline {16}{\ignorespaces Matriz de riscos técnicos e estratégias de mitigação.}}{31}{table.6.16}%
+\contentsline {table}{\numberline {17}{\ignorespaces Checklist de conformidade com o Roteiro de Entrega IFPB (\S 32).}}{32}{table.6.17}%

@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex main"] 1796352588.84636 "main.aux" "main.bbl" "main" 1796352662.67077 0
+["bibtex main"] 1796353392.3187 "main.aux" "main.bbl" "main" 1796353395.13308 0
   "./referencias.bib" 1796346331.37098 2347 01ceeb3b1411f11710e1a81de8799693 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bib/abntex2/abntex2-options.bib" 1357081713 5396 4eb260dac60f150ae608d45252853090 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/abntex2/abntex2-alf.bst" 1543183680 60064 0819ac8568f9a482510a46e3a8a6f605 ""
-  "main.aux" 1796352662.30702 38068 b4d2a2d2c0007e28731f82d6fb59968d "pdflatex"
+  "main.aux" 1796353394.77073 37237 c844a769356047bfa186dcc041b97407 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796352659.91584 "main.tex" "main.pdf" "main" 1796352662.671 0
+["pdflatex"] 1796353392.37462 "main.tex" "main.pdf" "main" 1796353395.13333 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1254269338 2375 baa924870cfb487815765f9094cf3728 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1202520719 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc" 1202520719 2840 216e6e45ad352e2456e1149f28885bee ""
@@ -86,6 +86,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri12.pfb" 1255129361 109265 32320cb6133d4d76bf83e27b5eb4009b ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri9.pfb" 1255129361 109598 cb570392cb143ca78182169795feed7a ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy10.pfb" 1254269338 27863 09ce3735688ffde955e72da27c95b61a ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy8.pfb" 1254269338 27802 5c876bb2c4040caaf035d60bd74a86bd ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy9.pfb" 1254269338 27835 16c2fa83351d4ef8cf5aebfab8a44bc1 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtk10.pfb" 1255129361 117319 7f8361f845845ce6d5b36cbd9f9cf377 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb" 1255129361 113227 1010e11451afc2822c95dae77c390042 ""
@@ -277,12 +278,12 @@
   "figuras/sim6_dsp_crossfade_antipop.png" 1796346331.35998 344611 c307373b1e65e6100ad6f82d6a3089a5 ""
   "figuras/sim6_dsp_delay_cadeia.png" 1796352330.88532 77369 7d7ca21588002b06d30fa19a1d1f9890 ""
   "figuras/sim7_buffer_hiz.png" 1796352299.17263 52826 95cf21a42de32f40590b4a1a86b2d29a ""
-  "main.aux" 1796352662.30702 38068 b4d2a2d2c0007e28731f82d6fb59968d "pdflatex"
-  "main.bbl" 1796352588.89275 2192 c71f259792d231b90fa4e11d14b90724 "bibtex main"
-  "main.lof" 1796352662.32102 2795 83124b0fa590868ddd1964a404a0f419 "pdflatex"
-  "main.lot" 1796352662.32102 2234 24b6e69ec56ce64090f151200b20b023 "pdflatex"
-  "main.tex" 1796352640.28424 63413 797080253484b9246f94cb39ce6842ec ""
-  "main.toc" 1796352662.32102 4252 93bfb602fbddcaa4108735b3223b23a1 "pdflatex"
+  "main.aux" 1796353394.77073 37237 c844a769356047bfa186dcc041b97407 "pdflatex"
+  "main.bbl" 1796353392.36775 2192 c71f259792d231b90fa4e11d14b90724 "bibtex main"
+  "main.lof" 1796353394.78373 2811 405f385224a1257fd1748c4664a4a018 "pdflatex"
+  "main.lot" 1796353394.78373 2290 32be458b70db6241b42786bc75af6abe "pdflatex"
+  "main.tex" 1796353359.10409 62291 6ea0ab3880267f61e44edec7a8153e17 ""
+  "main.toc" 1796353394.78373 3987 96ddc70cfdfd4c1e9f75382825212164 "pdflatex"
   (generated)
   "main.aux"
   "main.fls"
