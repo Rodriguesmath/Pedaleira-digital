@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:21
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1594,15 +1594,15 @@ has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.471 \chapter
-              {Simulações Elétricas (SPICE) e Funcionais (DSP)} <./figuras/p
-cb_mvp_reva_3d_top.png>] [24
+              {Verificação por Simulação Elétrica e de Sinais} <./figuras/
+pcb_mvp_reva_3d_top.png>] [24
 pdfTeX warning (ext4): destination with the same identifier (name{figure.4.8}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.471 \chapter
-              {Simulações Elétricas (SPICE) e Funcionais (DSP)} <./figuras/p
-cb_mvp_reva_3d_bottom.png>]
+              {Verificação por Simulação Elétrica e de Sinais} <./figuras/
+pcb_mvp_reva_3d_bottom.png>]
 Cap\'{\i }tulo 5.
 [25
 
@@ -1677,43 +1677,43 @@ has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.526 \chapter
-              {Gestão, Planejamento, Testes e Riscos} <./figuras/sim1_sequenci
-amento_partida.png (PNG copy)>] [27
+              {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
+uras/sim1_sequenciamento_partida.png (PNG copy)>] [27
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.10})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.526 \chapter
-              {Gestão, Planejamento, Testes e Riscos}
+              {Planejamento, Metodologia de Testes e Análise de Riscos}
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.11})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.526 \chapter
-              {Gestão, Planejamento, Testes e Riscos} <./figuras/sim2_clamp_at
-ivo_adc.png (PNG copy)> <./figuras/sim3_mute_antipop_plugpull.png (PNG copy)>]
-[28
+              {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
+uras/sim2_clamp_ativo_adc.png (PNG copy)> <./figuras/sim3_mute_antipop_plugpull
+.png (PNG copy)>] [28
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.12})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.526 \chapter
-              {Gestão, Planejamento, Testes e Riscos}
+              {Planejamento, Metodologia de Testes e Análise de Riscos}
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.13})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.526 \chapter
-              {Gestão, Planejamento, Testes e Riscos} <./figuras/sim4_bode_cad
-eia_analogica.png (PNG copy)> <./figuras/sim5_dsp_overdrive_eq.png (PNG copy)>]
-[29
+              {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
+uras/sim4_bode_cadeia_analogica.png (PNG copy)> <./figuras/sim5_dsp_overdrive_e
+q.png (PNG copy)>] [29
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.14})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.526 \chapter
-              {Gestão, Planejamento, Testes e Riscos} <./figuras/sim6_dsp_cros
-sfade_antipop.png (PNG copy)>]
+              {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
+uras/sim6_dsp_crossfade_antipop.png (PNG copy)>]
 Cap\'{\i }tulo 6.
 
 Overfull \hbox (3.3408pt too wide) in paragraph at lines 552--552
@@ -2080,8 +2080,8 @@ L3 programming layer <2020/03/25>
  ) 
 Here is how much of TeX's memory you used:
  31710 strings out of 466912
- 581902 string characters out of 5401877
- 1071731 words of memory out of 5000000
+ 581904 string characters out of 5401877
+ 1072823 words of memory out of 5000000
  60210 multiletter control sequences out of 15000+600000
  762089 words of font info for 283 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -2114,7 +2114,7 @@ fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type
 m/lmtt8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt9.pfb
 ></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10
 .pfb>
-Output written on main.pdf (48 pages, 3573879 bytes).
+Output written on main.pdf (48 pages, 3572415 bytes).
 PDF statistics:
  997 PDF objects out of 1000 (max. 8388607)
  773 compressed objects within 8 object streams

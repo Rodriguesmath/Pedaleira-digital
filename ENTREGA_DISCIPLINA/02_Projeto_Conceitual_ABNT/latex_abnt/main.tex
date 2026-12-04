@@ -102,7 +102,7 @@ Este relatório apresenta a especificação técnica, o projeto conceitual tridi
 \textual
 
 % ------------------------------------------------------------------------------
-\chapter{Introdução e Definição do Projeto}
+\chapter{Introdução}
 % ------------------------------------------------------------------------------
 
 \section{Apresentação e Objetivo do Documento}
@@ -185,7 +185,7 @@ A Tabela~\ref{tab:publico} apresenta os perfis de usuários contemplados.
 \end{enumerate}
 
 % ------------------------------------------------------------------------------
-\chapter{Especificação de Requisitos e Escopo}
+\chapter{Requisitos e Escopo do Sistema}
 % ------------------------------------------------------------------------------
 
 \section{Requisitos Funcionais (RF)}
@@ -246,7 +246,7 @@ A Tabela~\ref{tab:rnf} define os requisitos não funcionais e suas métricas.
 \end{itemize}
 
 % ------------------------------------------------------------------------------
-\chapter{Arquitetura do Sistema e Hardware}
+\chapter{Arquitetura Eletroeletrônica e Computacional}
 % ------------------------------------------------------------------------------
 
 \section{Diagrama Conceitual}
@@ -421,7 +421,7 @@ O sistema coordena dois fluxos principais sobre uma alimentação segmentada:
 \end{enumerate}
 
 % ------------------------------------------------------------------------------
-\chapter{Projeto Conceitual 3D do Gabinete}
+\chapter{Projeto Mecânico e de Circuito Impresso}
 % ------------------------------------------------------------------------------
 
 \section{Especificação Mecânica e Modelagem Paramétrica}
@@ -468,7 +468,7 @@ Em evolução à montagem inicial em placa perfurada, foi projetada a placa de c
   \includegraphics[width=0.84\textwidth]{figuras/pcb_mvp_reva_3d_bottom.png}
   \fonte{Elaborado pelos autores (2026).}\end{figure}
 
-\chapter{Simulações Elétricas (SPICE) e Funcionais (DSP)}
+\chapter{Verificação por Simulação Elétrica e de Sinais}
 
 \section{Síntese das Simulações Realizadas}
 Antes da montagem física, a infraestrutura elétrica de suporte foi validada em 33 cenários SPICE (\texttt{ngspice}) e os algoritmos DSP foram simulados em C++17 a $f_s = 48\text{ kHz}$ (Tabela~\ref{tab:resumo_sim}).
@@ -523,7 +523,7 @@ Os módulos da biblioteca DSP foram validados em C++17 nativo a 48~kHz sem aloca
   \includegraphics[width=0.88\textwidth]{figuras/sim6_dsp_crossfade_antipop.png}
   \fonte{Elaborado pelos autores (2026).}\end{figure}
 
-\chapter{Gestão, Planejamento, Testes e Riscos}
+\chapter{Planejamento, Metodologia de Testes e Análise de Riscos}
 
 \section{Orçamento Inicial}
 A Tabela~\ref{tab:orcamento} estima o custo unitário integral (\textbf{R\$~518,50}) e o custo incremental a adquirir (\textbf{R\$~237,00}).
@@ -727,7 +727,7 @@ A Tabela~\ref{tab:checklist} verifica os 23 critérios da Seção 32 do Roteiro 
 \begin{anexosenv}
 \partanexos
 
-\chapter{Esquemático Elétrico Completo (10 Folhas KiCad)}
+\chapter{Diagramas Esquemáticos do Circuito Eletrônico}
 Este anexo reúne as 10 folhas esquemáticas geradas no KiCad 10 com zero violações ERC. O conjunto inclui alimentação e supervisão, estágio analógico de entrada com clamp ativo do ADC, codec \texttt{CS4272}, saída com relé \textit{anti-pop}, \texttt{STM32H723VG}, isolador UART \texttt{ISO7721DR}, módulo \texttt{ESP32}, chaves físicas e pontos de teste.
 
 \includepdf[pages=-,pagecommand={\thispagestyle{abntheadings}}]{figuras/pedaleira_digital_rev4_10_esquematico.pdf}
