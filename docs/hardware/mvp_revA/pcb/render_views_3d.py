@@ -57,7 +57,7 @@ def new_canvas(title: str, subtitle: str) -> tuple[Image.Image, ImageDraw.ImageD
     draw.rectangle([0, H - 34, W, H], fill=(226, 232, 240))
     draw.text(
         (28, H - 24),
-        "PROJETO CONCEITUAL 3D | PEDALEIRA DIGITAL IFPB - CAMPUS CAMPINA GRANDE (MVP REV. A) | UNIDADES: mm",
+        "PROJETO CONCEITUAL 3D | PEDALEIRA DIGITAL IFPB - CAMPUS CAMPINA GRANDE (PROTOTIPO) | UNIDADES: mm",
         fill=SLATE,
         font=FONT_SM,
     )
@@ -239,8 +239,8 @@ def make_vista1(montada: np.ndarray) -> None:
 
 def make_vista2(explodida: np.ndarray) -> None:
     img, draw = new_canvas(
-        "VISTA 2: VISTA EXPLODIDA INTERNA (ARQUITETURA DE HARDWARE MVP REV. A)",
-        "Montagem em Camadas: Base 3D -> PCB MVP Rev. A (145 x 95 mm) + Modulos -> Tampa 3D",
+        "VISTA 2: VISTA EXPLODIDA INTERNA (ARQUITETURA DE HARDWARE DO PROTOTIPO)",
+        "Montagem em Camadas: Base 3D -> PCB do Prototipo (145 x 95 mm) + Modulos -> Tampa 3D",
     )
     colors = classify_color(explodida, is_exploded=True)
     render_mesh_zbuffer(img, explodida, colors, cx_px=800, cy_px=750, scale=3.9, az=-36.0, el=24.0)
@@ -253,7 +253,7 @@ def make_vista2(explodida: np.ndarray) -> None:
     callout(draw, "WEACT STM32H723VG (DSP + USB-C)", proj_pt(0, 18, 77), (1130, 305), NAVY)
     callout(draw, "ESP32 DEVKIT V1 (MQTT + USB-C)", proj_pt(45, 27, 77), (1130, 385), DARK)
     callout(draw, "ADAPTADOR CS4272 (CODEC I2S 24-BIT)", proj_pt(0, -28, 72), (430, 440), (107, 33, 168), align_right=True)
-    callout(draw, "PCB MVP REV. A (145 x 95 mm, 2 FACES)", proj_pt(-55, -35, 66), (1130, 540), (22, 101, 52))
+    callout(draw, "PCB DO PROTOTIPO (145 x 95 mm, 2 FACES)", proj_pt(-55, -35, 66), (1130, 540), (22, 101, 52))
     callout(draw, "BASE 3D (STANDOFFS M3 + J1 12V + USB-C)", proj_pt(45, -55, 20), (1130, 740), SLATE)
 
     for p in (DIR_3D / "Vista_02_Explodida_Interna.png", DIR_FIG / "render2_vista_explodida_interna.png"):
@@ -262,7 +262,7 @@ def make_vista2(explodida: np.ndarray) -> None:
 
 def make_vista3() -> None:
     img, draw = new_canvas(
-        "VISTA 3: PAINEL SUPERIOR (FURACAO E LEGENDA - MVP REV. A)",
+        "VISTA 3: PAINEL SUPERIOR (FURACAO E LEGENDA - PROTOTIPO)",
         "Vista Ortografica Superior | 4x Chaves MTS-102 (D = 6.5 mm), 4x LEDs (D = 5.2 mm), Passo 38.0 mm",
     )
     cx, cy, s = 800, 520, 5.8
@@ -275,7 +275,7 @@ def make_vista3() -> None:
         draw.ellipse([px - 10, py - 10, px + 10, py + 10], fill=(203, 213, 225), outline=DARK, width=2)
 
     draw.rectangle([cx - 65 * s, cy - 42 * s, cx + 65 * s, cy - 26 * s], fill=HDR_BG, outline=(148, 163, 184), width=2)
-    lbl = "PEDALEIRA DIGITAL - IFPB CAMPINA GRANDE (MVP REV. A)"
+    lbl = "PEDALEIRA DIGITAL - IFPB CAMPINA GRANDE (PROTOTIPO)"
     tw = draw.textlength(lbl, font=FONT_LBL)
     draw.text((cx - tw / 2, cy - 34 * s - 8), lbl, fill=(248, 250, 252), font=FONT_LBL)
 
@@ -351,8 +351,8 @@ def make_vista4() -> None:
 
 
 def main() -> None:
-    montada = read_stl(DIR_3D / "Montagem_3D_Case_e_PCB_MVP_RevA.stl")
-    explodida = read_stl(DIR_3D / "Vista_Explodida_3D_Case_e_PCB_MVP_RevA.stl")
+    montada = read_stl(DIR_3D / "Montagem_3D_Case_e_PCB_Prototipo.stl")
+    explodida = read_stl(DIR_3D / "Vista_Explodida_3D_Case_e_PCB_Prototipo.stl")
     make_vista1(montada)
     make_vista2(explodida)
     make_vista3()
