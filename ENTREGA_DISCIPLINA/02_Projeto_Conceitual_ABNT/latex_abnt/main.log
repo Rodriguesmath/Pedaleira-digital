@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:23
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1375,9 +1375,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{table.1.1}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.134 A
-        arquitetura aceita $N$ efeitos e $N$ chaves físicas configuráveis ...
-]
+l.133 
+      ]
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <5> on input line 157.
 Package babel Info: 'brazil' activates 'portuges' shorthands.
@@ -2081,7 +2080,7 @@ L3 programming layer <2020/03/25>
 Here is how much of TeX's memory you used:
  31710 strings out of 466912
  581904 string characters out of 5401877
- 1072823 words of memory out of 5000000
+ 1071814 words of memory out of 5000000
  60210 multiletter control sequences out of 15000+600000
  762089 words of font info for 283 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -2114,7 +2113,7 @@ fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type
 m/lmtt8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt9.pfb
 ></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10
 .pfb>
-Output written on main.pdf (48 pages, 3572415 bytes).
+Output written on main.pdf (48 pages, 3572435 bytes).
 PDF statistics:
  997 PDF objects out of 1000 (max. 8388607)
  773 compressed objects within 8 object streams

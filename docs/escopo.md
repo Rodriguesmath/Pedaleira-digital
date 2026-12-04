@@ -17,7 +17,7 @@ Documento formal de definição de Escopo, Arquitetura Preliminar e Estratégia 
 | :--- | :--- |
 | **Nome do Projeto** | Pedaleira Digital de Efeitos para Instrumentos Musicais |
 | **Sigla / Identificador** | `PED-DIGITAL` |
-| **Curso / Turma** | Engenharia Elétrica / Engenharia de Computação — IFPB |
+| **Curso / Turma** | Bacharelado em Engenharia de Computação — IFPB (Campus Campina Grande) |
 | **Disciplina** | Técnicas de Prototipagem |
 | **Equipe de Desenvolvimento** | Arthur Ramalho, Isabelle Lavínia, João Paulo, Rodrigues Matheus |
 | **Data da Versão** | Outubro de 2026 |
