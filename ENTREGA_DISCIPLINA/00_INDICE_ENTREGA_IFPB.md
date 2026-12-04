@@ -10,11 +10,11 @@
 ## Estrutura dos Entregáveis Obrigatórios
 
 1. **Documento de Requisitos (Obrigatório)**
-   - [`01_Documento_Requisitos_IFPB.pdf`](01_Documento_Requisitos_IFPB.pdf) (versões editáveis: [`01_Documento_Requisitos_IFPB.md`](01_Documento_Requisitos_IFPB.md), [`01_Documento_Requisitos_IFPB.html`](01_Documento_Requisitos_IFPB.html))
+   - [`01_Documento_Requisitos/01_Documento_Requisitos_IFPB.pdf`](01_Documento_Requisitos/01_Documento_Requisitos_IFPB.pdf) (versões editáveis: [`01_Documento_Requisitos_IFPB.md`](01_Documento_Requisitos/01_Documento_Requisitos_IFPB.md), [`01_Documento_Requisitos_IFPB.html`](01_Documento_Requisitos/01_Documento_Requisitos_IFPB.html))
 
 2. **Projeto Conceitual Completo em Padrão ABNT (Obrigatório)**
-   - [`02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf`](02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf)
-   - [`02_Projeto_Conceitual_ABNT_Overleaf.zip`](02_Projeto_Conceitual_ABNT_Overleaf.zip) (fonte LaTeX `abnTeX2` atualizado com a seção e imagens 3D da PCB MVP Rev. A)
+   - [`02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf`](02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf)
+   - [`02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Overleaf.zip`](02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Overleaf.zip) (fonte LaTeX `abnTeX2` em `02_Projeto_Conceitual_ABNT/latex_abnt/` atualizado com a seção e imagens 3D da PCB MVP Rev. A)
 
 3. **Esquemáticos Elétricos (Obrigatório)**
    - [`03_Esquematicos_Eletricos/Esquematico_Eletrico_Pedaleira_Digital_Rev4_10.pdf`](03_Esquematicos_Eletricos/Esquematico_Eletrico_Pedaleira_Digital_Rev4_10.pdf) (10 folhas KiCad, 0 violações ERC)
