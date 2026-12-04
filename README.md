@@ -58,8 +58,8 @@ flowchart LR
 ## Documentação do Projeto
 
 - **Pacote Formal de Entrega (IFPB)**: [`ENTREGA_DISCIPLINA/00_INDICE_ENTREGA_IFPB.md`](ENTREGA_DISCIPLINA/00_INDICE_ENTREGA_IFPB.md)
-  - Documento de Requisitos: [`ENTREGA_DISCIPLINA/01_Documento_Requisitos_IFPB.pdf`](ENTREGA_DISCIPLINA/01_Documento_Requisitos_IFPB.pdf)
-  - Projeto Conceitual ABNT: [`ENTREGA_DISCIPLINA/02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf`](ENTREGA_DISCIPLINA/02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf)
+  - Documento de Requisitos: [`ENTREGA_DISCIPLINA/01_Documento_Requisitos/`](ENTREGA_DISCIPLINA/01_Documento_Requisitos/)
+  - Projeto Conceitual ABNT: [`ENTREGA_DISCIPLINA/02_Projeto_Conceitual_ABNT/`](ENTREGA_DISCIPLINA/02_Projeto_Conceitual_ABNT/)
   - Esquemáticos Elétricos: [`ENTREGA_DISCIPLINA/03_Esquematicos_Eletricos/`](ENTREGA_DISCIPLINA/03_Esquematicos_Eletricos/)
   - Modelo 3D do Gabinete e PCB: [`ENTREGA_DISCIPLINA/04_Modelo_3D_Gabinete_e_PCB/`](ENTREGA_DISCIPLINA/04_Modelo_3D_Gabinete_e_PCB/)
   - Simulações Elétricas (SPICE) e DSP: [`ENTREGA_DISCIPLINA/05_Simulacoes_Eletricas_e_DSP/`](ENTREGA_DISCIPLINA/05_Simulacoes_Eletricas_e_DSP/)
