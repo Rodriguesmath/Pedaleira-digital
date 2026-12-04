@@ -1,10 +1,18 @@
-\documentclass[12pt,openright,oneside,a4paper,brazil]{abntex2}
+\documentclass[12pt,openany,oneside,a4paper,brazil]{abntex2}
 \usepackage{lmodern}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{indentfirst,microtype,color,graphicx,amsmath,amssymb,array,booktabs,tabularx,float,pdfpages,tikz}
+\usepackage{indentfirst,microtype,color,graphicx,amsmath,amssymb,array,booktabs,tabularx,float,pdfpages,tikz,etoolbox}
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage[alf]{abntex2cite}
+
+% Margens oficiais ABNT / Manual IFPB (3 cm sup/esq, 2 cm inf/dir)
+\setlrmarginsandblock{3cm}{2cm}{*}
+\setulmarginsandblock{3cm}{2cm}{*}
+\checkandfixthelayout
+
+% Garante que todo capitulo inicie no topo de uma nova pagina
+\pretocmd{\chapter}{\clearpage}{}{}
 
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
@@ -16,13 +24,13 @@
 
 \titulo{Pedaleira Digital de Efeitos Configuráveis para Instrumentos Musicais (\texttt{PED-DIGITAL}): Requisitos, Projeto Conceitual 3D, Simulações e Esquemáticos}
 \autor{Arthur Ramalho \\ Isabelle Lavínia \\ João Paulo \\ Rodrigues Matheus}
-\local{João Pessoa -- PB}
+\local{Campina Grande -- PB}
 \data{Novembro de 2026}
-\instituicao{Instituto Federal de Educação, Ciência e Tecnologia da Paraíba (IFPB)\par Cursos de Engenharia Elétrica e Engenharia de Computação\par Disciplina: Técnicas de Prototipagem -- Turma 2026.2}
+\instituicao{Instituto Federal de Educação, Ciência e Tecnologia da Paraíba (IFPB)\par Campus Campina Grande\par Cursos de Engenharia Elétrica e Engenharia de Computação\par Disciplina: Técnicas de Prototipagem -- Turma 2026.2}
 \tipotrabalho{Relatório Técnico de Engenharia}
-\preambulo{Documento de especificação técnica inicial (v1.2.0), projeto conceitual tridimensional, simulações elétricas/DSP e esquemáticos apresentado à disciplina de Técnicas de Prototipagem do IFPB.}
+\preambulo{Documento de especificação técnica inicial (v1.2.0), projeto conceitual tridimensional, simulações elétricas/DSP e esquemáticos apresentado à disciplina de Técnicas de Prototipagem do IFPB -- Campus Campina Grande.}
 \setlength{\parindent}{1.25cm}
-\setlength{\parskip}{0.2cm}
+\setlength{\parskip}{0pt}
 
 \begin{document}
 \selectlanguage{brazil}

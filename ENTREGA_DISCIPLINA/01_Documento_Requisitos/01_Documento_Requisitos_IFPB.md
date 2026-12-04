@@ -1,6 +1,6 @@
 # Documento de Requisitos e Especificação Inicial do Projeto — Pedaleira Digital (`PED-DIGITAL`)
 
-**Instituição:** Instituto Federal de Educação, Ciência e Tecnologia da Paraíba (IFPB)  
+**Instituição:** Instituto Federal de Educação, Ciência e Tecnologia da Paraíba (IFPB) — Campus Campina Grande  
 **Disciplina:** Técnicas de Prototipagem  
 **Curso / Turma:** Engenharia Elétrica / Engenharia de Computação — Turma 2026.2  
 **Projeto:** Pedaleira Digital de Efeitos para Instrumentos Musicais (`PED-DIGITAL`)  

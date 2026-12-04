@@ -606,7 +606,7 @@ def build_pedaleira_schematic():
 
     # Labels dos campos (cinza pequeno, acima do valor)
     b.add_text(tb_x + 10, tb_y + 8, "ORGANIZACAO", size="6pt", color="#94A3B8", weight="bold")
-    b.add_text(tb_x + 10, tb_y + 18, "IFPB - Campus Joao Pessoa", size="9pt", weight="bold", color="#1E3A8A")
+    b.add_text(tb_x + 10, tb_y + 18, "IFPB - Campus Campina Grande", size="9pt", weight="bold", color="#1E3A8A")
     b.add_text(tb_x + 10, tb_y + 34, "PROJETO", size="6pt", color="#94A3B8", weight="bold")
     b.add_text(tb_x + 10, tb_y + 42, "PEDALEIRA DIGITAL DE EFEITOS", size="8pt", weight="bold", color="#0F172A")
 
