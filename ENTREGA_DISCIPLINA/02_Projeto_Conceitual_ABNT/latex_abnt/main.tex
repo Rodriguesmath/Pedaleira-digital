@@ -267,10 +267,11 @@ O diagrama conceitual da Figura~\ref{fig:conceitual} mostra os blocos funcionais
   \centering
   \caption{Diagrama conceitual em blocos funcionais da pedaleira digital.}
   \label{fig:conceitual}
+  \resizebox{\textwidth}{!}{%
   \begin{tikzpicture}[
-    node distance=0.7cm and 0.8cm,
-    blk/.style={rectangle, draw=black, rounded corners=3pt, minimum height=1.0cm, text width=2.45cm, align=center, font=\scriptsize, fill=gray!8},
-    psu/.style={rectangle, draw=black, dashed, rounded corners=3pt, minimum height=0.85cm, text width=4.5cm, align=center, font=\scriptsize, fill=blue!5},
+    node distance=0.85cm and 0.75cm,
+    blk/.style={rectangle, draw=black, rounded corners=3pt, minimum height=1.05cm, text width=2.75cm, align=center, font=\scriptsize, fill=gray!8},
+    psu/.style={rectangle, draw=black, dashed, rounded corners=3pt, minimum height=0.85cm, text width=4.8cm, align=center, font=\scriptsize, fill=blue!5},
     arr/.style={-{Stealth[scale=0.9]}, thick},
     biarr/.style={{Stealth[scale=0.9]}-{Stealth[scale=0.9]}, thick},
     darr/.style={-{Stealth[scale=0.8]}, dashed, thick}
@@ -280,21 +281,24 @@ O diagrama conceitual da Figura~\ref{fig:conceitual} mostra os blocos funcionais
     \node[blk, right=of in] (adc) {Conversão A/D\\(24 bits / 48 kHz)};
     \node[blk, right=of adc] (dsp) {Núcleo DSP\\(Biblioteca de $N$ Efeitos)};
     \node[blk, below=0.95cm of dsp] (dac) {Reconstrução D/A\\e Filtragem};
-    \node[blk, left=of dac] (act) {Atuação e Mute\\(\textit{Fail-Safe Anti-Pop})};
+    \node[blk, left=of dac] (act) {Saída de Linha\\(\textit{Filtro RC + Anti-Pop})};
     \node[blk, left=of act] (amp) {Amplificador /\\Sistema de Som};
-    \node[blk, above=0.8cm of dsp] (uiin) {Chaves Físicas\\(\texttt{SW1..3} Efeitos, \texttt{SW4} Config)};
-    \node[blk, right=of uiin] (uiout) {Sinalização\\(LEDs \texttt{D2..D5})};
+    \node[blk, above=0.85cm of dsp] (uiin) {Chaves Físicas\\(\texttt{SW1..3} Efeitos, \texttt{SW4} Config)};
+    \node[blk, right=0.55cm of uiin] (uiout) {Sinalização\\(LEDs \texttt{D2..D5})};
     \node[blk, below=0.95cm of dac] (comm) {Ponte IoT Sem Fio\\(Protocolo MQTT)};
     \node[blk, left=of comm] (app) {Aplicação Web\\(Seleção e Parâmetros)};
-    \node[psu, above=0.8cm of in] (psu) {Alimentação Segmentada\\(12 V Analógico + USBs Digitais)};
+    \node[psu, above=0.85cm of in] (psu) {Alimentação Segmentada\\(12 V Analógico + USBs Digitais)};
+
     \draw[arr] (inst) -- (in) -- (adc) -- (dsp) -- (dac) -- (act) -- (amp);
-    \draw[arr] (uiin) -- (dsp) -- (uiout);
-    \draw[arr] (dsp) |- (comm);
+    \draw[arr] (uiin) -- (dsp);
+    \draw[arr] (dsp.north east) -- (uiout.south);
+    \draw[biarr] (dsp.east) -- ++(0.55,0) |- (comm.east);
     \draw[biarr] (comm) -- (app);
-    \draw[darr] (psu) -- (in);
-    \draw[darr] (psu) -| (adc);
-    \draw[darr] (psu.south west) |- (act.north west);
-  \end{tikzpicture}
+    \draw[darr] (psu.south) -- (in.north);
+    \draw[darr] (psu.east) -| (adc.north);
+    \draw[darr] ([xshift=1.78cm]psu.south) -- ++(0,-2.35) -| (act.north);
+  \end{tikzpicture}%
+  }
   \fonte{Elaborado pelos autores (2026).}
 \end{figure}
 
@@ -304,37 +308,49 @@ A Figura~\ref{fig:arquitetura} detalha os módulos digitais (\texttt{STM32H723VG
   \centering
   \caption{Arquitetura técnica preliminar da pedaleira \texttt{PED-DIGITAL}.}
   \label{fig:arquitetura}
+  \resizebox{\textwidth}{!}{%
   \begin{tikzpicture}[
-    node distance=0.55cm and 0.65cm,
-    mod/.style={rectangle, draw=black, rounded corners=2pt, minimum height=0.88cm, text width=2.85cm, align=center, font=\scriptsize, fill=white},
+    node distance=0.90cm and 1.15cm,
+    mod/.style={rectangle, draw=black, rounded corners=2pt, minimum height=1.05cm, text width=2.95cm, align=center, font=\scriptsize, fill=white},
+    psu/.style={rectangle, draw=black, dashed, rounded corners=2pt, minimum height=1.15cm, text width=2.95cm, align=center, font=\scriptsize, fill=blue!5},
     arr/.style={-{Stealth[scale=0.85]}, thick},
     biarr/.style={{Stealth[scale=0.85]}-{Stealth[scale=0.85]}, thick}
   ]
+    % Linha 2: Cadeia de Audio (4 colunas)
     \node[mod] (j2) {\textbf{J2} Jack P10 IN\\(Hi-Z $1\text{ M}\Omega$)};
     \node[mod, right=of j2] (u1a) {\textbf{U1A / U3} TL072\\Buffer + Dif. + Clamp};
     \node[mod, right=of u1a] (codec) {\textbf{U2 CS4272}\\Codec 24-bit / 48~kHz};
     \node[mod, right=of codec] (u1b) {\textbf{U1B TL072}\\Receptor + Filtro RC};
+
+    % Linha 1: Alimentacao e Referencias
+    \node[psu, above=0.90cm of u1a] (cw) {\textbf{J1 12V} $\rightarrow$ \textbf{U5 CW7805}\\Trilhos \texttt{+RAW} / \texttt{+5VA}};
+    \node[psu, above=0.90cm of codec] (sup) {\textbf{Referências / Reset}\\\texttt{VREF\_OP}, \texttt{ADC\_BIAS}, \texttt{/RST}};
+
+    % Linha 3: Controle Digital e Saida
     \node[mod, below=1.05cm of codec] (stm) {\textbf{WeAct STM32H723}\\Cortex-M7 @ 550~MHz};
     \node[mod, left=of stm] (sw) {\textbf{SW1..4 / D2..5}\\3 Efeitos + 1 Config};
-    \node[mod, below=0.95cm of stm] (iso) {\textbf{R\_UTX / R\_URX}\\UART 115200 bps};
-    \node[mod, right=of iso] (esp) {\textbf{ESP32 DevKit V1}\\Ponte Wi-Fi / MQTT};
+    \node[mod, below=1.05cm of u1b] (j3) {\textbf{Filtro RC Saída}\\Acoplamento / \textbf{J3}};
+
+    % Linha 4: Conectividade IoT (perfeitamente alinhada na horizontal)
+    \node[mod, below=1.05cm of stm] (esp) {\textbf{ESP32 DevKit V1}\\Ponte Wi-Fi / MQTT};
+    \node[mod, left=of esp] (iso) {\textbf{R\_UTX / R\_URX}\\UART 115200 bps};
     \node[mod, right=of esp] (broker) {\textbf{Broker MQTT}\\+ Aplicação Web};
-    \node[mod, below=1.05cm of u1b] (k1) {\textbf{Filtro RC Saída}\\Acoplamento / \textbf{J3}};
-    \node[mod, above=0.85cm of u1a] (cw) {\textbf{J1 12V} $\rightarrow$ \textbf{U5 CW7805}\\Trilho \texttt{+5VA}};
-    \node[mod, above=0.85cm of codec] (sup) {\textbf{U7/U8 TL431ACZ}\\Supervisão + \texttt{/RST}};
+
+    % Conexoes ortogonais sem cruzamentos
     \draw[arr] (j2) -- (u1a);
     \draw[arr] (u1a) -- node[above,font=\tiny]{\texttt{AINA+/-}} (codec);
     \draw[arr] (codec) -- node[above,font=\tiny]{\texttt{AOUTA+/-}} (u1b);
-    \draw[arr] (u1b) -- (k1);
+    \draw[arr] (u1b) -- (j3);
     \draw[biarr] (codec) -- node[right,font=\tiny]{\texttt{SAI1 DMA + I2C1}} (stm);
     \draw[biarr] (sw) -- node[above,font=\tiny]{GPIO} (stm);
-    \draw[biarr] (stm) -- node[right,font=\tiny]{\texttt{USART3} 115,2k} (iso);
+    \draw[biarr] (stm.south) -- ++(0,-0.40) -| node[pos=0.25,above,font=\tiny]{\texttt{USART3} 115,2k} (iso.north);
     \draw[biarr] (iso) -- node[above,font=\tiny]{\texttt{UART2}} (esp);
     \draw[biarr] (esp) -- node[above,font=\tiny]{Wi-Fi} (broker);
     \draw[arr] (cw) -- (sup);
-    \draw[arr] (sup) -- node[right,font=\tiny]{\texttt{VA\_OK, /RST}} (codec);
-    \draw[arr] (sup) -| (k1);
-  \end{tikzpicture}
+    \draw[arr] (cw) -- node[right,font=\tiny]{\texttt{+RAW/+5VA}} (u1a);
+    \draw[arr] (sup) -- node[right,font=\tiny]{\texttt{+5VA, /RST}} (codec);
+  \end{tikzpicture}%
+  }
   \fonte{Elaborado pelos autores (2026).}
 \end{figure}
 
