@@ -488,9 +488,10 @@ Antes da montagem física, o caminho analógico de áudio e os algoritmos DSP do
     1 & Figura~\ref{fig:sim2} & SPICE (\texttt{ngspice}) & Clamp ativo do ADC (\texttt{Q5..Q10}), cantos PVT (0--70\textdegree{}C) e THD. \\
     2 & Figura~\ref{fig:sim4} & SPICE (\texttt{ngspice}) & Resposta em frequência (Bode) e \textit{headroom} da cadeia \texttt{TL072}. \\
     3 & Figura~\ref{fig:sim_reg} & Analítico / Elétrico & Regulação \texttt{CW7805} (\texttt{+5VA}), degrau de $65\text{ mA}$ e referências \texttt{VREF\_OP}/\texttt{ADC\_BIAS}. \\
-    4 & Figura~\ref{fig:sim5} & DSP C++17 (48~kHz) & Curva \texttt{SoftLimit}, espectro FFT do \textit{Overdrive} e resposta do EQ 3 bandas. \\
-    5 & Figura~\ref{fig:sim6} & DSP C++17 (48~kHz) & Supressão de clique com \textit{crossfade} de potência constante ($\cos/\sin$) vs. corte abrupto. \\
-    6 & Figura~\ref{fig:sim_delay} & DSP (48~kHz) & Resposta temporal do \texttt{DspDelay} (120~ms, \textit{feedback} 0,55) e cadeia \textit{Overdrive}$\rightarrow$EQ$\rightarrow$\textit{Delay}. \\
+    4 & Figura~\ref{fig:sim_hiz} & Analítico / Elétrico & Casamento de impedância do buffer Hi-Z (\texttt{U1A}, $1\text{ M}\Omega$) com captador passivo de guitarra. \\
+    5 & Figura~\ref{fig:sim5} & DSP C++17 (48~kHz) & Curva \texttt{SoftLimit}, espectro FFT do \textit{Overdrive} e resposta do EQ 3 bandas. \\
+    6 & Figura~\ref{fig:sim6} & DSP C++17 (48~kHz) & Supressão de clique com \textit{crossfade} de potência constante ($\cos/\sin$) vs. corte abrupto. \\
+    7 & Figura~\ref{fig:sim_delay} & DSP (48~kHz) & Resposta temporal do \texttt{DspDelay} (120~ms, \textit{feedback} 0,55) e cadeia \textit{Overdrive}$\rightarrow$EQ$\rightarrow$\textit{Delay}. \\
     \bottomrule
   \end{tabularx}
   \fonte{Elaborado pelos autores (2026).}
@@ -502,6 +503,7 @@ Os ensaios em \texttt{ngspice} verificaram a resposta dos estágios analógicos 
   \item \textbf{Clamp Ativo do ADC (Figura~\ref{fig:sim2})}: O clamp compensado por $V_{be}$ mantém \texttt{AINA+/-} dentro de $[+0{,}30\text{ V}, +4{,}99\text{ V}]$ em 0--70\textdegree{}C, com $0{,}000\text{ mA}$ de retorno em \texttt{+5VA} e $\text{THD} = 0{,}00088\%$ a $0\text{ dBFS}$.
   \item \textbf{Resposta em Frequência e Headroom (Figura~\ref{fig:sim4})}: Resposta plana de 100~Hz a 10~kHz e excursão interna dentro de $[3{,}85\text{ V}, 6{,}65\text{ V}]$ com fonte a $10{,}5\text{ V}$ (margem de $3{,}85\text{ V}$).
   \item \textbf{Regulação Linear e Referências Analógicas (Figura~\ref{fig:sim_reg})}: Com entrada de $12{,}0\text{ V}$ via \texttt{D1} (\texttt{1N4007}), \texttt{+RAW} estabiliza em $11{,}25\text{ V}$ e o regulador \texttt{CW7805} mantém \texttt{+5VA} em $5{,}00\text{ V}$ com queda de apenas $1{,}95\text{ mV}$ no degrau de $65\text{ mA}$ do \texttt{CS4272}. Os divisores filtrados atingem \texttt{VREF\_OP} $= 5{,}625\text{ V}$ ($\tau = 517\text{ ms}$) e \texttt{ADC\_BIAS} $= 2{,}400\text{ V}$ ($\tau = 624\text{ ms}$).
+  \item \textbf{Casamento de Impedância Hi-Z com Captador Passivo (Figura~\ref{fig:sim_hiz})}: Modelando um captador passivo típico ($R_s = 6{,}5\text{ k}\Omega$, $L_s = 2{,}5\text{ H}$, $C_{\text{tot}} = 600\text{ pF}$), o buffer de entrada \texttt{U1A} (\texttt{TL072}, $Z_{\text{in}} = 1\text{ M}\Omega$) preserva o pico de ressonância natural em $\approx 4{,}1\text{ kHz}$ e a resposta plana até a faixa de brilho, evitando a atenuação de agudos superior a $6\text{ dB}$ observada sob carga de baixa impedância ($10\text{ k}\Omega$).
 \end{itemize}
 \begin{figure}[htbp]\centering\caption{Simulação SPICE: proteção ativa do ADC compensada por $V_{be}$ em cantos PVT e análise THD.}\label{fig:sim2}
   \includegraphics[width=0.88\textwidth]{figuras/sim2_clamp_ativo_adc.png}
@@ -511,6 +513,9 @@ Os ensaios em \texttt{ngspice} verificaram a resposta dos estágios analógicos 
   \fonte{Elaborado pelos autores (2026).}\end{figure}
 \begin{figure}[htbp]\centering\caption{Simulação elétrica: regulação linear \texttt{CW7805}, regulação de linha e estabilização de \texttt{VREF\_OP} e \texttt{ADC\_BIAS}.}\label{fig:sim_reg}
   \includegraphics[width=0.88\textwidth]{figuras/sim5_regulacao_referencias.png}
+  \fonte{Elaborado pelos autores (2026).}\end{figure}
+\begin{figure}[htbp]\centering\caption{Simulação elétrica: resposta em frequência de captador passivo de guitarra com buffer Hi-Z (\texttt{U1A TL072}, $1\text{ M}\Omega$) versus cargas de $100\text{ k}\Omega$ e $10\text{ k}\Omega$.}\label{fig:sim_hiz}
+  \includegraphics[width=0.88\textwidth]{figuras/sim7_buffer_hiz.png}
   \fonte{Elaborado pelos autores (2026).}\end{figure}
 
 \section{Validação Funcional dos Algoritmos DSP (C++17, $f_s = 48\text{ kHz}$)}
@@ -592,7 +597,7 @@ A prototipagem segue três ciclos incrementais (\textbf{V0, V1 e V2}), conforme 
     \node[cycle] (v0) {\textbf{Ciclo V0 -- Bancada Base}\\[2pt]
       $\bullet$ Qualificar \texttt{CW7805} e \texttt{12 V}\\
       $\bullet$ Loopback \texttt{SAI1 + CS4272}\\
-      $\bullet$ Validar \texttt{TL072}, Clamp e \texttt{K1}};
+      $\bullet$ Validar \texttt{TL072}, Clamp e Referências};
     \node[cycle, right=of v0] (v1) {\textbf{Ciclo V1 -- Integração}\\[2pt]
       $\bullet$ Biblioteca DSP + \textit{Crossfade}\\
       $\bullet$ 4 chaves \texttt{MTS-102} + LEDs\\
