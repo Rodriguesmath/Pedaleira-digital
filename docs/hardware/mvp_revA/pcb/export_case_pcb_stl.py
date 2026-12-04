@@ -14,7 +14,7 @@ import numpy as np
 from placement_mvp import BOARD, PLACE
 
 ROOT = Path(__file__).resolve().parents[4]
-CASE_STL = ROOT / "output" / "ENTREGA_DISCIPLINA" / "modelo_3d" / "pedaleira_gabinete_3d.stl"
+CASE_STL = ROOT / "output" / "ENTREGA_DISCIPLINA" / "04_Modelo_3D_Gabinete_e_PCB" / "Gabinete_3D_Pedaleira_Digital_Imprimivel.stl"
 OUT_DIR = ROOT / "output" / "MVP_REVA" / "pcb"
 
 PCB_Z0 = 11.0  # Topo dos standoffs M3 da base
