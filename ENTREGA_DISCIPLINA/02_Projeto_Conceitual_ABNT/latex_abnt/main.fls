@@ -556,6 +556,11 @@ INPUT ./figuras/sim4_bode_cadeia_analogica.png
 INPUT ./figuras/sim4_bode_cadeia_analogica.png
 INPUT ./figuras/sim4_bode_cadeia_analogica.png
 INPUT ./figuras/sim4_bode_cadeia_analogica.png
+INPUT ./figuras/sim5_regulacao_referencias.png
+INPUT ./figuras/sim5_regulacao_referencias.png
+INPUT ./figuras/sim5_regulacao_referencias.png
+INPUT ./figuras/sim5_regulacao_referencias.png
+INPUT ./figuras/sim5_regulacao_referencias.png
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmbx8.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmbx6.tfm
 INPUT ./figuras/sim5_dsp_overdrive_eq.png
@@ -568,6 +573,11 @@ INPUT ./figuras/sim6_dsp_crossfade_antipop.png
 INPUT ./figuras/sim6_dsp_crossfade_antipop.png
 INPUT ./figuras/sim6_dsp_crossfade_antipop.png
 INPUT ./figuras/sim6_dsp_crossfade_antipop.png
+INPUT ./figuras/sim6_dsp_delay_cadeia.png
+INPUT ./figuras/sim6_dsp_delay_cadeia.png
+INPUT ./figuras/sim6_dsp_delay_cadeia.png
+INPUT ./figuras/sim6_dsp_delay_cadeia.png
+INPUT ./figuras/sim6_dsp_delay_cadeia.png
 INPUT ./main.bbl
 INPUT ./main.bbl
 INPUT main.bbl

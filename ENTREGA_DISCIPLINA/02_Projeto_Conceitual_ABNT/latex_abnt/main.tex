@@ -487,8 +487,10 @@ Antes da montagem física, o caminho analógico de áudio e os algoritmos DSP do
     \midrule
     1 & Figura~\ref{fig:sim2} & SPICE (\texttt{ngspice}) & Clamp ativo do ADC (\texttt{Q5..Q10}), cantos PVT (0--70\textdegree{}C) e THD. \\
     2 & Figura~\ref{fig:sim4} & SPICE (\texttt{ngspice}) & Resposta em frequência (Bode) e \textit{headroom} da cadeia \texttt{TL072}. \\
-    3 & Figura~\ref{fig:sim5} & DSP C++17 (48~kHz) & Curva \texttt{SoftLimit}, espectro FFT do \textit{Overdrive} e resposta do EQ 3 bandas. \\
-    4 & Figura~\ref{fig:sim6} & DSP C++17 (48~kHz) & Supressão de clique com \textit{crossfade} de potência constante ($\cos/\sin$) vs. corte abrupto. \\
+    3 & Figura~\ref{fig:sim_reg} & Analítico / Elétrico & Regulação \texttt{CW7805} (\texttt{+5VA}), degrau de $65\text{ mA}$ e referências \texttt{VREF\_OP}/\texttt{ADC\_BIAS}. \\
+    4 & Figura~\ref{fig:sim5} & DSP C++17 (48~kHz) & Curva \texttt{SoftLimit}, espectro FFT do \textit{Overdrive} e resposta do EQ 3 bandas. \\
+    5 & Figura~\ref{fig:sim6} & DSP C++17 (48~kHz) & Supressão de clique com \textit{crossfade} de potência constante ($\cos/\sin$) vs. corte abrupto. \\
+    6 & Figura~\ref{fig:sim_delay} & DSP (48~kHz) & Resposta temporal do \texttt{DspDelay} (120~ms, \textit{feedback} 0,55) e cadeia \textit{Overdrive}$\rightarrow$EQ$\rightarrow$\textit{Delay}. \\
     \bottomrule
   \end{tabularx}
   \fonte{Elaborado pelos autores (2026).}
@@ -499,6 +501,7 @@ Os ensaios em \texttt{ngspice} verificaram a resposta dos estágios analógicos 
 \begin{itemize}
   \item \textbf{Clamp Ativo do ADC (Figura~\ref{fig:sim2})}: O clamp compensado por $V_{be}$ mantém \texttt{AINA+/-} dentro de $[+0{,}30\text{ V}, +4{,}99\text{ V}]$ em 0--70\textdegree{}C, com $0{,}000\text{ mA}$ de retorno em \texttt{+5VA} e $\text{THD} = 0{,}00088\%$ a $0\text{ dBFS}$.
   \item \textbf{Resposta em Frequência e Headroom (Figura~\ref{fig:sim4})}: Resposta plana de 100~Hz a 10~kHz e excursão interna dentro de $[3{,}85\text{ V}, 6{,}65\text{ V}]$ com fonte a $10{,}5\text{ V}$ (margem de $3{,}85\text{ V}$).
+  \item \textbf{Regulação Linear e Referências Analógicas (Figura~\ref{fig:sim_reg})}: Com entrada de $12{,}0\text{ V}$ via \texttt{D1} (\texttt{1N4007}), \texttt{+RAW} estabiliza em $11{,}25\text{ V}$ e o regulador \texttt{CW7805} mantém \texttt{+5VA} em $5{,}00\text{ V}$ com queda de apenas $1{,}95\text{ mV}$ no degrau de $65\text{ mA}$ do \texttt{CS4272}. Os divisores filtrados atingem \texttt{VREF\_OP} $= 5{,}625\text{ V}$ ($\tau = 517\text{ ms}$) e \texttt{ADC\_BIAS} $= 2{,}400\text{ V}$ ($\tau = 624\text{ ms}$).
 \end{itemize}
 \begin{figure}[htbp]\centering\caption{Simulação SPICE: proteção ativa do ADC compensada por $V_{be}$ em cantos PVT e análise THD.}\label{fig:sim2}
   \includegraphics[width=0.88\textwidth]{figuras/sim2_clamp_ativo_adc.png}
@@ -506,18 +509,25 @@ Os ensaios em \texttt{ngspice} verificaram a resposta dos estágios analógicos 
 \begin{figure}[htbp]\centering\caption{Simulação SPICE: diagrama de Bode e margens de \textit{headroom} da cadeia analógica.}\label{fig:sim4}
   \includegraphics[width=0.88\textwidth]{figuras/sim4_bode_cadeia_analogica.png}
   \fonte{Elaborado pelos autores (2026).}\end{figure}
+\begin{figure}[htbp]\centering\caption{Simulação elétrica: regulação linear \texttt{CW7805}, regulação de linha e estabilização de \texttt{VREF\_OP} e \texttt{ADC\_BIAS}.}\label{fig:sim_reg}
+  \includegraphics[width=0.88\textwidth]{figuras/sim5_regulacao_referencias.png}
+  \fonte{Elaborado pelos autores (2026).}\end{figure}
 
 \section{Validação Funcional dos Algoritmos DSP (C++17, $f_s = 48\text{ kHz}$)}
 Os módulos da biblioteca DSP foram validados em C++17 nativo a 48~kHz sem alocação dinâmica:
 \begin{itemize}
   \item \textbf{Overdrive e EQ 3 Bandas (Figura~\ref{fig:sim5})}: \texttt{DspOverdrive} combina saturação cúbica \texttt{SoftLimit} e filtro passa-baixas \texttt{DspSvf} ($\text{THD} = 39{,}5\%$ com \texttt{Tone = 1,0} e $34{,}9\%$ com \texttt{Tone = 0,25}). O módulo \texttt{DspEqualizer} soma três bandas SVF ($100\text{ Hz}$, $1\text{ kHz}$, $4\text{ kHz}$) com excursão de $-14{,}4\text{ dB}$ a $+12{,}1\text{ dB}$. A biblioteca inclui ainda \texttt{DspDelay} e interface modular para novos efeitos.
   \item \textbf{Crossfade Anti-Pop (Figura~\ref{fig:sim6})}: \texttt{DspCrossfade} ($\cos/\sin$ em 500 amostras / $10{,}42\text{ ms}$) reduz o degrau $|\Delta y|$ na troca de efeitos de $0{,}3500$ para $0{,}0016$ (atenuação de $47{,}0\text{ dB}$).
+  \item \textbf{Efeito Delay e Cadeia Completa (Figura~\ref{fig:sim_delay})}: \texttt{DspDelay} ($120\text{ ms}$, \textit{feedback} $0{,}55$, \textit{mix} $0{,}50$) reproduz ecos decrescentes exatos em $120, 240, 360\text{ e }480\text{ ms}$, mantendo a cadeia completa (\textit{Overdrive} $\rightarrow$ EQ $\rightarrow$ \textit{Delay}) contida na faixa normalizada $[-1{,}0, +1{,}0]$.
 \end{itemize}
 \begin{figure}[htbp]\centering\caption{Simulação DSP C++17: curva \texttt{SoftLimit}, espectro FFT do \textit{Overdrive} e resposta do EQ 3 bandas.}\label{fig:sim5}
   \includegraphics[width=0.88\textwidth]{figuras/sim5_dsp_overdrive_eq.png}
   \fonte{Elaborado pelos autores (2026).}\end{figure}
 \begin{figure}[htbp]\centering\caption{Simulação DSP C++17: comparação entre chaveamento abrupto e \textit{crossfade} de potência constante.}\label{fig:sim6}
   \includegraphics[width=0.88\textwidth]{figuras/sim6_dsp_crossfade_antipop.png}
+  \fonte{Elaborado pelos autores (2026).}\end{figure}
+\begin{figure}[htbp]\centering\caption{Simulação de sinais: resposta temporal do \texttt{DspDelay} e cadeia completa dos três efeitos mapeados.}\label{fig:sim_delay}
+  \includegraphics[width=0.88\textwidth]{figuras/sim6_dsp_delay_cadeia.png}
   \fonte{Elaborado pelos autores (2026).}\end{figure}
 
 \chapter{Planejamento, Metodologia de Testes e Análise de Riscos}

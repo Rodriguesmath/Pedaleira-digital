@@ -10,6 +10,8 @@
 \contentsline {figure}{\numberline {8}{\ignorespaces Prévia 3D da face inferior (\textit {Bottom}) da PCB do protótipo com trilhas de soldagem.}}{22}{figure.4.8}%
 \contentsline {figure}{\numberline {9}{\ignorespaces Simulação SPICE: proteção ativa do ADC compensada por $V_{be}$ em cantos PVT e análise THD.}}{24}{figure.5.9}%
 \contentsline {figure}{\numberline {10}{\ignorespaces Simulação SPICE: diagrama de Bode e margens de \textit {headroom} da cadeia analógica.}}{24}{figure.5.10}%
-\contentsline {figure}{\numberline {11}{\ignorespaces Simulação DSP C++17: curva \texttt {SoftLimit}, espectro FFT do \textit {Overdrive} e resposta do EQ 3 bandas.}}{25}{figure.5.11}%
-\contentsline {figure}{\numberline {12}{\ignorespaces Simulação DSP C++17: comparação entre chaveamento abrupto e \textit {crossfade} de potência constante.}}{26}{figure.5.12}%
-\contentsline {figure}{\numberline {13}{\ignorespaces Estratégia incremental de prototipagem em três ciclos (V0, V1 e V2).}}{28}{figure.6.13}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Simulação elétrica: regulação linear \texttt {CW7805}, regulação de linha e estabilização de \texttt {VREF\_OP} e \texttt {ADC\_BIAS}.}}{25}{figure.5.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Simulação DSP C++17: curva \texttt {SoftLimit}, espectro FFT do \textit {Overdrive} e resposta do EQ 3 bandas.}}{26}{figure.5.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Simulação DSP C++17: comparação entre chaveamento abrupto e \textit {crossfade} de potência constante.}}{26}{figure.5.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Simulação de sinais: resposta temporal do \texttt {DspDelay} e cadeia completa dos três efeitos mapeados.}}{27}{figure.5.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Estratégia incremental de prototipagem em três ciclos (V0, V1 e V2).}}{29}{figure.6.15}%
