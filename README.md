@@ -57,6 +57,12 @@ flowchart LR
 
 ## Documentação do Projeto
 
+- **Pacote Formal de Entrega (IFPB)**: [`ENTREGA_DISCIPLINA/00_INDICE_ENTREGA_IFPB.md`](ENTREGA_DISCIPLINA/00_INDICE_ENTREGA_IFPB.md)
+  - Documento de Requisitos: [`ENTREGA_DISCIPLINA/01_Documento_Requisitos_IFPB.pdf`](ENTREGA_DISCIPLINA/01_Documento_Requisitos_IFPB.pdf)
+  - Projeto Conceitual ABNT: [`ENTREGA_DISCIPLINA/02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf`](ENTREGA_DISCIPLINA/02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf)
+  - Esquemáticos Elétricos: [`ENTREGA_DISCIPLINA/03_Esquematicos_Eletricos/`](ENTREGA_DISCIPLINA/03_Esquematicos_Eletricos/)
+  - Modelo 3D do Gabinete e PCB: [`ENTREGA_DISCIPLINA/04_Modelo_3D_Gabinete_e_PCB/`](ENTREGA_DISCIPLINA/04_Modelo_3D_Gabinete_e_PCB/)
+  - Simulações Elétricas (SPICE) e DSP: [`ENTREGA_DISCIPLINA/05_Simulacoes_Eletricas_e_DSP/`](ENTREGA_DISCIPLINA/05_Simulacoes_Eletricas_e_DSP/)
 - **Requisitos do Sistema**: [`docs/requisitos.md`](docs/requisitos.md) (RF01–RF07 e RNF01–RNF06)
 - **Escopo e Planejamento IFPB**: [`docs/escopo.md`](docs/escopo.md) (Limites, riscos e divisões de trabalho)
 - **Hardware & BOM**: [`docs/hardware/pinout_e_bom.md`](docs/hardware/pinout_e_bom.md) (Pinout STM32/ESP32, circuito Hi-Z e orçamento)
@@ -67,16 +73,17 @@ flowchart LR
 
 ```
 .
+├── ENTREGA_DISCIPLINA/ # Pacote formal de entrega (Requisitos, ABNT, Esquemáticos, 3D/PCB, Simulações)
 ├── firmware/
-│   ├── stm32/        # Firmware do processamento de áudio (STM32H7xx, STM32CubeIDE)
-│   └── esp32/        # Firmware de comunicação MQTT (ESP-IDF)
+│   ├── stm32/          # Firmware do processamento de áudio (STM32H7xx, STM32CubeIDE)
+│   └── esp32/          # Firmware de comunicação MQTT (ESP-IDF)
 ├── app/
-│   ├── backend/      # Serviço de intermediação com a pedaleira via MQTT
-│   └── frontend/     # Aplicação de configuração dos efeitos
+│   ├── backend/        # Serviço de intermediação com a pedaleira via MQTT
+│   └── frontend/       # Aplicação de configuração dos efeitos
 └── docs/
-    ├── code/         # Documentação relacionada ao firmware/software
-    ├── hardware/      # Esquemáticos de bancada e documentação de hardware
-    └── components/    # Datasheets e documentação dos componentes utilizados
+    ├── code/           # Documentação relacionada ao firmware/software
+    ├── hardware/       # Esquemáticos de bancada e documentação de hardware
+    └── components/     # Datasheets e documentação dos componentes utilizados
 ```
 
 ## Hardware
