@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:33
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -594,313 +594,78 @@ Sidefootvsep and sidefootheight: 14.5pt and 590.14995pt
 \ABNTEXsignwidth=\skip199
 \ABNTEXsignthickness=\skip256
 \ABNTEXsignskip=\skip257
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/newtxtext.sty
-Package: newtxtext 2024/04/01 v1.744(Michael Sharpe) latex and unicode latex su
-pport for TeXGyreTermesX
-
-`newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes a
-nd its extensions (msharpe)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
-Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
-File: color.cfg 2016/01/02 v1.6 sample color configuration
-)
-Package xcolor Info: Driver file: pdftex.def on input line 274.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
-File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
-Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
-Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
-Package xcolor Info: Model `RGB' extended on input line 1365.
-Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
-Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
-Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
-Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
-Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
-Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/xkeyval/xkeyval.sty
-Package: xkeyval 2025/11/04 v2.10 package option processing (HA)
-
-(/usr/local/texlive/2026/texmf-dist/tex/generic/xkeyval/xkeyval.tex
-(/usr/local/texlive/2026/texmf-dist/tex/generic/xkeyval/xkvutils.tex
-\XKV@toks=\toks26
-\XKV@tempa@toks=\toks27
-\XKV@tempb@toks=\toks28
-)
-\XKV@depth=\count364
-File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
-))
-(/usr/local/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty
-Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
-)
-(/usr/local/texlive/2026/texmf-dist/tex/generic/xstring/xstring.sty
-(/usr/local/texlive/2026/texmf-dist/tex/generic/xstring/xstring.tex
-\xs_counta=\count365
-\xs_countb=\count366
-)
-Package: xstring 2023/08/22 v1.86 String manipulations (CT)
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/carlisle/scalefnt.sty)
-LaTeX Font Info:    Setting ntxLF sub-encoding to TS1/0 on input line 24.
-LaTeX Font Info:    Setting ntxTLF sub-encoding to TS1/0 on input line 24.
-LaTeX Font Info:    Setting ntxOsF sub-encoding to TS1/0 on input line 24.
-LaTeX Font Info:    Setting ntxTOsF sub-encoding to TS1/0 on input line 24.
-
-(/usr/local/texlive/2026/texmf-dist/tex/generic/kastrup/binhex.tex)
-\ntx@tmpcnta=\count367
-\ntx@cnt=\count368
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/fontaxes/fontaxes.sty
-Package: fontaxes 2026-01-02 v2.0.2 Font selection axes (deprecated)
-Applying: [2024-11-01] Use figureversions if present on input line 74.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/figureversions/figureversions.sty
-Package: figureversions 2025-04-29 v1.0.1 Figure versions
-)
-Already applied: [0000-00-00] Fall back to v1 on input line 76.
-)
-\tx@sixem=\dimen259
-\tx@y=\dimen260
-\tx@x=\dimen261
-\tx@tmpdima=\dimen262
-\tx@tmpdimb=\dimen263
-\tx@tmpdimc=\dimen264
-\tx@tmpdimd=\dimen265
-\tx@tmpdime=\dimen266
-\tx@tmpdimf=\dimen267
-\tx@dimA=\dimen268
-\tx@dimAA=\dimen269
-\tx@dimB=\dimen270
-\tx@dimBB=\dimen271
-\tx@dimC=\dimen272
-LaTeX Info: Redefining \oldstylenums on input line 902.
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/newtxmath.sty
-Package: newtxmath 2024/09/22 v1.754
-
-`newtxmath' v1.754, 2024/09/22 Math macros based originally on txfonts (msharpe
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
-Package: amsmath 2026-08-26 v2.18e AMS math features
-\@mathmargin=\skip258
-
-For additional information on amsmath, use the `?' option.
-(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
-Package: amstext 2026/06/26 v2.01 AMS text
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
-File: amsgen.sty 1999/11/30 v2.0 generic functions
-\@emptytoks=\toks29
-\ex@=\dimen273
-))
-(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
-Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen274
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
-Package: amsopn 2022/04/08 v2.04 operator names
-)
-\inf@bad=\count369
-LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count370
-\leftroot@=\count371
-LaTeX Info: Redefining \overline on input line 370.
-LaTeX Info: Redefining \colon on input line 381.
-\classnum@=\count372
-\DOTSCASE@=\count373
-LaTeX Info: Redefining \ldots on input line 467.
-LaTeX Info: Redefining \dots on input line 470.
-LaTeX Info: Redefining \cdots on input line 591.
-\Mathstrutbox@=\box59
-\strutbox@=\box60
-LaTeX Info: Redefining \big on input line 693.
-LaTeX Info: Redefining \Big on input line 694.
-LaTeX Info: Redefining \bigg on input line 695.
-LaTeX Info: Redefining \Bigg on input line 696.
-\big@size=\dimen275
-LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
-LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
-\macc@depth=\count374
-LaTeX Info: Redefining \bmod on input line 876.
-LaTeX Info: Redefining \pmod on input line 881.
-LaTeX Info: Redefining \smash on input line 911.
-LaTeX Info: Redefining \relbar on input line 941.
-LaTeX Info: Redefining \Relbar on input line 942.
-\c@MaxMatrixCols=\count375
-\dotsspace@=\muskip18
-\c@parentequation=\count376
-\dspbrk@lvl=\count377
-\tag@help=\toks30
-\row@=\count378
-\column@=\count379
-\maxfields@=\count380
-\andhelp@=\toks31
-\eqnshift@=\dimen276
-\alignsep@=\dimen277
-\tagshift@=\dimen278
-\tagwidth@=\dimen279
-\totwidth@=\dimen280
-\lineht@=\dimen281
-\@envbody=\toks32
-\multlinegap=\skip259
-\multlinetaggap=\skip260
-\mathdisplay@stack=\toks33
-LaTeX Info: Redefining \[ on input line 2937.
-LaTeX Info: Redefining \] on input line 2938.
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/oberdiek/centernot.sty
-Package: centernot 2016/05/16 v1.4 Centers the not symbol horizontally (HO)
-)
-\tx@cntz=\count381
-
-(/usr/local/texlive/2026/texmf-dist/tex/generic/kastrup/binhex.tex)
-\tx@Isdigit=\count382
-\tx@IsAlNum=\count383
-\tx@tA=\toks34
-\tx@tB=\toks35
-\tx@su=\read4
-
-amsthm NOT loaded
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 402.
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/minntx/m/n on input line 402.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/minntx/m/n on input line 402.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/minntx/m/n --> OT1/minntx/b/n on input line 403.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 410.
-LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/qhv/m/n on input line 410.
-LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/qhv/m/n on input line 410.
-LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/qhv/m/n --> OT1/qhv/b/n on input line 412.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 419.
-LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> OT1/minntx/m/it on input line 419.
-LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> OT1/minntx/m/it on input line 419.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 420.
-LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> OT1/ntxtt/m/n on input line 420.
-LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/ntxtt/m/n on input line 420.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 422.
-LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> OT1/minntx/b/n on input line 422.
-LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/minntx/b/n on input line 422.
-LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/minntx/m/it --> OT1/minntx/b/it on input line 423.
-LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/ntxtt/m/n --> OT1/ntxtt/b/n on input line 426.
-LaTeX Font Info:    Redeclaring symbol font `letters' on input line 534.
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
 LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
-(Font)                  OML/cmm/m/it --> OML/ntxmi/m/it on input line 534.
-LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
-(Font)                  OML/cmm/b/it --> OML/ntxmi/m/it on input line 534.
-LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
-(Font)                  OML/ntxmi/m/it --> OML/ntxmi/b/it on input line 535.
-\symlettersA=\mathgroup4
-LaTeX Font Info:    Overwriting symbol font `lettersA' in version `bold'
-(Font)                  U/ntxmia/m/it --> U/ntxmia/b/it on input line 582.
-Now handling font encoding LMS ...
-... no UTF-8 mapping file for font encoding LMS
-LaTeX Font Info:    Redeclaring symbol font `symbols' on input line 604.
-LaTeX Font Info:    Encoding `OMS' has changed to `LMS' for symbol font
-(Font)              `symbols' in the math version `normal' on input line 604.
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
 LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
-(Font)                  OMS/cmsy/m/n --> LMS/ntxsy/m/n on input line 604.
-LaTeX Font Info:    Encoding `OMS' has changed to `LMS' for symbol font
-(Font)              `symbols' in the math version `bold' on input line 604.
-LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
-(Font)                  OMS/cmsy/b/n --> LMS/ntxsy/m/n on input line 604.
-LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
-(Font)                  LMS/ntxsy/m/n --> LMS/ntxsy/b/n on input line 605.
-\symAMSm=\mathgroup5
-LaTeX Font Info:    Overwriting symbol font `AMSm' in version `bold'
-(Font)                  U/ntxsym/m/n --> U/ntxsym/b/n on input line 630.
-\symsymbolsC=\mathgroup6
-LaTeX Font Info:    Overwriting symbol font `symbolsC' in version `bold'
-(Font)                  U/ntxsyc/m/n --> U/ntxsyc/b/n on input line 651.
-Now handling font encoding LMX ...
-... no UTF-8 mapping file for font encoding LMX
-LaTeX Font Info:    Redeclaring symbol font `largesymbols' on input line 664.
-LaTeX Font Info:    Encoding `OMX' has changed to `LMX' for symbol font
-(Font)              `largesymbols' in the math version `normal' on input line 6
-64.
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
 LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
-(Font)                  OMX/cmex/m/n --> LMX/ntxexx/m/n on input line 664.
-LaTeX Font Info:    Encoding `OMX' has changed to `LMX' for symbol font
-(Font)              `largesymbols' in the math version `bold' on input line 664
-.
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
 LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
-(Font)                  OMX/cmex/m/n --> LMX/ntxexx/m/n on input line 664.
-LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
-(Font)                  LMX/ntxexx/m/n --> LMX/ntxexx/b/n on input line 665.
-\symlargesymbolsTXA=\mathgroup7
-LaTeX Font Info:    Overwriting symbol font `largesymbolsTXA' in version `bold'
-
-(Font)                  U/ntxexa/m/n --> U/ntxexa/b/n on input line 679.
-\tx@sbptoks=\toks36
-LaTeX Font Info:    Redeclaring math delimiter \lfloor on input line 902.
-LaTeX Font Info:    Redeclaring math delimiter \rfloor on input line 903.
-LaTeX Font Info:    Redeclaring math delimiter \lceil on input line 904.
-LaTeX Font Info:    Redeclaring math delimiter \rceil on input line 905.
-LaTeX Font Info:    Redeclaring math delimiter \lbrace on input line 910.
-LaTeX Font Info:    Redeclaring math delimiter \rbrace on input line 911.
-LaTeX Font Info:    Redeclaring math delimiter \langle on input line 913.
-LaTeX Font Info:    Redeclaring math delimiter \rangle on input line 915.
-LaTeX Font Info:    Redeclaring math delimiter \arrowvert on input line 919.
-LaTeX Font Info:    Redeclaring math delimiter \vert on input line 920.
-LaTeX Font Info:    Redeclaring math symbol \hbar on input line 966.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 991.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 992.
-LaTeX Font Info:    Redeclaring math accent \vec on input line 2057.
-LaTeX Info: Redefining \Bbbk on input line 2847.
-LaTeX Info: Redefining \not on input line 2995.
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
 Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
-LaTeX Font Info:    Trying to load font information for T1+minntx on input line
- 116.
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 11
+6.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/t1minntx.fd
-File: t1minntx.fd 2023/09/09 v1.1 font definition file for T1/minntx
-)
-LaTeX Font Info:    Font shape `T1/minntx/m/n' will be
-(Font)              scaled to size 12.0pt on input line 116.
-)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd
+File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+))
 (/usr/local/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
-\inpenc@prehook=\toks37
-\inpenc@posthook=\toks38
+\inpenc@prehook=\toks26
+\inpenc@posthook=\toks27
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/tools/indentfirst.sty
 Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
-\MT@toks=\toks39
-\MT@tempbox=\box61
-\MT@count=\count384
+\MT@toks=\toks28
+\MT@tempbox=\box59
+\MT@count=\count364
 LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
 LaTeX Info: Redefining \leftprotrusion on input line 1085.
-\MT@prot@toks=\toks40
+\MT@prot@toks=\toks29
 LaTeX Info: Redefining \rightprotrusion on input line 1104.
 LaTeX Info: Redefining \textls on input line 1449.
-\MT@outer@kern=\dimen282
+\MT@outer@kern=\dimen259
 LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
-\MT@listname@count=\count385
+\MT@listname@count=\count365
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype-pdftex.def
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
 
 LaTeX Info: Redefining \lsstyle on input line 944.
 LaTeX Info: Redefining \lslig on input line 944.
-\MT@outer@space=\skip261
+\MT@outer@space=\skip258
 )
 Package microtype Info: Loading configuration file microtype.cfg.
 
@@ -909,6 +674,18 @@ File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
 )
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2026-05-17 v1.3f Standard LaTeX Color (DPC)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
 (/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
 Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
@@ -923,15 +700,94 @@ File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
 )
-\Gin@req@height=\dimen283
-\Gin@req@width=\dimen284
+\Gin@req@height=\dimen260
+\Gin@req@width=\dimen261
 )
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2026-08-26 v2.18e AMS math features
+\@mathmargin=\skip259
+
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2026/06/26 v2.01 AMS text
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks30
+\ex@=\dimen262
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen263
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count366
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count367
+\leftroot@=\count368
+LaTeX Info: Redefining \overline on input line 370.
+LaTeX Info: Redefining \colon on input line 381.
+\classnum@=\count369
+\DOTSCASE@=\count370
+LaTeX Info: Redefining \ldots on input line 467.
+LaTeX Info: Redefining \dots on input line 470.
+LaTeX Info: Redefining \cdots on input line 591.
+\Mathstrutbox@=\box60
+\strutbox@=\box61
+LaTeX Info: Redefining \big on input line 693.
+LaTeX Info: Redefining \Big on input line 694.
+LaTeX Info: Redefining \bigg on input line 695.
+LaTeX Info: Redefining \Bigg on input line 696.
+\big@size=\dimen264
+LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
+\macc@depth=\count371
+LaTeX Info: Redefining \bmod on input line 876.
+LaTeX Info: Redefining \pmod on input line 881.
+LaTeX Info: Redefining \smash on input line 911.
+LaTeX Info: Redefining \relbar on input line 941.
+LaTeX Info: Redefining \Relbar on input line 942.
+\c@MaxMatrixCols=\count372
+\dotsspace@=\muskip18
+\c@parentequation=\count373
+\dspbrk@lvl=\count374
+\tag@help=\toks31
+\row@=\count375
+\column@=\count376
+\maxfields@=\count377
+\andhelp@=\toks32
+\eqnshift@=\dimen265
+\alignsep@=\dimen266
+\tagshift@=\dimen267
+\tagwidth@=\dimen268
+\totwidth@=\dimen269
+\lineht@=\dimen270
+\@envbody=\toks33
+\multlinegap=\skip260
+\multlinetaggap=\skip261
+\mathdisplay@stack=\toks34
+LaTeX Info: Redefining \[ on input line 2937.
+LaTeX Info: Redefining \] on input line 2938.
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
 (/usr/local/texlive/2026/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count386
-\float@exts=\toks41
+\c@float@type=\count378
+\float@exts=\toks35
 \float@box=\box62
-\@float@everytoks=\toks42
+\@float@everytoks=\toks36
 \@floatcapt=\box63
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pdfpages/pdfpages.sty
@@ -939,23 +795,23 @@ Package: pdfpages 2026/03/30 v0.6h Insert pages of external PDF documents (AM)
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/eso-pic/eso-pic.sty
 Package: eso-pic 2026/05/31 v3.0e eso-pic (RN)
-\ESO@tempdima=\dimen285
-\ESO@tempdimb=\dimen286
+\ESO@tempdima=\dimen271
+\ESO@tempdimb=\dimen272
 )
-\AM@pagewidth=\dimen287
-\AM@pageheight=\dimen288
-\AM@fboxrule=\dimen289
+\AM@pagewidth=\dimen273
+\AM@pageheight=\dimen274
+\AM@fboxrule=\dimen275
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pdfpages/pppdftex.def
 File: pppdftex.def 2026/03/30 v0.6h Pdfpages driver for pdfTeX (AM)
 )
-\pdfpages@includegraphics@status=\count387
+\pdfpages@includegraphics@status=\count379
 \AM@pagebox=\box64
-\AM@global@opts=\toks43
-\AM@pagecnt=\count388
-\AM@toc@title=\toks44
-\AM@lof@heading=\toks45
-\c@AM@survey=\count389
+\AM@global@opts=\toks37
+\AM@pagecnt=\count380
+\AM@toc@title=\toks38
+\AM@lof@heading=\toks39
+\c@AM@survey=\count381
 \AM@templatesizebox=\box65
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
@@ -963,9 +819,9 @@ File: pppdftex.def 2026/03/30 v0.6h Pdfpages driver for pdfTeX (AM)
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.te
 x
-\pgfutil@everybye=\toks46
-\pgfutil@tempdima=\dimen290
-\pgfutil@tempdimb=\dimen291
+\pgfutil@everybye=\toks40
+\pgfutil@tempdima=\dimen276
+\pgfutil@tempdimb=\dimen277
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
 \pgfutil@abb=\box66
@@ -980,33 +836,33 @@ Package: pgf 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
 Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
-\pgfkeys@pathtoks=\toks47
-\pgfkeys@temptoks=\toks48
+\pgfkeys@pathtoks=\toks41
+\pgfkeys@temptoks=\toks42
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfil
 tered.code.tex
-\pgfkeys@tmptoks=\toks49
+\pgfkeys@tmptoks=\toks43
 ))
-\pgf@x=\dimen292
-\pgf@y=\dimen293
-\pgf@xa=\dimen294
-\pgf@ya=\dimen295
-\pgf@xb=\dimen296
-\pgf@yb=\dimen297
-\pgf@xc=\dimen298
-\pgf@yc=\dimen299
-\pgf@xd=\dimen300
-\pgf@yd=\dimen301
+\pgf@x=\dimen278
+\pgf@y=\dimen279
+\pgf@xa=\dimen280
+\pgf@ya=\dimen281
+\pgf@xb=\dimen282
+\pgf@yb=\dimen283
+\pgf@xc=\dimen284
+\pgf@yc=\dimen285
+\pgf@xd=\dimen286
+\pgf@yd=\dimen287
 \w@pgf@writea=\write4
-\r@pgf@reada=\read5
-\c@pgf@counta=\count390
-\c@pgf@countb=\count391
-\c@pgf@countc=\count392
-\c@pgf@countd=\count393
-\t@pgf@toka=\toks50
-\t@pgf@tokb=\toks51
-\t@pgf@tokc=\toks52
-\pgf@sys@id@count=\count394
+\r@pgf@reada=\read4
+\c@pgf@counta=\count382
+\c@pgf@countb=\count383
+\c@pgf@countc=\count384
+\c@pgf@countd=\count385
+\t@pgf@toka=\toks44
+\t@pgf@tokb=\toks45
+\t@pgf@tokc=\toks46
+\pgf@sys@id@count=\count386
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
 File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
@@ -1024,24 +880,43 @@ File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.
 code.tex
 File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfsyssoftpath@smallbuffer@items=\count395
-\pgfsyssoftpath@bigbuffer@items=\count396
+\pgfsyssoftpath@smallbuffer@items=\count387
+\pgfsyssoftpath@bigbuffer@items=\count388
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.
 code.tex
 File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
-))
+)) (/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+LaTeX Info: Redefining \color on input line 762.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
 Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
-\pgfmath@dimen=\dimen302
-\pgfmath@count=\count397
+\pgfmath@dimen=\dimen288
+\pgfmath@count=\count389
 \pgfmath@box=\box67
-\pgfmath@toks=\toks53
-\pgfmath@stack@operand=\toks54
-\pgfmath@stack@operation=\toks55
+\pgfmath@toks=\toks47
+\pgfmath@stack@operand=\toks48
+\pgfmath@stack@operation=\toks49
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.
 tex)
@@ -1063,37 +938,37 @@ code.tex)
 erarithmetics.code.tex)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count398
+\c@pgfmathroundto@lastzeros=\count390
 )) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.co
 de.tex
 File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@picminx=\dimen303
-\pgf@picmaxx=\dimen304
-\pgf@picminy=\dimen305
-\pgf@picmaxy=\dimen306
-\pgf@pathminx=\dimen307
-\pgf@pathmaxx=\dimen308
-\pgf@pathminy=\dimen309
-\pgf@pathmaxy=\dimen310
-\pgf@xx=\dimen311
-\pgf@xy=\dimen312
-\pgf@yx=\dimen313
-\pgf@yy=\dimen314
-\pgf@zx=\dimen315
-\pgf@zy=\dimen316
+\pgf@picminx=\dimen289
+\pgf@picmaxx=\dimen290
+\pgf@picminy=\dimen291
+\pgf@picmaxy=\dimen292
+\pgf@pathminx=\dimen293
+\pgf@pathmaxx=\dimen294
+\pgf@pathminy=\dimen295
+\pgf@pathmaxy=\dimen296
+\pgf@xx=\dimen297
+\pgf@xy=\dimen298
+\pgf@yx=\dimen299
+\pgf@yy=\dimen300
+\pgf@zx=\dimen301
+\pgf@zy=\dimen302
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconst
 ruct.code.tex
 File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@path@lastx=\dimen317
-\pgf@path@lasty=\dimen318
+\pgf@path@lastx=\dimen303
+\pgf@path@lasty=\dimen304
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage
 .code.tex
 File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@shorten@end@additional=\dimen319
-\pgf@shorten@start@additional=\dimen320
+\pgf@shorten@end@additional=\dimen305
+\pgf@shorten@start@additional=\dimen306
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.co
 de.tex
@@ -1101,19 +976,19 @@ File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfpic=\box68
 \pgf@hbox=\box69
 \pgf@layerbox@main=\box70
-\pgf@picture@serial@count=\count399
+\pgf@picture@serial@count=\count391
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicst
 ate.code.tex
 File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgflinewidth=\dimen321
+\pgflinewidth=\dimen307
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransform
 ations.code.tex
 File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@pt@x=\dimen322
-\pgf@pt@y=\dimen323
-\pgf@pt@temp=\dimen324
+\pgf@pt@x=\dimen308
+\pgf@pt@y=\dimen309
+\pgf@pt@temp=\dimen310
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.cod
 e.tex
@@ -1130,14 +1005,14 @@ File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.co
 de.tex
 File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfarrowsep=\dimen325
+\pgfarrowsep=\dimen311
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.cod
 e.tex
 File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@max=\dimen326
-\pgf@sys@shading@range@num=\count400
-\pgf@shadingcount=\count401
+\pgf@max=\dimen312
+\pgf@sys@shading@range@num=\count392
+\pgf@shadingcount=\count393
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.cod
 e.tex
@@ -1176,8 +1051,8 @@ File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
 -0-65.sty
 Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
-\pgf@nodesepstart=\dimen327
-\pgf@nodesepend=\dimen328
+\pgf@nodesepstart=\dimen313
+\pgf@nodesepend=\dimen314
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
 -1-18.sty
@@ -1190,10 +1065,10 @@ Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
 Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
-\pgffor@iter=\dimen329
-\pgffor@skip=\dimen330
-\pgffor@stack=\toks56
-\pgffor@toks=\toks57
+\pgffor@iter=\dimen315
+\pgffor@skip=\dimen316
+\pgffor@stack=\toks50
+\pgffor@toks=\toks51
 ))
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.cod
 e.tex
@@ -1202,34 +1077,34 @@ Package: tikz 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothan
 dlers.code.tex
 File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@plot@mark@count=\count402
-\pgfplotmarksize=\dimen331
+\pgf@plot@mark@count=\count394
+\pgfplotmarksize=\dimen317
 )
-\tikz@lastx=\dimen332
-\tikz@lasty=\dimen333
-\tikz@lastxsaved=\dimen334
-\tikz@lastysaved=\dimen335
-\tikz@lastmovetox=\dimen336
-\tikz@lastmovetoy=\dimen337
-\tikzleveldistance=\dimen338
-\tikzsiblingdistance=\dimen339
+\tikz@lastx=\dimen318
+\tikz@lasty=\dimen319
+\tikz@lastxsaved=\dimen320
+\tikz@lastysaved=\dimen321
+\tikz@lastmovetox=\dimen322
+\tikz@lastmovetoy=\dimen323
+\tikzleveldistance=\dimen324
+\tikzsiblingdistance=\dimen325
 \tikz@figbox=\box73
 \tikz@figbox@bg=\box74
 \tikz@tempbox=\box75
 \tikz@tempbox@bg=\box76
-\tikztreelevel=\count403
-\tikznumberofchildren=\count404
-\tikznumberofcurrentchild=\count405
-\tikz@fig@count=\count406
+\tikztreelevel=\count395
+\tikznumberofchildren=\count396
+\tikznumberofcurrentchild=\count397
+\tikz@fig@count=\count398
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.cod
 e.tex
 File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfmatrixcurrentrow=\count407
-\pgfmatrixcurrentcolumn=\count408
-\pgf@matrix@numberofcolumns=\count409
+\pgfmatrixcurrentrow=\count399
+\pgfmatrixcurrentcolumn=\count400
+\pgf@matrix@numberofcolumns=\count401
 )
-\tikz@expandcount=\count410
+\tikz@expandcount=\count402
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
 s/tikzlibrarytopaths.code.tex
@@ -1238,10 +1113,10 @@ File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.
 meta.code.tex
 File: pgflibraryarrows.meta.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfarrowinset=\dimen340
-\pgfarrowlength=\dimen341
-\pgfarrowwidth=\dimen342
-\pgfarrowlinewidth=\dimen343
+\pgfarrowinset=\dimen326
+\pgfarrowlength=\dimen327
+\pgfarrowwidth=\dimen328
+\pgfarrowlinewidth=\dimen329
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
 s/tikzlibrarypositioning.code.tex
@@ -1253,8 +1128,8 @@ Package: abntex2cite 2018/11/24 v-1.9.7 abnTeX2
 (/usr/local/texlive/2026/texmf-dist/tex/latex/abntex2/abntex2abrev.sty)
 \minimumbiblabelwidth=\skip262
 \ABCIauxlen=\skip263
-\c@ABCIaux=\count411
-\c@ABCImax=\count412
+\c@ABCIaux=\count403
+\c@ABCImax=\count404
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/ifpdf.sty
 Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
@@ -1268,7 +1143,7 @@ Package: relsize 2013/03/29 ver 4.1
 \biblabelsep=\skip264
 LaTeX Info: Redefining \newblock on input line 591.
 LaTeX Info: Redefining \cite on input line 618.
-\ABCItoken=\toks58
+\ABCItoken=\toks52
 )
 
 ******************************************************
@@ -1291,26 +1166,13 @@ Sidefootvsep and sidefootheight: 14.5pt and 590.14995pt
 ******************************************************
 
 Package hyperref Info: Option `colorlinks' set `true' on input line 34.
-LaTeX Font Info:    Trying to load font information for T1+ntxtlf on input line
- 47.
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtlf.fd
-File: t1ntxtlf.fd 2021/05/24 v1.1 font definition file for T1/ntx/tlf
-)
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 12.0pt on input line 47.
- (./main.aux
+(./main.aux
 Package babel Info: 'brazil' activates 'portuges' shorthands.
 (babel)             Reported on input line 12.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 47.
-LaTeX Font Info:    Trying to load font information for OML+ntxmi on input line
- 47.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/omlntxmi.fd
-File: omlntxmi.fd 2015/08/25 Fontinst v1.933 font definitions for OML/ntxmi.
-)
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 47.
 LaTeX Font Info:    ... okay on input line 47.
 LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 47.
 LaTeX Font Info:    ... okay on input line 47.
@@ -1322,66 +1184,15 @@ LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 47.
 LaTeX Font Info:    ... okay on input line 47.
 LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 47.
 LaTeX Font Info:    ... okay on input line 47.
-LaTeX Font Info:    Checking defaults for U/ntxexa/m/n on input line 47.
-LaTeX Font Info:    Trying to load font information for U+ntxexa on input line 
-47.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/untxexa.fd
-File: untxexa.fd 2012/04/16 Fontinst v1.933 font definitions for U/ntxexa.
-)
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 47.
 LaTeX Font Info:    ... okay on input line 47.
 LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 47.
 LaTeX Font Info:    ... okay on input line 47.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 47.
 LaTeX Font Info:    ... okay on input line 47.
-LaTeX Font Info:    Checking defaults for LMS/ntxsy/m/n on input line 47.
-LaTeX Font Info:    Trying to load font information for LMS+ntxsy on input line
- 47.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/lmsntxsy.fd
-File: lmsntxsy.fd 2016/07/02 Fontinst v1.933 font definitions for LMS/ntxsy.
-)
-LaTeX Font Info:    ... okay on input line 47.
-LaTeX Font Info:    Checking defaults for LMX/ntxexx/m/n on input line 47.
-LaTeX Font Info:    Trying to load font information for LMX+ntxexx on input lin
-e 47.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/lmxntxexx.fd
-File: lmxntxexx.fd 2016/07/03 Fontinst v1.933 font definitions for LMX/ntxexx.
-)
-LaTeX Font Info:    ... okay on input line 47.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 10.95pt on input line 47.
 Package hyperref Info: Link coloring ON on input line 47.
 \myptabbox=\box77
 \myptabboxwidth=\skip265
-
-(/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
-[Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count413
-\scratchdimen=\dimen344
-\scratchbox=\box78
-\nofMPsegments=\count414
-\nofMParguments=\count415
-\everyMPshowfont=\toks59
-\MPscratchCnt=\count416
-\MPscratchDim=\dimen345
-\MPnumerator=\count417
-\makeMPintoPDFobject=\count418
-\everyMPtoPDFconversion=\toks60
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
-Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
-85.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
-File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
-e
-))
-\c@mv@tabular=\count419
-\c@mv@boldtabular=\count420
-LaTeX Info: Command `\dddot' is already robust on input line 47.
-LaTeX Info: Command `\ddddot' is already robust on input line 47.
 LaTeX Info: Redefining \microtypecontext on input line 47.
 Package microtype Info: Applying patch `item' on input line 47.
 Package microtype Info: Applying patch `toc' on input line 47.
@@ -1399,10 +1210,31 @@ Package microtype Info: Patching command `\showhyphens'.
 Package microtype Info: No adjustment of tracking.
 Package microtype Info: No adjustment of interword spacing.
 Package microtype Info: No adjustment of character kerning.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+) (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count405
+\scratchdimen=\dimen330
+\scratchbox=\box78
+\nofMPsegments=\count406
+\nofMParguments=\count407
+\everyMPshowfont=\toks53
+\MPscratchCnt=\count408
+\MPscratchDim=\dimen331
+\MPnumerator=\count409
+\makeMPintoPDFobject=\count410
+\everyMPtoPDFconversion=\toks54
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-ptm.cfg
-File: mt-ptm.cfg 2006/04/20 v1.7 microtype config. file: Times (RS)
-)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pdflscape/pdflscape.sty
 Package: pdflscape 2025-06-23 v0.14 Display of landscape pages in PDF
 
@@ -1421,115 +1253,71 @@ File: figuras/logo_ifpb_cg.png Graphic file (type png)
 <use figuras/logo_ifpb_cg.png>
 Package pdftex.def Info: figuras/logo_ifpb_cg.png  used on input line 55.
 (pdftex.def)             Requested size: 227.5pt x 160.83476pt.
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 12.0pt on input line 56.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 17.28pt on input line 62.
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 17.28pt on input line 62.
-LaTeX Font Info:    Trying to load font information for T1+ntxtt on input line 
-62.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
-File: t1ntxtt.fd 2012/04/20 v3.1
-)
-LaTeX Font Info:    Trying to load font information for T1+txtt on input line 6
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 6
 2.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/txfonts/t1txtt.fd
-File: t1txtt.fd 2000/12/15 v3.1
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd
+File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Font shape `T1/ntxtt/b/n' in size <17.28> not available
-(Font)              Font shape `T1/txtt/bx/n' tried instead on input line 62.
+LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <17.28> not available
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 62.
 Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `txtt' (encoding: T1).
+(microtype)             `lmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
  [1
 
 {/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/loc
-al/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc} <./figuras/log
-o_ifpb_cg.png>]
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 14.4pt on input line 70.
-LaTeX Font Info:    Trying to load font information for OT1+minntx on input lin
-e 70.
- (/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/ot1minntx.fd
-File: ot1minntx.fd 2023/09/09 v1.1 font definition file for OT1/minntx
+al/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc} <./figuras/logo_ifpb_c
+g.png>]
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 7
+0.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
+File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 12.0pt on input line 70.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `minntx' (encoding: OT1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 8.8pt on input line 70.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 6.6pt on input line 70.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 12.0pt on input line 70.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 8.8pt on input line 70.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 6.6pt on input line 70.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 12.0pt on input line 70.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 8.8pt on input line 70.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 6.6pt on input line 70.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 12.0pt on input line 70.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 8.8pt on input line 70.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 6.6pt on input line 70.
-LaTeX Font Info:    Trying to load font information for U+ntxmia on input line 
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 7
+0.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
 70.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/untxmia.fd
-File: untxmia.fd 2024/04/09 Fontinst v1.933 font definitions for U/ntxmia.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd
+File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 12.0pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 8.8pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 6.6pt on input line 70.
-LaTeX Font Info:    Trying to load font information for U+ntxsym on input line 
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
 70.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/untxsym.fd
-File: untxsym.fd 2023/08/16 Fontinst v1.933 font definitions for U/ntxsym.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd
+File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 12.0pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 8.8pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 6.6pt on input line 70.
-LaTeX Font Info:    Trying to load font information for U+ntxsyc on input line 
-70.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <12> on input line 70.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 70.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 70.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 70.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/untxsyc.fd
-File: untxsyc.fd 2012/04/12 Fontinst v1.933 font definitions for U/ntxsyc.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 12.0pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 8.8pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 6.6pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 12.0pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 8.8pt on input line 70.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 6.6pt on input line 70.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 14.4pt on input line 70.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 70.
 
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
@@ -1540,27 +1328,16 @@ l.70
 
 
 ]
-LaTeX Font Info:    Font shape `T1/ntxtt/b/n' in size <12> not available
-(Font)              Font shape `T1/txtt/bx/n' tried instead on input line 72.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 12.0pt on input line 72.
-LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
-(Font)              scaled to size 12.0pt on input line 72.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `ntxtt' (encoding: T1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 72.
  [2
 
-] (./main.lof
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 8.8pt on input line 9.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 6.6pt on input line 9.
-) [3
+{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}] (./main.
+lof) [3
 
-{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc}] (./
-main.lot) [4
+{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}{/usr/local/te
+xlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}]
+(./main.lot) [4
 
 ] [5
 
@@ -1569,62 +1346,14 @@ main.lot) [4
 ] (./main.toc [6
 
 ]
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 14.4pt on input line 49.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 10.5pt on input line 49.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 7.9pt on input line 49.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 14.4pt on input line 49.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 10.5pt on input line 49.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 7.9pt on input line 49.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 14.4pt on input line 49.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 10.5pt on input line 49.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 7.9pt on input line 49.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 14.4pt on input line 49.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 10.5pt on input line 49.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 7.9pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 14.4pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 10.5pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 7.9pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 14.4pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 10.5pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 7.9pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 14.4pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 10.5pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 7.9pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 14.4pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 10.5pt on input line 49.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 7.9pt on input line 49.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <14.4> on input line 49.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 49.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 49.
 ) [7]
 Cap\'{\i }tulo 1.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 10.0pt on input line 125.
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 10.0pt on input line 125.
-LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
-(Font)              scaled to size 10.0pt on input line 125.
 [8
 
 
@@ -1634,89 +1363,58 @@ pdfTeX warning (ext4): destination with the same identifier (name{table.1.1}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.147 
-      ]
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 10.0pt on input line 169.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 10.0pt on input line 169.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 10.0pt on input line 169.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 10.0pt on input line 169.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 10.0pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 10.0pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 10.0pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 10.0pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 7.3pt on input line 169.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 5.5pt on input line 169.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 10.0pt on input line 189.
+l.146 A
+        arquitetura aceita $N$ efeitos e $N$ chaves físicas configuráveis ...
+]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 169.
 Package babel Info: 'brazil' activates 'portuges' shorthands.
-(babel)             Reported on input line 189.
+(babel)             Reported on input line 186.
  [9
 pdfTeX warning (ext4): destination with the same identifier (name{table.1.2}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.189 
-      ]
-Overfull \hbox (8.94159pt too wide) in paragraph at lines 194--195
-[]\T1/ntxtlf/b/n/12 (-20) Estruturar a ponte de con-trole Web/MQTT \T1/ntxtlf/m
-/n/12 (-20) en-tre apli-ca-��o ex-terna, \T1/ntxtt/m/n/12 ESP32 \T1/ntxtlf/m/n/
-12 (-20) e \T1/ntxtt/m/n/12 STM32H723VG
- []
-
-[10
+l.186 
+      ] [10
 pdfTeX warning (ext4): destination with the same identifier (name{table.1.3}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.200 \chapter
-              {Requisitos e Escopo do Sistema}]
+l.197 \end{enumerate}
+                     ] [11]
 Cap\'{\i }tulo 2.
-(/usr/local/texlive/2026/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd)
-LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
-(Font)              scaled to size 12.0pt on input line 245.
- [11
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ts1lmr.fd)
+Overfull \hbox (4.33553pt too wide) in paragraph at lines 239--239
+ []|\T1/lmr/bx/n/10 (-20) RNF01| 
+ []
+
+
+Overfull \hbox (4.33553pt too wide) in paragraph at lines 239--239
+ []|\T1/lmr/bx/n/10 (-20) RNF02| 
+ []
+
+
+Overfull \hbox (4.33553pt too wide) in paragraph at lines 239--239
+ []|\T1/lmr/bx/n/10 (-20) RNF03| 
+ []
+
+
+Overfull \hbox (4.33553pt too wide) in paragraph at lines 239--239
+ []|\T1/lmr/bx/n/10 (-20) RNF04| 
+ []
+
+
+Overfull \hbox (4.33553pt too wide) in paragraph at lines 239--239
+ []|\T1/lmr/bx/n/10 (-20) RNF05| 
+ []
+
+
+Overfull \hbox (4.33553pt too wide) in paragraph at lines 239--239
+ []|\T1/lmr/bx/n/10 (-20) RNF06| 
+ []
+
+[12
 
 
 
@@ -1726,62 +1424,32 @@ as been already used, duplicate ignored
                                                   \__shipout_drop_firstpage_...
 l.247   \item \textbf
                      {Interface Física de Protótipo}: Quatro chaves \textt...
-{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}]
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/it' will be
-(Font)              scaled to size 12.0pt on input line 255.
-
-[12
+{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}] [13
 pdfTeX warning (ext4): destination with the same identifier (name{table.2.5}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.261 \chapter
-              {Arquitetura Eletroeletrônica e Computacional}]
+l.258 \end{itemize}
+                   ] [14]
 Cap\'{\i }tulo 3.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 9.0pt on input line 278.
-LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
-(Font)              scaled to size 9.0pt on input line 281.
-LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
-(Font)              scaled to size 9.0pt on input line 281.
-LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
-(Font)              scaled to size 9.0pt on input line 281.
-LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
-(Font)              scaled to size 9.0pt on input line 281.
-LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
-(Font)              scaled to size 9.0pt on input line 281.
-LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
-(Font)              scaled to size 9.0pt on input line 281.
-LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
-(Font)              scaled to size 9.0pt on input line 281.
-LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
-(Font)              scaled to size 9.0pt on input line 281.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
-(Font)              scaled to size 9.0pt on input line 283.
-LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
-(Font)              scaled to size 9.0pt on input line 285.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 281.
 
 Package pgf Warning: Returning node center instead of a point on node border. D
 id you specify a point identical to the center of node ``comm''? on input line 
 292.
 
 
-Overfull \hbox (26.59052pt too wide) in paragraph at lines 297--298
+Overfull \hbox (25.75662pt too wide) in paragraph at lines 297--298
  [][] 
  []
 
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 9.0pt on input line 313.
-LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
-(Font)              scaled to size 8.0pt on input line 326.
-LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
-(Font)              scaled to size 8.0pt on input line 326.
 
-Overfull \hbox (66.42471pt too wide) in paragraph at lines 337--338
+Overfull \hbox (65.59082pt too wide) in paragraph at lines 337--338
  [][] 
  []
 
-[13
+[15
 
 
 
@@ -1790,7 +1458,7 @@ has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.387 
-      ] [14
+      ] [16
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.2}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -1803,68 +1471,79 @@ as been already used, duplicate ignored
                                                   \__shipout_drop_firstpage_...
 l.387 
       ]
-Overfull \hbox (7.51003pt too wide) in paragraph at lines 405--405
-[]|\T1/ntxtlf/b/n/10 (-20) STM32H723VG|  
+Overfull \hbox (2.54758pt too wide) in paragraph at lines 405--405
+[]|\T1/lmr/bx/n/10 (-20) Componente|  
  []
 
-[15
+
+Overfull \hbox (19.10565pt too wide) in paragraph at lines 405--405
+[]|\T1/lmr/bx/n/10 (-20) STM32H723VG|  
+ []
+
+
+Overfull \hbox (5.44003pt too wide) in paragraph at lines 410--426
+[]\T1/lmr/m/n/12 (-20) A Ta-bela [][]9[][] re-sume a pi-lha de soft-ware ado-ta
+da no firmware e na in-ter-face Web/MQTT.
+ []
+
+[17
 pdfTeX warning (ext4): destination with the same identifier (name{table.3.7}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.431   \item \textbf
                      {Configuração via Rede (Web $\leftrightarrow$ MQTT $\...
-] [16
+] [18
 pdfTeX warning (ext4): destination with the same identifier (name{table.3.8}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.436 \chapter
-              {Projeto Mecânico e de Circuito Impresso}
+l.433 \end{enumerate}
+                     
 pdfTeX warning (ext4): destination with the same identifier (name{table.3.9}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.436 \chapter
-              {Projeto Mecânico e de Circuito Impresso}]
+l.433 \end{enumerate}
+                     ] [19]
 Cap\'{\i }tulo 4.
-<figuras/render1_isometrica_externa.png, id=351, 1445.4pt x 963.6pt>
+<figuras/render1_isometrica_externa.png, id=395, 1445.4pt x 963.6pt>
 File: figuras/render1_isometrica_externa.png Graphic file (type png)
 <use figuras/render1_isometrica_externa.png>
 Package pdftex.def Info: figuras/render1_isometrica_externa.png  used on input 
 line 462.
 (pdftex.def)             Requested size: 382.19833pt x 254.79405pt.
-<figuras/render2_vista_explodida_interna.png, id=352, 1445.4pt x 963.6pt>
+<figuras/render2_vista_explodida_interna.png, id=396, 1445.4pt x 963.6pt>
 File: figuras/render2_vista_explodida_interna.png Graphic file (type png)
 <use figuras/render2_vista_explodida_interna.png>
 Package pdftex.def Info: figuras/render2_vista_explodida_interna.png  used on i
 nput line 465.
 (pdftex.def)             Requested size: 382.19833pt x 254.79405pt.
-<figuras/render3_painel_superior.png, id=353, 1445.4pt x 963.6pt>
+<figuras/render3_painel_superior.png, id=397, 1445.4pt x 963.6pt>
 File: figuras/render3_painel_superior.png Graphic file (type png)
 <use figuras/render3_painel_superior.png>
 Package pdftex.def Info: figuras/render3_painel_superior.png  used on input lin
 e 468.
 (pdftex.def)             Requested size: 382.19833pt x 254.79405pt.
-<figuras/render4_conectores_laterais.png, id=354, 1445.4pt x 963.6pt>
+<figuras/render4_conectores_laterais.png, id=398, 1445.4pt x 963.6pt>
 File: figuras/render4_conectores_laterais.png Graphic file (type png)
 <use figuras/render4_conectores_laterais.png>
 Package pdftex.def Info: figuras/render4_conectores_laterais.png  used on input
  line 471.
 (pdftex.def)             Requested size: 382.19833pt x 254.79405pt.
-<figuras/pcb_mvp_reva_3d_top.png, id=357, 1573.88pt x 1067.99pt>
+<figuras/pcb_mvp_reva_3d_top.png, id=401, 1573.88pt x 1067.99pt>
 File: figuras/pcb_mvp_reva_3d_top.png Graphic file (type png)
 <use figuras/pcb_mvp_reva_3d_top.png>
 Package pdftex.def Info: figuras/pcb_mvp_reva_3d_top.png  used on input line 47
 7.
 (pdftex.def)             Requested size: 382.19833pt x 259.33763pt.
-<figuras/pcb_mvp_reva_3d_bottom.png, id=358, 1573.88pt x 1067.99pt>
+<figuras/pcb_mvp_reva_3d_bottom.png, id=402, 1573.88pt x 1067.99pt>
 File: figuras/pcb_mvp_reva_3d_bottom.png Graphic file (type png)
 <use figuras/pcb_mvp_reva_3d_bottom.png>
 Package pdftex.def Info: figuras/pcb_mvp_reva_3d_bottom.png  used on input line
  480.
 (pdftex.def)             Requested size: 382.19833pt x 259.33763pt.
-[17
+[20
 
 
 
@@ -1873,7 +1552,7 @@ has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.483 \chapter
-              {Verificação por Simulação Elétrica e de Sinais}] [18
+              {Verificação por Simulação Elétrica e de Sinais}] [21
 pdfTeX warning (ext4): destination with the same identifier (name{figure.4.3}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -1887,7 +1566,7 @@ has been already used, duplicate ignored
 l.483 \chapter
               {Verificação por Simulação Elétrica e de Sinais} <./figuras/
 render1_isometrica_externa.png (PNG copy)> <./figuras/render2_vista_explodida_i
-nterna.png (PNG copy)>] [19
+nterna.png (PNG copy)>] [22
 pdfTeX warning (ext4): destination with the same identifier (name{figure.4.5}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -1901,7 +1580,7 @@ has been already used, duplicate ignored
 l.483 \chapter
               {Verificação por Simulação Elétrica e de Sinais} <./figuras/
 render3_painel_superior.png (PNG copy)> <./figuras/render4_conectores_laterais.
-png (PNG copy)>] [20
+png (PNG copy)>] [23
 pdfTeX warning (ext4): destination with the same identifier (name{figure.4.7}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -1916,34 +1595,30 @@ l.483 \chapter
               {Verificação por Simulação Elétrica e de Sinais} <./figuras/
 pcb_mvp_reva_3d_top.png> <./figuras/pcb_mvp_reva_3d_bottom.png>]
 Cap\'{\i }tulo 5.
-<figuras/sim1_sequenciamento_partida.png, id=401, 1806.75pt x 1124.2pt>
+<figuras/sim1_sequenciamento_partida.png, id=445, 1806.75pt x 1124.2pt>
 File: figuras/sim1_sequenciamento_partida.png Graphic file (type png)
 <use figuras/sim1_sequenciamento_partida.png>
 Package pdftex.def Info: figuras/sim1_sequenciamento_partida.png  used on input
  line 513.
 (pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-<figuras/sim2_clamp_ativo_adc.png, id=402, 1806.75pt x 1124.2pt>
+<figuras/sim2_clamp_ativo_adc.png, id=446, 1806.75pt x 1124.2pt>
 File: figuras/sim2_clamp_ativo_adc.png Graphic file (type png)
 <use figuras/sim2_clamp_ativo_adc.png>
 Package pdftex.def Info: figuras/sim2_clamp_ativo_adc.png  used on input line 5
 16.
 (pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-<figuras/sim3_mute_antipop_plugpull.png, id=403, 1806.75pt x 1124.2pt>
+<figuras/sim3_mute_antipop_plugpull.png, id=447, 1806.75pt x 1124.2pt>
 File: figuras/sim3_mute_antipop_plugpull.png Graphic file (type png)
 <use figuras/sim3_mute_antipop_plugpull.png>
 Package pdftex.def Info: figuras/sim3_mute_antipop_plugpull.png  used on input 
 line 519.
 (pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-<figuras/sim4_bode_cadeia_analogica.png, id=404, 1806.75pt x 1124.2pt>
+<figuras/sim4_bode_cadeia_analogica.png, id=448, 1806.75pt x 1124.2pt>
 File: figuras/sim4_bode_cadeia_analogica.png Graphic file (type png)
 <use figuras/sim4_bode_cadeia_analogica.png>
 Package pdftex.def Info: figuras/sim4_bode_cadeia_analogica.png  used on input 
 line 522.
 (pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 8.8pt on input line 525.
-LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
-(Font)              scaled to size 6.6pt on input line 525.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 525.
@@ -1956,7 +1631,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 525.
 
-[21
+[24
 
 
 
@@ -1966,7 +1641,7 @@ has been already used, duplicate ignored
                                                   \__shipout_drop_firstpage_...
 l.528   \item \textbf
                      {Overdrive e EQ 3 Bandas (Figura~\ref{fig:sim5})}: \tex...
-] [22
+] [25
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.9}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -1981,7 +1656,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.5.10})
 l.528   \item \textbf
                      {Overdrive e EQ 3 Bandas (Figura~\ref{fig:sim5})}: \tex...
  <./figuras/sim1_sequenciamento_partida.png (PNG copy)> <./figuras/sim2_clamp_a
-tivo_adc.png (PNG copy)>] [23
+tivo_adc.png (PNG copy)>] [26
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.11})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -1997,26 +1672,26 @@ l.528   \item \textbf
                      {Overdrive e EQ 3 Bandas (Figura~\ref{fig:sim5})}: \tex...
  <./figuras/sim3_mute_antipop_plugpull.png (PNG copy)> <./figuras/sim4_bode_cad
 eia_analogica.png (PNG copy)>]
-<figuras/sim5_dsp_overdrive_eq.png, id=419, 1806.75pt x 1124.2pt>
+<figuras/sim5_dsp_overdrive_eq.png, id=465, 1806.75pt x 1124.2pt>
 File: figuras/sim5_dsp_overdrive_eq.png Graphic file (type png)
 <use figuras/sim5_dsp_overdrive_eq.png>
 Package pdftex.def Info: figuras/sim5_dsp_overdrive_eq.png  used on input line 
 532.
 (pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-<figuras/sim6_dsp_crossfade_antipop.png, id=420, 1806.75pt x 1124.2pt>
+<figuras/sim6_dsp_crossfade_antipop.png, id=466, 1806.75pt x 1124.2pt>
 File: figuras/sim6_dsp_crossfade_antipop.png Graphic file (type png)
 <use figuras/sim6_dsp_crossfade_antipop.png>
 Package pdftex.def Info: figuras/sim6_dsp_crossfade_antipop.png  used on input 
 line 535.
 (pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
- [24
+ [27
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.13})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.538 \chapter
               {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
-uras/sim5_dsp_overdrive_eq.png (PNG copy)>] [25
+uras/sim5_dsp_overdrive_eq.png (PNG copy)>] [28
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.14})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2025,7 +1700,17 @@ l.538 \chapter
               {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
 uras/sim6_dsp_crossfade_antipop.png (PNG copy)>]
 Cap\'{\i }tulo 6.
-[26
+
+Overfull \hbox (3.3408pt too wide) in paragraph at lines 564--564
+ []|\T1/lmr/bx/n/10 (-20) Item| 
+ []
+
+
+Overfull \hbox (6.37004pt too wide) in paragraph at lines 585--585
+[]|\T1/lmr/m/n/10 (-20) Arquitetura/CAD|  
+ []
+
+[29
 
 
 
@@ -2033,56 +1718,67 @@ pdfTeX warning (ext4): destination with the same identifier (name{table.6.12})
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.660 
-      ] [27
+l.617 
+      ]
+Overfull \hbox (10.83325pt too wide) in paragraph at lines 657--657
+ []|\T1/lmr/bx/n/10 (-20) Sev./Prob.| 
+ []
+
+
+Overfull \hbox (24.93202pt too wide) in paragraph at lines 679--680
+[]\T1/lmr/m/n/12 (-20) O c�digo-fonte e a do-cu-men-ta-��o encontram-se em [][]
+$<[]https : / / github . com / Rodriguesmath /
+ []
+
+[30
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.13}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.660 
-      
+l.680 \begin{verbatim}
+                      
 pdfTeX warning (ext4): destination with the same identifier (name{figure.6.15})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.660 
-      
+l.680 \begin{verbatim}
+                      ] [31
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.14}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.660 
-      ]
-Overfull \hbox (30.09906pt too wide) in paragraph at lines 682--682
-[]\T1/ntxtt/m/n/12 |-- docs/                     # Requisitos, escopo, protocol
-os e esquematicos[] 
- []
-
-[28
+l.680 \begin{verbatim}
+                      
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.15}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.683 ... stm32/ (C++17 DSP) e esp32/ (ponte MQTT)
-                                                  
+l.680 \begin{verbatim}
+                      ]
+Overfull \hbox (20.47523pt too wide) in paragraph at lines 682--682
+[]\T1/lmtt/m/n/12 |-- docs/                     # Requisitos, escopo, protocolo
+s e esquematicos[] 
+ []
+
+
+Overfull \hbox (14.30023pt too wide) in paragraph at lines 684--684
+[]\T1/lmtt/m/n/12 |-- app/                      # Aplicacao Web e servico MQTT 
+de configuracao[] 
+ []
+
+
+Overfull \hbox (20.47523pt too wide) in paragraph at lines 685--685
+[]\T1/lmtt/m/n/12 |-- output/ENTREGA_DISCIPLINA/# Documentacao tecnica, renders
+ 3D e simulacoes[] 
+ []
+
+(./main.bbl [32
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.16}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.683 ... stm32/ (C++17 DSP) e esp32/ (ponte MQTT)
-                                                  ]
-Overfull \hbox (23.79907pt too wide) in paragraph at lines 684--684
-[]\T1/ntxtt/m/n/12 |-- app/                      # Aplicacao Web e servico MQTT
- de configuracao[] 
- []
-
-
-Overfull \hbox (30.09906pt too wide) in paragraph at lines 685--685
-[]\T1/ntxtt/m/n/12 |-- output/ENTREGA_DISCIPLINA/# Documentacao tecnica, render
-s 3D e simulacoes[] 
- []
-
-(./main.bbl [29] [30
+l.3 ...th{\labelsep}{0pt}\begin{thebibliography}{}
+                                                  ] [33
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.17}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2090,15 +1786,15 @@ has been already used, duplicate ignored
 l.3 ...th{\labelsep}{0pt}\begin{thebibliography}{}
                                                   ]
 bibitemlist
-) [31
+) [34
 
 
-] [32
+] [35
 
 
 ]
 ANEXO A.
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=547, 845.1575pt x 597.23
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=591, 845.1575pt x 597.23
 125pt>
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
@@ -2106,7 +1802,7 @@ File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf  use
 d on input line 745.
 (pdftex.def)             Requested size: 845.15544pt x 597.22978pt.
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=549, page=1, 845.1575pt 
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=593, page=1, 845.1575pt 
 x 597.23125pt>
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
@@ -2120,7 +1816,7 @@ File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
 ge1 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-[33
+[36
 
 
 ]
@@ -2142,171 +1838,171 @@ File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
 ge1 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
- [34
-
- <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=572, page=2, 845.1575pt 
-x 597.23125pt>
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 2>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge2 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 2>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge2 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 2>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge2 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
- [35
-
- <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=577, page=3, 845.1575pt 
-x 597.23125pt>
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 3>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge3 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 3>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge3 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 3>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge3 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
- [36
-
- <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=583, page=4, 845.1575pt 
-x 597.23125pt>
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 4>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge4 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 4>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge4 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
-
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 4>
-Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge4 used on input line 745.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [37
 
  <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=588, page=5, 845.1575pt 
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=617, page=2, 845.1575pt 
 x 597.23125pt>
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 5>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 2>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge5 used on input line 745.
+ge2 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 5>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 2>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge5 used on input line 745.
+ge2 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 5>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 2>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge5 used on input line 745.
+ge2 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [38
 
  <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=593, page=6, 845.1575pt 
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=622, page=3, 845.1575pt 
 x 597.23125pt>
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 6>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 3>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge6 used on input line 745.
+ge3 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 6>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 3>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge6 used on input line 745.
+ge3 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 6>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 3>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge6 used on input line 745.
+ge3 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [39
 
  <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=598, page=7, 845.1575pt 
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=627, page=4, 845.1575pt 
 x 597.23125pt>
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 7>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 4>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge7 used on input line 745.
+ge4 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 7>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 4>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge7 used on input line 745.
+ge4 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 7>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 4>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge7 used on input line 745.
+ge4 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [40
 
  <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=603, page=8, 845.1575pt 
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=632, page=5, 845.1575pt 
 x 597.23125pt>
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 8>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 5>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge8 used on input line 745.
+ge5 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 8>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 5>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge8 used on input line 745.
+ge5 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
-<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 8>
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 5>
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
-ge8 used on input line 745.
+ge5 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [41
 
  <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=608, page=9, 845.1575pt 
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=637, page=6, 845.1575pt 
+x 597.23125pt>
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 6>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge6 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 6>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge6 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 6>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge6 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+ [42
+
+ <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=643, page=7, 845.1575pt 
+x 597.23125pt>
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 7>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge7 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 7>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge7 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 7>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge7 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+ [43
+
+ <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=648, page=8, 845.1575pt 
+x 597.23125pt>
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 8>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge8 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 8>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge8 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
+
+<use figuras/pedaleira_digital_rev4_10_esquematico.pdf, page 8>
+Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
+ge8 used on input line 745.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+ [44
+
+ <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=653, page=9, 845.1575pt 
 x 597.23125pt>
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
@@ -2326,10 +2022,10 @@ File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
 ge9 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
- [42
+ [45
 
  <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
-<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=614, page=10, 845.1575pt
+<figuras/pedaleira_digital_rev4_10_esquematico.pdf, id=658, page=10, 845.1575pt
  x 597.23125pt>
 File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 
@@ -2349,7 +2045,7 @@ File: figuras/pedaleira_digital_rev4_10_esquematico.pdf Graphic file (type pdf)
 Package pdftex.def Info: figuras/pedaleira_digital_rev4_10_esquematico.pdf , pa
 ge10 used on input line 745.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
- [43
+ [46
 
  <./figuras/pedaleira_digital_rev4_10_esquematico.pdf>]
 \tf@lof=\write5
@@ -2368,28 +2064,39 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 34475 strings out of 466912
- 619268 string characters out of 5401877
- 1096535 words of memory out of 5000000
- 63046 multiletter control sequences out of 15000+600000
- 756570 words of font info for 294 fonts, out of 8000000 for 9000
+ 31620 strings out of 466912
+ 580281 string characters out of 5401877
+ 1074452 words of memory out of 5000000
+ 60154 multiletter control sequences out of 15000+600000
+ 746083 words of font info for 259 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,17n,107p,1597b,901s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI.pfb></us
-r/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb></usr/loc
-al/texlive/2026/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb></usr/local/tex
-live/2026/texmf-dist/fonts/type1/public/txfonts/t1xbtt.pfb></usr/local/texlive/
-2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb></usr/local/texlive/2026/t
-exmf-dist/fonts/type1/public/newtx/txmiaX.pfb></usr/local/texlive/2026/texmf-di
-st/fonts/type1/public/newtx/txsys.pfb></usr/local/texlive/2026/texmf-dist/fonts
-/type1/public/newtx/ztmb.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/pu
-blic/newtx/ztmbi.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/new
-tx/ztmr.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.
-pfb>
-Output written on main.pdf (44 pages, 3145881 bytes).
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/lo
+cal/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texliv
+e/2026/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/local/texlive/2026/texm
+f-dist/fonts/type1/public/lm/lmbxi10.pfb></usr/local/texlive/2026/texmf-dist/fo
+nts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/
+public/lm/lmmi12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/
+lmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi8.pfb><
+/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></usr/local/
+texlive/2026/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/202
+6/texmf-dist/fonts/type1/public/lm/lmr12.pfb></usr/local/texlive/2026/texmf-dis
+t/fonts/type1/public/lm/lmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type
+1/public/lm/lmr8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/
+lmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri10.pfb><
+/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri12.pfb></usr/local
+/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri9.pfb></usr/local/texlive/20
+26/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2026/texmf-d
+ist/fonts/type1/public/lm/lmsy9.pfb></usr/local/texlive/2026/texmf-dist/fonts/t
+ype1/public/lm/lmtk10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/publi
+c/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt1
+2.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt8.pfb></usr
+/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt9.pfb></usr/local/texl
+ive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on main.pdf (47 pages, 3445687 bytes).
 PDF statistics:
- 859 PDF objects out of 1000 (max. 8388607)
- 685 compressed objects within 7 object streams
- 153 named destinations out of 1000 (max. 500000)
- 56346 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 972 PDF objects out of 1000 (max. 8388607)
+ 761 compressed objects within 8 object streams
+ 156 named destinations out of 1000 (max. 500000)
+ 65562 words of extra memory for PDF output out of 74296 (max. 10000000)
 
