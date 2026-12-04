@@ -14,18 +14,18 @@
 
 2. **Projeto Conceitual Completo em Padrão ABNT (Obrigatório)**
    - [`02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf`](02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Pedaleira_Digital.pdf)
-   - [`02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Overleaf.zip`](02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Overleaf.zip) (fonte LaTeX `abnTeX2` em `02_Projeto_Conceitual_ABNT/latex_abnt/` atualizado com a seção e imagens 3D da PCB MVP Rev. A)
+   - [`02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Overleaf.zip`](02_Projeto_Conceitual_ABNT/02_Projeto_Conceitual_ABNT_Overleaf.zip) (fonte LaTeX `abnTeX2` em `02_Projeto_Conceitual_ABNT/latex_abnt/` atualizado com a seção e imagens 3D da PCB do protótipo)
 
 3. **Esquemáticos Elétricos (Obrigatório)**
-   - [`03_Esquematicos_Eletricos/Esquematico_Eletrico_Pedaleira_Digital_Rev4_10.pdf`](03_Esquematicos_Eletricos/Esquematico_Eletrico_Pedaleira_Digital_Rev4_10.pdf) (10 folhas KiCad, 0 violações ERC)
-   - [`03_Esquematicos_Eletricos/Esquematico_Eletrico_MVP_RevA_Unificado.pdf`](03_Esquematicos_Eletricos/Esquematico_Eletrico_MVP_RevA_Unificado.pdf) (esquemático unificado MVP Rev. A)
+   - [`03_Esquematicos_Eletricos/Esquematico_Eletrico_Prototipo_7_Folhas.pdf`](03_Esquematicos_Eletricos/Esquematico_Eletrico_Prototipo_7_Folhas.pdf) (7 folhas KiCad A4, 0 violações ERC)
+   - [`03_Esquematicos_Eletricos/Esquematico_Eletrico_Prototipo_Unificado.pdf`](03_Esquematicos_Eletricos/Esquematico_Eletrico_Prototipo_Unificado.pdf) (prancha unificada A1 do protótipo)
 
 4. **Modelo 3D do Gabinete e PCB (Obrigatório)**
    - [`04_Modelo_3D_Gabinete_e_PCB/Especificacao_Mecanica_3D.md`](04_Modelo_3D_Gabinete_e_PCB/Especificacao_Mecanica_3D.md)
    - Renders do Gabinete: `Vista_01_Isometrica_Externa.png`, `Vista_02_Explodida_Interna.png`, `Vista_03_Painel_Superior.png`, `Vista_04_Conectores_Laterais.png`
-   - Prévias 3D da PCB MVP Rev. A: `PCB_MVP_RevA_Vista_Superior_3D.png`, `PCB_MVP_RevA_Vista_Inferior_3D.png`
-   - Malhas STL: `Gabinete_3D_Pedaleira_Digital_Imprimivel.stl`, `Montagem_3D_Case_e_PCB_MVP_RevA.stl`, `Vista_Explodida_3D_Case_e_PCB_MVP_RevA.stl`
+   - Prévias 3D da PCB do Protótipo: `PCB_Prototipo_Vista_Superior_3D.png`, `PCB_Prototipo_Vista_Inferior_3D.png`
+   - Malhas STL: `Gabinete_3D_Pedaleira_Digital_Imprimivel.stl`, `Montagem_3D_Case_e_PCB_Prototipo.stl`, `Vista_Explodida_3D_Case_e_PCB_Prototipo.stl`
 
 5. **Simulações Elétricas (SPICE) e Funcionais (DSP) (Obrigatório)**
    - [`05_Simulacoes_Eletricas_e_DSP/Relatorio_Simulacoes_SPICE_e_DSP.md`](05_Simulacoes_Eletricas_e_DSP/Relatorio_Simulacoes_SPICE_e_DSP.md)
-   - Gráficos: `Simulacao_01_Sequenciamento_Partida_SPICE.png` a `Simulacao_06_DSP_Crossfade_AntiPop.png`
+   - Gráficos: `Simulacao_01_Clamp_Ativo_ADC_SPICE.png` a `Simulacao_04_DSP_Crossfade_AntiPop.png`

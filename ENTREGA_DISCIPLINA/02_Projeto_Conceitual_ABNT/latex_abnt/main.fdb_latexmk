@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex main"] 1796347987.75652 "main.aux" "main.bbl" "main" 1796348329.01316 0
+["bibtex main"] 1796348885.48454 "main.aux" "main.bbl" "main" 1796348888.28638 0
   "./referencias.bib" 1796346331.37098 2347 01ceeb3b1411f11710e1a81de8799693 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bib/abntex2/abntex2-options.bib" 1357081713 5396 4eb260dac60f150ae608d45252853090 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/abntex2/abntex2-alf.bst" 1543183680 60064 0819ac8568f9a482510a46e3a8a6f605 ""
-  "main.aux" 1796348328.63707 38211 73f35e3525853ce68f8f8c68cb7c324d "pdflatex"
+  "main.aux" 1796348887.92154 36655 1b3611825fc6c687ffb2e7abfd78f090 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796348326.20296 "main.tex" "main.pdf" "main" 1796348329.01337 0
+["pdflatex"] 1796348885.53874 "main.tex" "main.pdf" "main" 1796348888.28659 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1254269338 2375 baa924870cfb487815765f9094cf3728 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1202520719 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc" 1202520719 2840 216e6e45ad352e2456e1149f28885bee ""
@@ -265,23 +265,21 @@
   "figuras/logo_ifpb_cg.png" 1796346736.03786 127964 0e5fe2d60e44ad3d58cefb6d68c0d447 ""
   "figuras/pcb_mvp_reva_3d_bottom.png" 1796346331.35244 147038 a08d4198ccdd844a869c20ff6d8bc3b3 ""
   "figuras/pcb_mvp_reva_3d_top.png" 1796346331.35296 226076 a34df44bc7840504591d22584de58f5a ""
-  "figuras/pedaleira_digital_rev4_10_esquematico.pdf" 1796346331.35298 165136 168e441563f7fa3a71de3084ffdd4e87 ""
-  "figuras/render1_isometrica_externa.png" 1796348325.4311 54724 fa3c5a05fb9480564d834dc5db49f56a ""
-  "figuras/render2_vista_explodida_interna.png" 1796348325.83709 63277 77bbfa4182f6bfb02d24ac2b0524c465 ""
-  "figuras/render3_painel_superior.png" 1796348325.87809 37736 72f4ebddd403a6ae960c5fafbe7c4786 ""
-  "figuras/render4_conectores_laterais.png" 1796348325.92109 40779 3c91592a951ad886d76636652d0d9d0b ""
-  "figuras/sim1_sequenciamento_partida.png" 1796346331.35598 369825 c4e480151c7b93ef990e25f5e5d84af6 ""
+  "figuras/pedaleira_prototipo_esquematico.pdf" 1796348624.76614 136038 35b816c5d52f5328823ae9a1add4c8ed ""
+  "figuras/render1_isometrica_externa.png" 1796348652.56787 54505 92c5d8153e7ff2e7e16ff119049b3e2b ""
+  "figuras/render2_vista_explodida_interna.png" 1796348652.97087 62317 ae61fe74229539895b8caf54e34fc607 ""
+  "figuras/render3_painel_superior.png" 1796348653.01687 37150 ad1a40d56531a2f4c684371da0b87892 ""
+  "figuras/render4_conectores_laterais.png" 1796348653.06487 40577 96bf85353a5048e60f5286561fce12e6 ""
   "figuras/sim2_clamp_ativo_adc.png" 1796346331.35598 284848 11dd46464a54edcefd17d6b9d25cab95 ""
-  "figuras/sim3_mute_antipop_plugpull.png" 1796346331.35698 346341 027cfa545fd06c563c8a5ebe635840b9 ""
   "figuras/sim4_bode_cadeia_analogica.png" 1796346331.35798 244622 19f2dde8f238e6a464af70806e9d59e2 ""
   "figuras/sim5_dsp_overdrive_eq.png" 1796346331.35898 369276 964c4235cc42b94a31f99943af87037a ""
   "figuras/sim6_dsp_crossfade_antipop.png" 1796346331.35998 344611 c307373b1e65e6100ad6f82d6a3089a5 ""
-  "main.aux" 1796348328.63707 38211 73f35e3525853ce68f8f8c68cb7c324d "pdflatex"
-  "main.bbl" 1796347987.80353 3086 2b22d002eadb355d8b7c97df7a2b8368 "bibtex main"
-  "main.lof" 1796348328.65107 2490 55037305c915cfe95eaaa2c9d53be576 "pdflatex"
-  "main.lot" 1796348328.65107 2230 22700b563c543470a54bb974931bcbcc "pdflatex"
-  "main.tex" 1796347994.19747 62510 5b1ffdc8d4a463284a83d2cf2f3426d4 ""
-  "main.toc" 1796348328.65107 4257 8ea9e88b9455c547fe5d8f683555cb25 "pdflatex"
+  "main.aux" 1796348887.92154 36655 1b3611825fc6c687ffb2e7abfd78f090 "pdflatex"
+  "main.bbl" 1796348885.53356 2192 c71f259792d231b90fa4e11d14b90724 "bibtex main"
+  "main.lof" 1796348887.93554 2116 9131389362615789ad807969ae2077ab "pdflatex"
+  "main.lot" 1796348887.93554 2234 d7c27eb220c8c15bbc045bb2510f9e8e "pdflatex"
+  "main.tex" 1796348855.65186 59669 f9d7313f4cfacb80b0ba4533b7df89a7 ""
+  "main.toc" 1796348887.93554 4252 844f760e7ad121236892350d0a52908a "pdflatex"
   (generated)
   "main.aux"
   "main.fls"
