@@ -19,7 +19,7 @@ Documento formal de definição de Escopo, Arquitetura Preliminar e Estratégia 
 | **Sigla / Identificador** | `PED-DIGITAL` |
 | **Curso / Turma** | Bacharelado em Engenharia de Computação — IFPB (Campus Campina Grande) |
 | **Disciplina** | Técnicas de Prototipagem |
-| **Equipe de Desenvolvimento** | Arthur Ramalho, Isabelle Lavínia, João Paulo, Rodrigues Matheus |
+| **Equipe de Desenvolvimento** | Arthur Ramalho Souza Alves, Isabelle Lavínia dos Anjos Confessor, João Paulo Carneiro Fialho, Rodrigues Matheus Lima |
 | **Data da Versão** | Outubro de 2026 |
 | **Versão da Documentação** | 1.0.0 |
 

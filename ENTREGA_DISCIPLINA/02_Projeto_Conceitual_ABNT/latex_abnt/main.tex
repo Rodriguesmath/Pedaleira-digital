@@ -19,11 +19,11 @@
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \definecolor{blueabnt}{RGB}{0,0,0}
 \makeatletter
-\hypersetup{pdftitle={\@title},pdfauthor={Arthur Ramalho, Isabelle Lavinia, Joao Paulo, Rodrigues Matheus},colorlinks=true,linkcolor=blueabnt,citecolor=blueabnt,urlcolor=blueabnt,bookmarksdepth=4}
+\hypersetup{pdftitle={\@title},pdfauthor={Arthur Ramalho Souza Alves, Isabelle Lavinia dos Anjos Confessor, Joao Paulo Carneiro Fialho, Rodrigues Matheus Lima},colorlinks=true,linkcolor=blueabnt,citecolor=blueabnt,urlcolor=blueabnt,bookmarksdepth=4}
 \makeatother
 
 \titulo{Pedaleira Digital de Efeitos Configuráveis para Instrumentos Musicais (\texttt{PED-DIGITAL}): Requisitos, Projeto Conceitual 3D, Simulações e Esquemáticos}
-\autor{Arthur Ramalho \\ Isabelle Lavínia \\ João Paulo \\ Rodrigues Matheus}
+\autor{Arthur Ramalho Souza Alves \\ Isabelle Lavínia dos Anjos Confessor \\ João Paulo Carneiro Fialho \\ Rodrigues Matheus Lima}
 \local{Campina Grande -- PB}
 \data{Novembro de 2026}
 \instituicao{Instituto Federal de Educação, Ciência e Tecnologia da Paraíba (IFPB)\par Campus Campina Grande\par Curso de Bacharelado em Engenharia de Computação\par Disciplina: Técnicas de Prototipagem -- Turma 2026.2}
@@ -117,7 +117,7 @@ A Tabela~\ref{tab:identificacao} reúne os dados cadastrais do projeto.
     \midrule
     Nome do Projeto & Pedaleira Digital de Efeitos Configuráveis para Instrumentos Musicais \\
     Sigla da Solução & \texttt{PED-DIGITAL} \\
-    Integrantes da Equipe & Arthur Ramalho, Isabelle Lavínia, João Paulo, Rodrigues Matheus \\
+    Integrantes da Equipe & Arthur Ramalho Souza Alves, Isabelle Lavínia dos Anjos Confessor, João Paulo Carneiro Fialho, Rodrigues Matheus Lima \\
     Disciplina / Turma & Técnicas de Prototipagem -- 2026.2 \\
     Curso / Instituição & Bacharelado em Engenharia de Computação -- IFPB (Campus Campina Grande) \\
     Data / Versão & Novembro de 2026 -- v1.2.0 (Projeto, 3D, Esquemáticos e Simulações) \\
@@ -650,14 +650,14 @@ A Tabela~\ref{tab:riscos} resume os riscos técnicos identificados e suas açõe
 A Tabela~\ref{tab:equipe} define as responsabilidades dos integrantes \cite{ifpb2026roteiro}.
 \begin{table}[htbp]\centering\caption{Organização da equipe e subsistemas associados.}\label{tab:equipe}
   \footnotesize
-  \begin{tabularx}{\textwidth}{L{3.1cm}Y L{2.5cm}}
+  \begin{tabularx}{\textwidth}{L{4.5cm}Y L{2.3cm}}
     \toprule
     \textbf{Integrante} & \textbf{Responsabilidades Principais} & \textbf{Subsistemas} \\
     \midrule
-    \textbf{João Paulo} & Firmware DSP C++17 na \texttt{STM32H723VG} (biblioteca expansível, mapeamento dinâmico, \textit{crossfade}) e UART. & \texttt{SS01}, \texttt{SS02} \\
-    \textbf{Isabelle Lavínia} & Firmware IoT no \texttt{ESP32} (Wi-Fi/MQTT), aplicação Web de configuração e documentação técnica. & \texttt{SS02}, \texttt{SS01} \\
-    \textbf{Arthur Ramalho} & Integração do codec \texttt{CS4272}, painel físico (\texttt{SW1..SW4} e LEDs) e ensaios instrumentados. & \texttt{SS03}, \texttt{SS04}, \texttt{SS07} \\
-    \textbf{Rodrigues Matheus} & Projeto elétrico, esquemáticos KiCad, simulações SPICE, alimentação/proteções e modelo 3D. & \texttt{SS05}, \texttt{SS06}, \texttt{SS07} \\
+    \textbf{João Paulo Carneiro Fialho} & Firmware DSP C++17 na \texttt{STM32H723VG} (biblioteca expansível, mapeamento dinâmico, \textit{crossfade}) e UART. & \texttt{SS01}, \texttt{SS02} \\
+    \textbf{Isabelle Lavínia dos Anjos Confessor} & Firmware IoT no \texttt{ESP32} (Wi-Fi/MQTT), aplicação Web de configuração e documentação técnica. & \texttt{SS02}, \texttt{SS01} \\
+    \textbf{Arthur Ramalho Souza Alves} & Integração do codec \texttt{CS4272}, painel físico (\texttt{SW1..SW4} e LEDs) e ensaios instrumentados. & \texttt{SS03}, \texttt{SS04}, \texttt{SS07} \\
+    \textbf{Rodrigues Matheus Lima} & Projeto elétrico, esquemáticos KiCad, simulações SPICE, alimentação/proteções e modelo 3D. & \texttt{SS05}, \texttt{SS06}, \texttt{SS07} \\
     \bottomrule
   \end{tabularx}
   \fonte{Elaborado pelos autores (2026).}

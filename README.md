@@ -107,10 +107,10 @@ flowchart LR
 
 ## Equipe de Desenvolvimento
 
-- **Arthur Ramalho**
-- **Isabelle Lavínia**
-- **João Paulo**
-- **Rodrigues Matheus**
+- **Arthur Ramalho Souza Alves**
+- **Isabelle Lavínia dos Anjos Confessor**
+- **João Paulo Carneiro Fialho**
+- **Rodrigues Matheus Lima**
 
 > O desenvolvimento e a padronização do firmware seguem rigorosamente as normas de codificação do manual *Assert Capacita v1.0* (Polo de Inovação IFPB).
 
