@@ -82,7 +82,7 @@ def draw_plot(d: ImageDraw.ImageDraw, box, x_data, curves, xlabel: str, ylabel: 
         pts = [
             (
                 x0 + (float(x_data[i]) - xmin) / (xmax - xmin) * (x1 - x0),
-                y1 - (float(y_arr[i]) - ymin) / (ymax - ymin) * (y1 - y0),
+                y1 - (float(np.clip(y_arr[i], ymin, ymax)) - ymin) / (ymax - ymin) * (y1 - y0),
             )
             for i in range(len(x_data))
         ]
@@ -207,10 +207,47 @@ def gen_sim6_dsp_delay():
         img.save(p)
 
 
+def gen_sim7_hiz_buffer():
+    # Modelo RLC de captador passivo de guitarra (Rs=6.5k, Ls=2.5H, Ctot=600pF)
+    # Compara entrada baixa impedancia (10k) vs Buffer Hi-Z TL072 (1M)
+    freqs = np.geomspace(50.0, 20000.0, 500)
+    w = 2.0 * np.pi * freqs
+    Rs, Ls, Ctot = 6500.0, 2.5, 600e-12
+
+    def mag_db(Rload: float) -> np.ndarray:
+        Z_ser = Rs + 1j * w * Ls
+        Z_par = 1.0 / (1.0 / Rload + 1j * w * Ctot)
+        H = Z_par / (Z_ser + Z_par)
+        return 20.0 * np.log10(np.maximum(np.abs(H), 1e-6))
+
+    db_1m = mag_db(1e6)
+    db_100k = mag_db(100e3)
+    db_10k = mag_db(10e3)
+    log_f = np.log10(freqs)
+
+    img, d = make_canvas(
+        "SIMULACAO 7: IMPEDANCIA DE ENTRADA HI-Z (BUFFER TL072 1 MOhm vs. 10 kOhm)",
+        "Captador passivo (Rs = 6.5 kOhm, Ls = 2.5 H, Ccabo+Cp = 600 pF) | Preservacao de agudos na faixa 50 Hz - 20 kHz",
+    )
+    draw_plot(
+        d, (95, 130, 1540, 885), log_f,
+        [(db_1m, BLUE, "Com Buffer Hi-Z TL072 (Rin = 1 MOhm) - timbre preservado"),
+         (db_100k, ORANGE, "Entrada media (Rin = 100 kOhm) - perda moderada"),
+         (db_10k, RED, "Sem Buffer Hi-Z (Rin = 10 kOhm) - perda > 6 dB em agudos")],
+        "log10(Frequencia em Hz)  [2.0=100 Hz | 3.0=1 kHz | 3.6=4 kHz | 4.0=10 kHz]",
+        "Ganho (dB)",
+        "Resposta em Frequencia do Captador Passivo por Impedancia de Carga (50 Hz a 20 kHz)",
+        ymin=-24.0, ymax=18.0,
+    )
+    for p in (DIR_SIM / "Simulacao_07_Buffer_HiZ_Captador_Guitarra.png", DIR_FIG / "sim7_buffer_hiz.png"):
+        img.save(p)
+
+
 def main():
     gen_sim5_power()
     gen_sim6_dsp_delay()
-    print("Simulacoes 05 e 06 geradas com sucesso.")
+    gen_sim7_hiz_buffer()
+    print("Simulacoes 05, 06 e 07 geradas com sucesso.")
 
 
 if __name__ == "__main__":

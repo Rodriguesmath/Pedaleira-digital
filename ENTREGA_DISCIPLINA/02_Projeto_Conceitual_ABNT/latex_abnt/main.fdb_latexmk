@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex main"] 1796349317.14258 "main.aux" "main.bbl" "main" 1796349319.94921 0
+["bibtex main"] 1796351740.05478 "main.aux" "main.bbl" "main" 1796351742.86647 0
   "./referencias.bib" 1796346331.37098 2347 01ceeb3b1411f11710e1a81de8799693 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bib/abntex2/abntex2-options.bib" 1357081713 5396 4eb260dac60f150ae608d45252853090 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/abntex2/abntex2-alf.bst" 1543183680 60064 0819ac8568f9a482510a46e3a8a6f605 ""
-  "main.aux" 1796349319.58023 37493 99f459a9ff9db5fb0447adc7cca8e73a "pdflatex"
+  "main.aux" 1796351742.50317 38068 5f84607347d2e1327c38f1890f1de664 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796349317.19857 "main.tex" "main.pdf" "main" 1796349319.94943 0
+["pdflatex"] 1796351740.10969 "main.tex" "main.pdf" "main" 1796351742.86668 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1254269338 2375 baa924870cfb487815765f9094cf3728 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1202520719 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc" 1202520719 2840 216e6e45ad352e2456e1149f28885bee ""
@@ -273,15 +273,16 @@
   "figuras/sim2_clamp_ativo_adc.png" 1796346331.35598 284848 11dd46464a54edcefd17d6b9d25cab95 ""
   "figuras/sim4_bode_cadeia_analogica.png" 1796346331.35798 244622 19f2dde8f238e6a464af70806e9d59e2 ""
   "figuras/sim5_dsp_overdrive_eq.png" 1796346331.35898 369276 964c4235cc42b94a31f99943af87037a ""
-  "figuras/sim5_regulacao_referencias.png" 1796349262.0028 73660 a3b753272d79fabf962f8a4ad9058efe ""
+  "figuras/sim5_regulacao_referencias.png" 1796351462.35795 73660 a3b753272d79fabf962f8a4ad9058efe ""
   "figuras/sim6_dsp_crossfade_antipop.png" 1796346331.35998 344611 c307373b1e65e6100ad6f82d6a3089a5 ""
-  "figuras/sim6_dsp_delay_cadeia.png" 1796349262.2908 65575 67b8795bd501b78e2a38f292cd926d42 ""
-  "main.aux" 1796349319.58023 37493 99f459a9ff9db5fb0447adc7cca8e73a "pdflatex"
-  "main.bbl" 1796349317.19225 2192 c71f259792d231b90fa4e11d14b90724 "bibtex main"
-  "main.lof" 1796349319.59323 2517 e9ca896302244f8348096da3e2c77deb "pdflatex"
-  "main.lot" 1796349319.59323 2234 5281935e55f562c6024dc8aa6201c71a "pdflatex"
-  "main.tex" 1796349284.55658 61601 0aec74f73fee7a6d087b196a14d52c07 ""
-  "main.toc" 1796349319.59323 4252 5b9d79608d7f4a6ba77ff7f54152a969 "pdflatex"
+  "figuras/sim6_dsp_delay_cadeia.png" 1796351462.68195 65575 67b8795bd501b78e2a38f292cd926d42 ""
+  "figuras/sim7_buffer_hiz.png" 1796351462.74894 52826 95cf21a42de32f40590b4a1a86b2d29a ""
+  "main.aux" 1796351742.50317 38068 5f84607347d2e1327c38f1890f1de664 "pdflatex"
+  "main.bbl" 1796351740.10319 2192 c71f259792d231b90fa4e11d14b90724 "bibtex main"
+  "main.lof" 1796351742.51716 2795 83124b0fa590868ddd1964a404a0f419 "pdflatex"
+  "main.lot" 1796351742.51716 2234 24b6e69ec56ce64090f151200b20b023 "pdflatex"
+  "main.tex" 1796351724.20835 62699 0268dd1661a83d69416a57282dd0a7dd ""
+  "main.toc" 1796351742.51716 4252 93bfb602fbddcaa4108735b3223b23a1 "pdflatex"
   (generated)
   "main.aux"
   "main.fls"

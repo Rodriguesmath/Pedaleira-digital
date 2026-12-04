@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 02:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1506,37 +1506,37 @@ as been already used, duplicate ignored
 l.431 \chapter
               {Projeto Mecânico e de Circuito Impresso}]
 Cap\'{\i }tulo 4.
-<figuras/render1_isometrica_externa.png, id=369, 1606.0pt x 1023.825pt>
+<figuras/render1_isometrica_externa.png, id=373, 1606.0pt x 1023.825pt>
 File: figuras/render1_isometrica_externa.png Graphic file (type png)
 <use figuras/render1_isometrica_externa.png>
 Package pdftex.def Info: figuras/render1_isometrica_externa.png  used on input 
 line 457.
 (pdftex.def)             Requested size: 382.19833pt x 243.64525pt.
-<figuras/render2_vista_explodida_interna.png, id=370, 1606.0pt x 1023.825pt>
+<figuras/render2_vista_explodida_interna.png, id=374, 1606.0pt x 1023.825pt>
 File: figuras/render2_vista_explodida_interna.png Graphic file (type png)
 <use figuras/render2_vista_explodida_interna.png>
 Package pdftex.def Info: figuras/render2_vista_explodida_interna.png  used on i
 nput line 460.
 (pdftex.def)             Requested size: 382.19833pt x 243.64525pt.
-<figuras/render3_painel_superior.png, id=371, 1606.0pt x 1023.825pt>
+<figuras/render3_painel_superior.png, id=375, 1606.0pt x 1023.825pt>
 File: figuras/render3_painel_superior.png Graphic file (type png)
 <use figuras/render3_painel_superior.png>
 Package pdftex.def Info: figuras/render3_painel_superior.png  used on input lin
 e 463.
 (pdftex.def)             Requested size: 382.19833pt x 243.64525pt.
-<figuras/render4_conectores_laterais.png, id=372, 1606.0pt x 1023.825pt>
+<figuras/render4_conectores_laterais.png, id=376, 1606.0pt x 1023.825pt>
 File: figuras/render4_conectores_laterais.png Graphic file (type png)
 <use figuras/render4_conectores_laterais.png>
 Package pdftex.def Info: figuras/render4_conectores_laterais.png  used on input
  line 466.
 (pdftex.def)             Requested size: 382.19833pt x 243.64525pt.
-<figuras/pcb_mvp_reva_3d_top.png, id=375, 1573.88pt x 1067.99pt>
+<figuras/pcb_mvp_reva_3d_top.png, id=379, 1573.88pt x 1067.99pt>
 File: figuras/pcb_mvp_reva_3d_top.png Graphic file (type png)
 <use figuras/pcb_mvp_reva_3d_top.png>
 Package pdftex.def Info: figuras/pcb_mvp_reva_3d_top.png  used on input line 47
 2.
 (pdftex.def)             Requested size: 382.19833pt x 259.33763pt.
-<figuras/pcb_mvp_reva_3d_bottom.png, id=376, 1573.88pt x 1067.99pt>
+<figuras/pcb_mvp_reva_3d_bottom.png, id=380, 1573.88pt x 1067.99pt>
 File: figuras/pcb_mvp_reva_3d_bottom.png Graphic file (type png)
 <use figuras/pcb_mvp_reva_3d_bottom.png>
 Package pdftex.def Info: figuras/pcb_mvp_reva_3d_bottom.png  used on input line
@@ -1594,36 +1594,6 @@ l.478 \chapter
               {Verificação por Simulação Elétrica e de Sinais} <./figuras/
 pcb_mvp_reva_3d_top.png> <./figuras/pcb_mvp_reva_3d_bottom.png>]
 Cap\'{\i }tulo 5.
-<figuras/sim2_clamp_ativo_adc.png, id=418, 1806.75pt x 1124.2pt>
-File: figuras/sim2_clamp_ativo_adc.png Graphic file (type png)
-<use figuras/sim2_clamp_ativo_adc.png>
-Package pdftex.def Info: figuras/sim2_clamp_ativo_adc.png  used on input line 5
-07.
-(pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-<figuras/sim4_bode_cadeia_analogica.png, id=419, 1806.75pt x 1124.2pt>
-File: figuras/sim4_bode_cadeia_analogica.png Graphic file (type png)
-<use figuras/sim4_bode_cadeia_analogica.png>
-Package pdftex.def Info: figuras/sim4_bode_cadeia_analogica.png  used on input 
-line 510.
-(pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-<figuras/sim5_regulacao_referencias.png, id=420, 1606.0pt x 963.6pt>
-File: figuras/sim5_regulacao_referencias.png Graphic file (type png)
-<use figuras/sim5_regulacao_referencias.png>
-Package pdftex.def Info: figuras/sim5_regulacao_referencias.png  used on input 
-line 513.
-(pdftex.def)             Requested size: 400.40222pt x 240.23776pt.
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 516.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 516.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 516.
-
 [23
 
 
@@ -1632,83 +1602,123 @@ pdfTeX warning (ext4): destination with the same identifier (name{table.5.11})
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.519   \item \textbf
-                     {Overdrive e EQ 3 Bandas (Figura~\ref{fig:sim5})}: \tex...
-] [24
+l.507 \end{itemize}
+                   ]
+<figuras/sim2_clamp_ativo_adc.png, id=430, 1806.75pt x 1124.2pt>
+File: figuras/sim2_clamp_ativo_adc.png Graphic file (type png)
+<use figuras/sim2_clamp_ativo_adc.png>
+Package pdftex.def Info: figuras/sim2_clamp_ativo_adc.png  used on input line 5
+09.
+(pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
+<figuras/sim4_bode_cadeia_analogica.png, id=431, 1806.75pt x 1124.2pt>
+File: figuras/sim4_bode_cadeia_analogica.png Graphic file (type png)
+<use figuras/sim4_bode_cadeia_analogica.png>
+Package pdftex.def Info: figuras/sim4_bode_cadeia_analogica.png  used on input 
+line 512.
+(pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
+<figuras/sim5_regulacao_referencias.png, id=432, 1606.0pt x 963.6pt>
+File: figuras/sim5_regulacao_referencias.png Graphic file (type png)
+<use figuras/sim5_regulacao_referencias.png>
+Package pdftex.def Info: figuras/sim5_regulacao_referencias.png  used on input 
+line 515.
+(pdftex.def)             Requested size: 400.40222pt x 240.23776pt.
+<figuras/sim7_buffer_hiz.png, id=433, 1606.0pt x 963.6pt>
+File: figuras/sim7_buffer_hiz.png Graphic file (type png)
+<use figuras/sim7_buffer_hiz.png>
+Package pdftex.def Info: figuras/sim7_buffer_hiz.png  used on input line 518.
+(pdftex.def)             Requested size: 400.40222pt x 240.23776pt.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 521.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 521.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 521.
+
+[24
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.9}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.519   \item \textbf
-                     {Overdrive e EQ 3 Bandas (Figura~\ref{fig:sim5})}: \tex...
-
+l.527 \end{itemize}
+                    <./figuras/sim2_clamp_ativo_adc.png (PNG copy)>] [25
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.10})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.519   \item \textbf
-                     {Overdrive e EQ 3 Bandas (Figura~\ref{fig:sim5})}: \tex...
- <./figuras/sim2_clamp_ativo_adc.png (PNG copy)> <./figuras/sim4_bode_cadeia_an
-alogica.png (PNG copy)>]
-<figuras/sim5_dsp_overdrive_eq.png, id=434, 1806.75pt x 1124.2pt>
-File: figuras/sim5_dsp_overdrive_eq.png Graphic file (type png)
-<use figuras/sim5_dsp_overdrive_eq.png>
-Package pdftex.def Info: figuras/sim5_dsp_overdrive_eq.png  used on input line 
-524.
-(pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-<figuras/sim6_dsp_crossfade_antipop.png, id=435, 1806.75pt x 1124.2pt>
-File: figuras/sim6_dsp_crossfade_antipop.png Graphic file (type png)
-<use figuras/sim6_dsp_crossfade_antipop.png>
-Package pdftex.def Info: figuras/sim6_dsp_crossfade_antipop.png  used on input 
-line 527.
-(pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
-<figuras/sim6_dsp_delay_cadeia.png, id=436, 1606.0pt x 963.6pt>
-File: figuras/sim6_dsp_delay_cadeia.png Graphic file (type png)
-<use figuras/sim6_dsp_delay_cadeia.png>
-Package pdftex.def Info: figuras/sim6_dsp_delay_cadeia.png  used on input line 
-530.
-(pdftex.def)             Requested size: 400.40222pt x 240.23776pt.
- [25
+l.527 \end{itemize}
+                   
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.11})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.533 \chapter
-              {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
-uras/sim5_regulacao_referencias.png (PNG copy)>] [26
+l.527 \end{itemize}
+                    <./figuras/sim4_bode_cadeia_analogica.png (PNG copy)> <./fi
+guras/sim5_regulacao_referencias.png (PNG copy)>]
+<figuras/sim5_dsp_overdrive_eq.png, id=448, 1806.75pt x 1124.2pt>
+File: figuras/sim5_dsp_overdrive_eq.png Graphic file (type png)
+<use figuras/sim5_dsp_overdrive_eq.png>
+Package pdftex.def Info: figuras/sim5_dsp_overdrive_eq.png  used on input line 
+529.
+(pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
+<figuras/sim6_dsp_crossfade_antipop.png, id=449, 1806.75pt x 1124.2pt>
+File: figuras/sim6_dsp_crossfade_antipop.png Graphic file (type png)
+<use figuras/sim6_dsp_crossfade_antipop.png>
+Package pdftex.def Info: figuras/sim6_dsp_crossfade_antipop.png  used on input 
+line 532.
+(pdftex.def)             Requested size: 400.40222pt x 249.12592pt.
+<figuras/sim6_dsp_delay_cadeia.png, id=450, 1606.0pt x 963.6pt>
+File: figuras/sim6_dsp_delay_cadeia.png Graphic file (type png)
+<use figuras/sim6_dsp_delay_cadeia.png>
+Package pdftex.def Info: figuras/sim6_dsp_delay_cadeia.png  used on input line 
+535.
+(pdftex.def)             Requested size: 400.40222pt x 240.23776pt.
+ [26
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.12})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.533 \chapter
-              {Planejamento, Metodologia de Testes e Análise de Riscos}
+l.538 \chapter
+              {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
+uras/sim7_buffer_hiz.png (PNG copy)>] [27
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.13})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.533 \chapter
-              {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
-uras/sim5_dsp_overdrive_eq.png (PNG copy)> <./figuras/sim6_dsp_crossfade_antipo
-p.png (PNG copy)>] [27
+l.538 \chapter
+              {Planejamento, Metodologia de Testes e Análise de Riscos}
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.14})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.533 \chapter
+l.538 \chapter
+              {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
+uras/sim5_dsp_overdrive_eq.png (PNG copy)> <./figuras/sim6_dsp_crossfade_antipo
+p.png (PNG copy)>] [28
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.15})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.538 \chapter
               {Planejamento, Metodologia de Testes e Análise de Riscos} <./fig
 uras/sim6_dsp_delay_cadeia.png (PNG copy)>]
 Cap\'{\i }tulo 6.
 
-Overfull \hbox (3.3408pt too wide) in paragraph at lines 556--556
+Overfull \hbox (3.3408pt too wide) in paragraph at lines 561--561
  []|\T1/lmr/bx/n/10 (-20) Item| 
  []
 
 
-Overfull \hbox (6.37004pt too wide) in paragraph at lines 577--577
+Overfull \hbox (6.37004pt too wide) in paragraph at lines 582--582
 []|\T1/lmr/m/n/10 (-20) Arquitetura/CAD|  
  []
 
-[28
+[29
 
 
 
@@ -1716,67 +1726,67 @@ pdfTeX warning (ext4): destination with the same identifier (name{table.6.12})
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.631 
+l.636 
       ]
-Overfull \hbox (10.83325pt too wide) in paragraph at lines 649--649
+Overfull \hbox (10.83325pt too wide) in paragraph at lines 654--654
  []|\T1/lmr/bx/n/10 (-20) Sev./Prob.| 
  []
 
 
-Overfull \hbox (24.93202pt too wide) in paragraph at lines 671--672
+Overfull \hbox (24.93202pt too wide) in paragraph at lines 676--677
 []\T1/lmr/m/n/12 (-20) O c�digo-fonte e a do-cu-men-ta-��o encontram-se em [][]
 $<[]https : / / github . com / Rodriguesmath /
  []
 
 
-Overfull \hbox (20.47523pt too wide) in paragraph at lines 674--674
+Overfull \hbox (20.47523pt too wide) in paragraph at lines 679--679
 []\T1/lmtt/m/n/12 |-- docs/                     # Requisitos, escopo, protocolo
 s e esquematicos[] 
  []
 
-[29
+[30
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.13}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.674 ...isitos, escopo, protocolos e esquematicos
+l.679 ...isitos, escopo, protocolos e esquematicos
                                                   
-pdfTeX warning (ext4): destination with the same identifier (name{figure.6.15})
+pdfTeX warning (ext4): destination with the same identifier (name{figure.6.16})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.674 ...isitos, escopo, protocolos e esquematicos
-                                                  ] [30
+l.679 ...isitos, escopo, protocolos e esquematicos
+                                                  ] [31
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.14}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.674 ...isitos, escopo, protocolos e esquematicos
+l.679 ...isitos, escopo, protocolos e esquematicos
                                                   
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.15}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.674 ...isitos, escopo, protocolos e esquematicos
+l.679 ...isitos, escopo, protocolos e esquematicos
                                                   ]
-Overfull \hbox (14.30023pt too wide) in paragraph at lines 676--676
+Overfull \hbox (14.30023pt too wide) in paragraph at lines 681--681
 []\T1/lmtt/m/n/12 |-- app/                      # Aplicacao Web e servico MQTT 
 de configuracao[] 
  []
 
 
-Overfull \hbox (63.70026pt too wide) in paragraph at lines 677--677
+Overfull \hbox (63.70026pt too wide) in paragraph at lines 682--682
 []\T1/lmtt/m/n/12 |-- ENTREGA_DISCIPLINA/       # Documentacao ABNT, esquematic
 os, 3D/PCB e simulacoes[] 
  []
 
-(./main.bbl [31
+(./main.bbl [32
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.16}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.3 ...th{\labelsep}{0pt}\begin{thebibliography}{}
-                                                  ] [32
+                                                  ] [33
 pdfTeX warning (ext4): destination with the same identifier (name{table.6.17}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -1784,173 +1794,173 @@ has been already used, duplicate ignored
 l.3 ...th{\labelsep}{0pt}\begin{thebibliography}{}
                                                   ]
 bibitemlist
-) [33
+) [34
 
 
-] [34
+] [35
 
 
 ]
 ANEXO A.
-<figuras/pedaleira_prototipo_esquematico.pdf, id=562, 845.1575pt x 597.23125pt>
+<figuras/pedaleira_prototipo_esquematico.pdf, id=575, 845.1575pt x 597.23125pt>
 
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf  used on i
-nput line 737.
+nput line 742.
 (pdftex.def)             Requested size: 845.15544pt x 597.22978pt.
-<figuras/pedaleira_prototipo_esquematico.pdf, id=564, page=1, 845.1575pt x 597.
+<figuras/pedaleira_prototipo_esquematico.pdf, id=577, page=1, 845.1575pt x 597.
 23125pt>
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf, page 1>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page1 us
-ed on input line 737.
+ed on input line 742.
 (pdftex.def)             Requested size: 845.15544pt x 597.22978pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf, page 1>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page1 us
-ed on input line 737.
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-[35
+[36
 
 
 ]
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf, page 1>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page1 us
-ed on input line 737.
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf, page 1>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page1 us
-ed on input line 737.
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf, page 1>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page1 us
-ed on input line 737.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
- [36
-
- <./figuras/pedaleira_prototipo_esquematico.pdf>]
-<figuras/pedaleira_prototipo_esquematico.pdf, id=588, page=2, 845.1575pt x 597.
-23125pt>
-File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 2>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page2 us
-ed on input line 737.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 2>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page2 us
-ed on input line 737.
-(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
-File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 2>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page2 us
-ed on input line 737.
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [37
 
  <./figuras/pedaleira_prototipo_esquematico.pdf>]
-<figuras/pedaleira_prototipo_esquematico.pdf, id=593, page=3, 845.1575pt x 597.
+<figuras/pedaleira_prototipo_esquematico.pdf, id=601, page=2, 845.1575pt x 597.
 23125pt>
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 3>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page3 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 2>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page2 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 3>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page3 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 2>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page2 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 3>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page3 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 2>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page2 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [38
 
  <./figuras/pedaleira_prototipo_esquematico.pdf>]
-<figuras/pedaleira_prototipo_esquematico.pdf, id=598, page=4, 845.1575pt x 597.
+<figuras/pedaleira_prototipo_esquematico.pdf, id=606, page=3, 845.1575pt x 597.
 23125pt>
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 4>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page4 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 3>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page3 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 4>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page4 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 3>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page3 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 4>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page4 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 3>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page3 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [39
 
  <./figuras/pedaleira_prototipo_esquematico.pdf>]
-<figuras/pedaleira_prototipo_esquematico.pdf, id=603, page=5, 845.1575pt x 597.
+<figuras/pedaleira_prototipo_esquematico.pdf, id=611, page=4, 845.1575pt x 597.
 23125pt>
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 5>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page5 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 4>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page4 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 5>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page5 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 4>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page4 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 5>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page5 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 4>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page4 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [40
 
  <./figuras/pedaleira_prototipo_esquematico.pdf>]
-<figuras/pedaleira_prototipo_esquematico.pdf, id=608, page=6, 845.1575pt x 597.
+<figuras/pedaleira_prototipo_esquematico.pdf, id=616, page=5, 845.1575pt x 597.
 23125pt>
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 6>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page6 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 5>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page5 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 6>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page6 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 5>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page5 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
-<use figuras/pedaleira_prototipo_esquematico.pdf, page 6>
-Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page6 us
-ed on input line 737.
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 5>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page5 us
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
  [41
 
  <./figuras/pedaleira_prototipo_esquematico.pdf>]
-<figuras/pedaleira_prototipo_esquematico.pdf, id=613, page=7, 845.1575pt x 597.
+<figuras/pedaleira_prototipo_esquematico.pdf, id=621, page=6, 845.1575pt x 597.
+23125pt>
+File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 6>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page6 us
+ed on input line 742.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 6>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page6 us
+ed on input line 742.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
+<use figuras/pedaleira_prototipo_esquematico.pdf, page 6>
+Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page6 us
+ed on input line 742.
+(pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
+ [42
+
+ <./figuras/pedaleira_prototipo_esquematico.pdf>]
+<figuras/pedaleira_prototipo_esquematico.pdf, id=627, page=7, 845.1575pt x 597.
 23125pt>
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf, page 7>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page7 us
-ed on input line 737.
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf, page 7>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page7 us
-ed on input line 737.
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
 File: figuras/pedaleira_prototipo_esquematico.pdf Graphic file (type pdf)
 <use figuras/pedaleira_prototipo_esquematico.pdf, page 7>
 Package pdftex.def Info: figuras/pedaleira_prototipo_esquematico.pdf , page7 us
-ed on input line 737.
+ed on input line 742.
 (pdftex.def)             Requested size: 597.61578pt x 422.30568pt.
- [42
+ [43
 
  <./figuras/pedaleira_prototipo_esquematico.pdf>]
 \tf@lof=\write5
@@ -1969,11 +1979,11 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 31588 strings out of 466912
- 579115 string characters out of 5401877
- 1070058 words of memory out of 5000000
- 60133 multiletter control sequences out of 15000+600000
- 745806 words of font info for 257 fonts, out of 8000000 for 9000
+ 31602 strings out of 466912
+ 579429 string characters out of 5401877
+ 1071421 words of memory out of 5000000
+ 60141 multiletter control sequences out of 15000+600000
+ 745990 words of font info for 259 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,17n,107p,1684b,901s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/lo
@@ -1998,10 +2008,10 @@ c/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt1
 2.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt8.pfb></usr
 /local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt9.pfb></usr/local/texl
 ive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (43 pages, 2690334 bytes).
+Output written on main.pdf (44 pages, 2747432 bytes).
 PDF statistics:
- 927 PDF objects out of 1000 (max. 8388607)
- 729 compressed objects within 8 object streams
- 149 named destinations out of 1000 (max. 500000)
- 65547 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 941 PDF objects out of 1000 (max. 8388607)
+ 739 compressed objects within 8 object streams
+ 151 named destinations out of 1000 (max. 500000)
+ 65552 words of extra memory for PDF output out of 74296 (max. 10000000)
 
