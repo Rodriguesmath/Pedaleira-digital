@@ -2,7 +2,7 @@
 
 **Instituição:** Instituto Federal de Educação, Ciência e Tecnologia da Paraíba (IFPB) — Campus Campina Grande  
 **Disciplina:** Técnicas de Prototipagem  
-**Curso / Turma:** Engenharia Elétrica / Engenharia de Computação — Turma 2026.2  
+**Curso / Turma:** Bacharelado em Engenharia de Computação — Turma 2026.2  
 **Projeto:** Pedaleira Digital de Efeitos para Instrumentos Musicais (`PED-DIGITAL`)  
 **Equipe:** Arthur Ramalho, Isabelle Lavínia, João Paulo, Rodrigues Matheus  
 **Data:** Novembro/2026  
@@ -26,7 +26,7 @@ A presente versão (**v1.1.0**) incorpora a evolução de engenharia consolidada
 | **Nome / Sigla da Solução** | `PED-DIGITAL` |
 | **Integrantes da Equipe** | Arthur Ramalho, Isabelle Lavínia, João Paulo, Rodrigues Matheus |
 | **Turma** | Técnicas de Prototipagem — 2026.2 |
-| **Curso** | Engenharia Elétrica / Engenharia de Computação — IFPB |
+| **Curso** | Bacharelado em Engenharia de Computação — IFPB (Campus Campina Grande) |
 | **Data** | Novembro de 2026 |
 | **Versão da Documentação** | `1.1.0` (Alinhada à Revisão Elétrica `Rev 4.10 — Gate B`) |
 
