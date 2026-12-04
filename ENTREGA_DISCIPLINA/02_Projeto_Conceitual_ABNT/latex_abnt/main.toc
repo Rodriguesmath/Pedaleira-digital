@@ -8,43 +8,43 @@
 \contentsline {section}{\numberline {1.4}Contexto e Justificativa}{9}{section.1.4}%
 \contentsline {section}{\numberline {1.5}Definição do Problema}{9}{section.1.5}%
 \contentsline {subsection}{\numberline {1.5.1}Pergunta de Projeto}{9}{subsection.1.5.1}%
-\contentsline {section}{\numberline {1.6}Público-Alvo}{10}{section.1.6}%
+\contentsline {section}{\numberline {1.6}Público-Alvo}{9}{section.1.6}%
 \contentsline {section}{\numberline {1.7}Objetivo Geral}{10}{section.1.7}%
 \contentsline {section}{\numberline {1.8}Objetivos Específicos}{10}{section.1.8}%
-\contentsline {chapter}{\chapternumberline {2}Requisitos e Escopo do Sistema}{12}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Requisitos Funcionais (RF)}{12}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Requisitos Não Funcionais (RNF)}{12}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Escopo Positivo (O que SERÁ implementado)}{13}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Escopo Negativo (O que NÃO será implementado)}{13}{section.2.4}%
-\contentsline {chapter}{\chapternumberline {3}Arquitetura Eletroeletrônica e Computacional}{15}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Diagrama Conceitual}{15}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Arquitetura Preliminar}{15}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Divisão em Subsistemas}{15}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Seleção e Justificativa dos Componentes}{17}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Consulta aos Datasheets}{17}{section.3.5}%
-\contentsline {section}{\numberline {3.6}Tecnologias de Software}{18}{section.3.6}%
-\contentsline {section}{\numberline {3.7}Fluxo de Dados e Sistema de Alimentação}{18}{section.3.7}%
-\contentsline {chapter}{\chapternumberline {4}Projeto Mecânico e de Circuito Impresso}{20}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Especificação Mecânica e Modelagem Paramétrica}{20}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Renderizações Conceituais do Gabinete}{20}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Projeto de Placa de Circuito Impresso (PCB MVP Rev.~A)}{20}{section.4.3}%
-\contentsline {chapter}{\chapternumberline {5}Verificação por Simulação Elétrica e de Sinais}{25}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Síntese das Simulações Realizadas}{25}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Validação Elétrica da Infraestrutura Analógica e Proteções (SPICE)}{25}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Validação Funcional dos Algoritmos DSP (C++17, $f_s = 48\text { kHz}$)}{26}{section.5.3}%
-\contentsline {chapter}{\chapternumberline {6}Planejamento, Metodologia de Testes e Análise de Riscos}{30}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Orçamento Inicial}{30}{section.6.1}%
-\contentsline {section}{\numberline {6.2}Planejamento e Cronograma}{30}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Estratégia de Prototipagem}{31}{section.6.3}%
-\contentsline {section}{\numberline {6.4}Plano Inicial de Testes}{31}{section.6.4}%
-\contentsline {section}{\numberline {6.5}Riscos Técnicos}{31}{section.6.5}%
-\contentsline {section}{\numberline {6.6}Organização da Equipe}{33}{section.6.6}%
-\contentsline {section}{\numberline {6.7}Repositório do Projeto}{33}{section.6.7}%
-\contentsline {section}{\numberline {6.8}Registro do Desenvolvimento e Próximos Passos}{33}{section.6.8}%
-\contentsline {section}{\numberline {6.9}Checklist para Entrega}{34}{section.6.9}%
+\contentsline {chapter}{\chapternumberline {2}Requisitos e Escopo do Sistema}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Requisitos Funcionais (RF)}{11}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Requisitos Não Funcionais (RNF)}{11}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Escopo Positivo (O que SERÁ implementado)}{11}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Escopo Negativo (O que NÃO será implementado)}{12}{section.2.4}%
+\contentsline {chapter}{\chapternumberline {3}Arquitetura Eletroeletrônica e Computacional}{13}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Diagrama Conceitual}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Arquitetura Preliminar}{13}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Divisão em Subsistemas}{13}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Seleção e Justificativa dos Componentes}{13}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Consulta aos Datasheets}{15}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Tecnologias de Software}{15}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Fluxo de Dados e Sistema de Alimentação}{15}{section.3.7}%
+\contentsline {chapter}{\chapternumberline {4}Projeto Mecânico e de Circuito Impresso}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Especificação Mecânica e Modelagem Paramétrica}{17}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Renderizações Conceituais do Gabinete}{17}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Projeto de Placa de Circuito Impresso (PCB MVP Rev.~A)}{17}{section.4.3}%
+\contentsline {chapter}{\chapternumberline {5}Verificação por Simulação Elétrica e de Sinais}{21}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Síntese das Simulações Realizadas}{21}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Validação Elétrica da Infraestrutura Analógica e Proteções (SPICE)}{21}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Validação Funcional dos Algoritmos DSP (C++17, $f_s = 48\text { kHz}$)}{24}{section.5.3}%
+\contentsline {chapter}{\chapternumberline {6}Planejamento, Metodologia de Testes e Análise de Riscos}{26}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Orçamento Inicial}{26}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Planejamento e Cronograma}{26}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Estratégia de Prototipagem}{26}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Plano Inicial de Testes}{26}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Riscos Técnicos}{28}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Organização da Equipe}{28}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Repositório do Projeto}{28}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Registro do Desenvolvimento e Próximos Passos}{29}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Checklist para Entrega}{29}{section.6.9}%
 \vspace {\cftbeforepartskip }
-\contentsline {chapter}{Refer\^encias}{35}{chapter*.11}%
+\contentsline {chapter}{Refer\^encias}{31}{chapter*.11}%
 \cftinsert {AAA}
 \renewcommand *{\cftappendixname }{ANEXO \space }
-\contentsline {part}{Anexos}{36}{section*.12}%
-\contentsline {appendix}{\chapternumberline {A}Diagramas Esquemáticos do Circuito Eletrônico}{37}{appendix.anexochapback.1}%
+\contentsline {part}{Anexos}{32}{section*.12}%
+\contentsline {appendix}{\chapternumberline {A}Diagramas Esquemáticos do Circuito Eletrônico}{33}{appendix.anexochapback.1}%
