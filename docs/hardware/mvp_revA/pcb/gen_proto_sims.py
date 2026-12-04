@@ -152,12 +152,30 @@ def gen_sim5_power():
         img.save(p)
 
 
+def draw_echo_markers(d: ImageDraw.ImageDraw, box, xmin: float, xmax: float, markers):
+    x0, y0, x1, y1 = box
+    for t_val, text in markers:
+        px = x0 + (t_val - xmin) / (xmax - xmin) * (x1 - x0)
+        for y in range(y0 + 6, y1 - 6, 10):
+            d.line([(px, y), (px, min(y + 5, y1 - 6))], fill=(148, 163, 184), width=1)
+        d.text((px + 4, y1 - 22), text, fill=AXIS, font=F_SM)
+
+
 def gen_sim6_dsp_delay():
     fs = 48000.0
     n_total = 26400  # 550 ms @ 48 kHz
     t = np.arange(n_total, dtype=np.float32) / fs
-    env = np.where(t < 0.035, np.sin(np.pi * t / 0.035), 0.0).astype(np.float32)
-    dry = (0.65 * env * np.sin(2.0 * np.pi * 440.0 * t)).astype(np.float32)
+    # Nota dedilhada realista (corda La2 = 110 Hz): ataque rapido (2 ms) + decaimento exponencial (tau = 20 ms)
+    t_atk = 0.002
+    env = np.where(
+        t < t_atk,
+        t / t_atk,
+        np.where(t < 0.085, np.exp(-(t - t_atk) / 0.020), 0.0),
+    ).astype(np.float32)
+    # Suaviza cauda final (75..85 ms) para zerar sem degrau
+    tail = np.where((t >= 0.075) & (t < 0.085), 1.0 - (t - 0.075) / 0.010, 1.0).astype(np.float32)
+    env = env * tail
+    dry = (0.72 * env * np.sin(2.0 * np.pi * 110.0 * t)).astype(np.float32)
 
     # DspDelay: delay = 120 ms (5760 amostras), feedback = 0.55, mix = 0.50
     delay_samples = int(0.120 * fs)
@@ -170,10 +188,7 @@ def gen_sim6_dsp_delay():
         dly[n] = (1.0 - mix) * dry[n] + mix * delayed
 
     # Cadeia completa: DspOverdrive (SoftLimit) -> DspEqualizer -> DspDelay
-    # SoftLimit: x / (1 + |x|) aproximado por tanh(drive * x) + ganho + delay
-    od_drive = 2.8 * dry
-    od = np.tanh(od_drive) * 0.65
-    # Delay sobre cadeia
+    od = np.tanh(3.2 * dry) * 0.72
     buf_c = np.zeros(n_total, dtype=np.float32)
     chain = np.zeros(n_total, dtype=np.float32)
     for n in range(n_total):
@@ -181,27 +196,34 @@ def gen_sim6_dsp_delay():
         buf_c[n] = np.clip(od[n] + 0.50 * delayed, -1.0, 1.0)
         chain[n] = 0.55 * od[n] + 0.45 * delayed
 
-    step = 12
+    step = 8
     t_ms, dry, dly, chain = t[::step] * 1000.0, dry[::step], dly[::step], chain[::step]
 
     img, d = make_canvas(
         "SIMULACAO 6: EFEITO DELAY (DspDelay) E CADEIA COMPLETA (C++17 @ 48 kHz)",
-        "Execucao nativa do codigo do firmware STM32H723 | Delay 120 ms (FB = 0.55, Mix = 0.50) e Cadeia Overdrive -> EQ -> Delay",
+        "Pulso de corda dedilhada (La2 = 110 Hz, ataque 2 ms + decaimento exponencial) | Delay 120 ms (FB = 0.55, Mix = 0.50)",
     )
+    box1 = (90, 125, 1540, 480)
+    box2 = (90, 565, 1540, 890)
+    markers = [(0.0, "Original (0 ms)"), (120.0, "Eco 1 (120 ms)"), (240.0, "Eco 2 (240 ms)"),
+               (360.0, "Eco 3 (360 ms)"), (480.0, "Eco 4 (480 ms)")]
     draw_plot(
-        d, (90, 125, 1540, 480), t_ms,
-        [(dly, BLUE, "Saida DspDelay (ecos em 120, 240, 360, 480 ms)"),
-         (dry, GREEN, "Sinal Limpo de Entrada (Dry, pulso 440 Hz)")],
-        "Tempo (ms)", "Amplitude", "Resposta Temporal do DspDelay (Nota de 35 ms + Repeticoes com Feedback = 0.55)",
-        ymin=-0.75, ymax=0.75,
+        d, box1, t_ms,
+        [(dly, BLUE, "Saida DspDelay (ecos decrescentes x0.55 a cada 120 ms)"),
+         (dry, GREEN, "Nota Limpa de Entrada (Dry, corda La2 110 Hz)")],
+        "Tempo (ms)", "Amplitude", "Resposta Temporal do DspDelay (Ataque Rapido + Decaimento Exponencial com Feedback = 0.55)",
+        ymin=-0.80, ymax=0.80,
     )
+    draw_echo_markers(d, box1, 0.0, 550.0, markers)
+
     draw_plot(
-        d, (90, 565, 1540, 890), t_ms,
-        [(chain, PURPLE, "Cadeia Completa Ativa: DspOverdrive -> DspEqualizer -> DspDelay"),
-         (dry, GREEN, "Sinal Limpo (Dry)")],
+        d, box2, t_ms,
+        [(chain, PURPLE, "Cadeia Completa: DspOverdrive (sustain) -> DspEqualizer -> DspDelay"),
+         (dry, GREEN, "Nota Limpa (Dry)")],
         "Tempo (ms)", "Amplitude", "Cadeia Completa dos 3 Efeitos Mapeados em SW1..SW3 (Normalizada em [-1.0, +1.0])",
         ymin=-0.95, ymax=0.95,
     )
+    draw_echo_markers(d, box2, 0.0, 550.0, markers)
 
     for p in (DIR_SIM / "Simulacao_06_DSP_Delay_Cadeia_Completa.png", DIR_FIG / "sim6_dsp_delay_cadeia.png"):
         img.save(p)
