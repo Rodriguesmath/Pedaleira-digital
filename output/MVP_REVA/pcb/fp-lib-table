@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "pedaleira_mvp")(type "KiCad")(uri "${KIPRJMOD}/pedaleira_mvp.pretty")(options "")(descr "Footprints proprios MVP"))
+)
