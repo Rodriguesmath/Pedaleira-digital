@@ -1,17 +1,17 @@
 \babel@toc {brazil}{}\relax 
 \babel@toc {brazil}{}\relax 
-\contentsline {figure}{\numberline {1}{\ignorespaces Diagrama conceitual em blocos funcionais da pedaleira digital.}}{15}{figure.3.1}%
-\contentsline {figure}{\numberline {2}{\ignorespaces Arquitetura técnica preliminar da pedaleira \texttt {PED-DIGITAL}.}}{16}{figure.3.2}%
-\contentsline {figure}{\numberline {3}{\ignorespaces Vista isométrica externa do gabinete conceitual \texttt {PED-DIGITAL}.}}{21}{figure.4.3}%
-\contentsline {figure}{\numberline {4}{\ignorespaces Vista explodida em quatro camadas da montagem interna prevista.}}{21}{figure.4.4}%
-\contentsline {figure}{\numberline {5}{\ignorespaces Vista ortográfica superior com cotas e disposição de \texttt {SW1..SW4} e \texttt {D2..D5}.}}{22}{figure.4.5}%
-\contentsline {figure}{\numberline {6}{\ignorespaces Vistas ortográficas dos conectores laterais P10 e painel traseiro (12~V DC e USBs).}}{22}{figure.4.6}%
-\contentsline {figure}{\numberline {7}{\ignorespaces Prévia 3D da face superior (\textit {Top}) da PCB \texttt {MVP Rev.~A} ($145 \times 95\text { mm}$).}}{23}{figure.4.7}%
-\contentsline {figure}{\numberline {8}{\ignorespaces Prévia 3D da face inferior (\textit {Bottom}) da PCB \texttt {MVP Rev.~A} com trilhas de soldagem.}}{24}{figure.4.8}%
-\contentsline {figure}{\numberline {9}{\ignorespaces Simulação SPICE: sequenciamento de partida, supervisor \texttt {+5VA} e intertravamento \texttt {/RST}.}}{26}{figure.5.9}%
-\contentsline {figure}{\numberline {10}{\ignorespaces Simulação SPICE: proteção ativa do ADC compensada por $V_{be}$ em cantos PVT e análise THD.}}{27}{figure.5.10}%
-\contentsline {figure}{\numberline {11}{\ignorespaces Simulação SPICE: partida \textit {anti-pop} (0--7~s) e corte rápido de saída pelo relé \texttt {K1}.}}{27}{figure.5.11}%
-\contentsline {figure}{\numberline {12}{\ignorespaces Simulação SPICE: diagrama de Bode e margens de \textit {headroom} da cadeia analógica.}}{28}{figure.5.12}%
-\contentsline {figure}{\numberline {13}{\ignorespaces Simulação DSP C++17: curva \texttt {SoftLimit}, espectro FFT do \textit {Overdrive} e resposta do EQ 3 bandas.}}{28}{figure.5.13}%
-\contentsline {figure}{\numberline {14}{\ignorespaces Simulação DSP C++17: comparação entre chaveamento abrupto e \textit {crossfade} de potência constante.}}{29}{figure.5.14}%
-\contentsline {figure}{\numberline {15}{\ignorespaces Estratégia incremental de prototipagem em três ciclos (V0, V1 e V2).}}{31}{figure.6.15}%
+\contentsline {figure}{\numberline {1}{\ignorespaces Diagrama conceitual em blocos funcionais da pedaleira digital.}}{13}{figure.3.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Arquitetura técnica preliminar da pedaleira \texttt {PED-DIGITAL}.}}{14}{figure.3.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Vista isométrica externa do gabinete conceitual \texttt {PED-DIGITAL}.}}{18}{figure.4.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Vista explodida em quatro camadas da montagem interna prevista.}}{18}{figure.4.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Vista ortográfica superior com cotas e disposição de \texttt {SW1..SW4} e \texttt {D2..D5}.}}{19}{figure.4.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Vistas ortográficas dos conectores laterais P10 e painel traseiro (12~V DC e USBs).}}{19}{figure.4.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Prévia 3D da face superior (\textit {Top}) da PCB \texttt {MVP Rev.~A} ($145 \times 95\text { mm}$).}}{20}{figure.4.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Prévia 3D da face inferior (\textit {Bottom}) da PCB \texttt {MVP Rev.~A} com trilhas de soldagem.}}{20}{figure.4.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Simulação SPICE: sequenciamento de partida, supervisor \texttt {+5VA} e intertravamento \texttt {/RST}.}}{22}{figure.5.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Simulação SPICE: proteção ativa do ADC compensada por $V_{be}$ em cantos PVT e análise THD.}}{22}{figure.5.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Simulação SPICE: partida \textit {anti-pop} (0--7~s) e corte rápido de saída pelo relé \texttt {K1}.}}{23}{figure.5.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Simulação SPICE: diagrama de Bode e margens de \textit {headroom} da cadeia analógica.}}{23}{figure.5.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Simulação DSP C++17: curva \texttt {SoftLimit}, espectro FFT do \textit {Overdrive} e resposta do EQ 3 bandas.}}{24}{figure.5.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Simulação DSP C++17: comparação entre chaveamento abrupto e \textit {crossfade} de potência constante.}}{25}{figure.5.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Estratégia incremental de prototipagem em três ciclos (V0, V1 e V2).}}{27}{figure.6.15}%

@@ -1,8 +1,8 @@
 \documentclass[12pt,openany,oneside,a4paper,brazil]{abntex2}
-\usepackage{lmodern}
+\usepackage{newtxtext,newtxmath}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{indentfirst,microtype,color,graphicx,amsmath,amssymb,array,booktabs,tabularx,float,pdfpages,tikz,etoolbox}
+\usepackage{indentfirst,microtype,color,graphicx,amsmath,array,booktabs,tabularx,float,pdfpages,tikz,etoolbox}
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage[alf]{abntex2cite}
 
@@ -10,6 +10,18 @@
 \setlrmarginsandblock{3cm}{2cm}{*}
 \setulmarginsandblock{3cm}{2cm}{*}
 \checkandfixthelayout
+
+% Padronizacao tipografica ABNT/IFPB (fonte unica Times, hierarquia uniforme)
+\renewcommand{\ABNTEXchapterfont}{\rmfamily\bfseries}
+\renewcommand{\ABNTEXchapterfontsize}{\Large}
+\renewcommand{\ABNTEXsectionfont}{\rmfamily\bfseries}
+\renewcommand{\ABNTEXsectionfontsize}{\normalsize}
+\renewcommand{\ABNTEXsubsectionfont}{\rmfamily\bfseries}
+\renewcommand{\ABNTEXsubsectionfontsize}{\normalsize}
+\renewcommand{\ABNTEXsubsubsectionfont}{\rmfamily\itshape}
+\renewcommand{\ABNTEXsubsubsectionfontsize}{\normalsize}
+\captionnamefont{\footnotesize\bfseries}
+\captiontitlefont{\footnotesize}
 
 % Garante que todo capitulo inicie no topo de uma nova pagina
 \pretocmd{\chapter}{\clearpage}{}{}
@@ -37,20 +49,20 @@
 \frenchspacing
 \pretextual
 
-% Capa institucional padrao IFPB - Campus Campina Grande
+% Capa institucional padrao IFPB - Campus Campina Grande (12pt/14pt uniforme)
 \begin{capa}
   \begin{center}
-    \includegraphics[width=0.52\textwidth]{figuras/logo_ifpb_cg.png}\\[0.8cm]
-    {\ABNTEXchapterfont\MakeUppercase{\imprimirinstituicao}}
+    \includegraphics[width=0.50\textwidth]{figuras/logo_ifpb_cg.png}\\[0.8cm]
+    {\normalsize\bfseries\MakeUppercase{\imprimirinstituicao}}
+
+    \vspace*{2.0cm}
+    {\normalsize\bfseries\MakeUppercase{\imprimirautor}}
 
     \vspace*{2.2cm}
-    {\ABNTEXchapterfont\bfseries\large\imprimirautor}
-
-    \vspace*{2.5cm}
-    {\ABNTEXchapterfont\bfseries\LARGE\imprimirtitulo}
+    {\Large\bfseries\MakeUppercase{\imprimirtitulo}}
 
     \vfill
-    {\large\imprimirlocal\\
+    {\normalsize\imprimirlocal\\
     \imprimirdata}
   \end{center}
 \end{capa}
@@ -329,7 +341,7 @@ A Figura~\ref{fig:arquitetura} detalha os módulos digitais (\texttt{STM32H723VG
 \section{Divisão em Subsistemas}
 O sistema foi particionado em sete subsistemas modulares (Tabela~\ref{tab:subsistemas}).
 \begin{table}[htbp]\centering\caption{Divisão do projeto em subsistemas e responsáveis.}\label{tab:subsistemas}
-  \scriptsize
+  \footnotesize
   \setlength{\tabcolsep}{3.5pt}
   \begin{tabularx}{\textwidth}{L{3.1cm}L{4.8cm}L{4.0cm}Y}
     \toprule
@@ -376,7 +388,7 @@ As escolhas principais seguiram critérios técnicos mensuráveis \cite{ifpb2026
 \section{Consulta aos Datasheets}
 A Tabela~\ref{tab:datasheets} consolida os parâmetros extraídos dos manuais oficiais.
 \begin{table}[htbp]\centering\caption{Parâmetros principais extraídos dos datasheets oficiais.}\label{tab:datasheets}
-  \scriptsize
+  \footnotesize
   \setlength{\tabcolsep}{3.5pt}
   \begin{tabularx}{\textwidth}{L{2.1cm}L{1.8cm}L{2.3cm}L{2.2cm}L{2.6cm}Y}
     \toprule
@@ -682,7 +694,7 @@ Os próximos passos incluem a aquisição dos componentes pendentes, a qualifica
 \section{Checklist para Entrega}
 A Tabela~\ref{tab:checklist} verifica os 23 critérios da Seção 32 do Roteiro IFPB \cite{ifpb2026roteiro}.
 \begin{table}[htbp]\centering\caption{Checklist de conformidade com o Roteiro de Entrega IFPB (\S32).}\label{tab:checklist}
-  \scriptsize
+  \footnotesize
   \setlength{\tabcolsep}{3.5pt}
   \renewcommand{\arraystretch}{1.02}
   \begin{tabularx}{\textwidth}{C{0.7cm}Y C{1.3cm}L{5.2cm}}
