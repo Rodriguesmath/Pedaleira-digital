@@ -29,3 +29,4 @@
 5. **Simulações Elétricas (SPICE) e Funcionais (DSP) (Obrigatório)**
    - [`05_Simulacoes_Eletricas_e_DSP/Relatorio_Simulacoes_SPICE_e_DSP.md`](05_Simulacoes_Eletricas_e_DSP/Relatorio_Simulacoes_SPICE_e_DSP.md)
    - Gráficos: `Simulacao_01_Clamp_Ativo_ADC_SPICE.png` a `Simulacao_06_DSP_Delay_Cadeia_Completa.png`
+   - Vídeo demonstrativo de integridade elétrica e DSP: [`05_Simulacoes_Eletricas_e_DSP/Video_Integridade_Eletrica_Prototipo.mp4`](05_Simulacoes_Eletricas_e_DSP/Video_Integridade_Eletrica_Prototipo.mp4) (`1280×720`, `20 s`)
