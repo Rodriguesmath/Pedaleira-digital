@@ -3,7 +3,7 @@
 | Metadado | Informação |
 | :--- | :--- |
 | **Projeto** | Pedaleira Digital de Efeitos para Instrumentos Musicais (`PED-DIGITAL`) |
-| **Instituição** | Instituto Federal da Paraíba (IFPB) — Campus João Pessoa |
+| **Instituição** | Instituto Federal da Paraíba (IFPB) — Campus Campina Grande |
 | **Disciplina** | Técnicas de Prototipagem |
 | **Equipe de Engenharia** | **Arthur Ramalho**, **Isabelle Lavínia**, **João Paulo**, **Rodrigues Matheus** (ordem alfabética) |
 | **Normas Técnicas** | Manual *Assert Capacita v1.0* (Polo de Inovação IFPB / Laboratório ASSERT) |
