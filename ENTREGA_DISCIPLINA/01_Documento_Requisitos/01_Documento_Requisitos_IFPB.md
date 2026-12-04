@@ -4,7 +4,7 @@
 **Disciplina:** Técnicas de Prototipagem  
 **Curso / Turma:** Bacharelado em Engenharia de Computação — Turma 2026.2  
 **Projeto:** Pedaleira Digital de Efeitos para Instrumentos Musicais (`PED-DIGITAL`)  
-**Equipe:** Arthur Ramalho, Isabelle Lavínia, João Paulo, Rodrigues Matheus  
+**Equipe:** Arthur Ramalho Souza Alves, Isabelle Lavínia dos Anjos Confessor, João Paulo Carneiro Fialho, Rodrigues Matheus Lima  
 **Data:** Novembro/2026  
 **Versão:** 1.1.0 — Revisão Elétrica 4.10 (Checkpoint Gate B)
 
@@ -24,7 +24,7 @@ A presente versão (**v1.1.0**) incorpora a evolução de engenharia consolidada
 | :--- | :--- |
 | **Nome do Projeto** | Pedaleira Digital de Efeitos para Instrumentos Musicais |
 | **Nome / Sigla da Solução** | `PED-DIGITAL` |
-| **Integrantes da Equipe** | Arthur Ramalho, Isabelle Lavínia, João Paulo, Rodrigues Matheus |
+| **Integrantes da Equipe** | Arthur Ramalho Souza Alves, Isabelle Lavínia dos Anjos Confessor, João Paulo Carneiro Fialho, Rodrigues Matheus Lima |
 | **Turma** | Técnicas de Prototipagem — 2026.2 |
 | **Curso** | Bacharelado em Engenharia de Computação — IFPB (Campus Campina Grande) |
 | **Data** | Novembro de 2026 |
@@ -455,10 +455,10 @@ A tabela abaixo integra os riscos de projeto e segurança elétrica auditados em
 
 | Integrante | Responsabilidades Principais | Subsistemas Associados |
 | :--- | :--- | :--- |
-| **Rodrigues Matheus** | Projeto elétrico, esquemáticos KiCad (`Rev 4.10`), simulações SPICE, sistema de alimentação/proteções e integração física de bancada. | `SS01`, `SS02`, `SS07` |
-| **Arthur Ramalho** | Montagem analógica/bancada, interface do codec `CS4272`, chaves físicas com retenção, LEDs e ensaios com osciloscópio/gerador. | `SS02`, `SS03`, `SS05`, `SS07` |
-| **João Paulo** | Firmware DSP em C++17 na `STM32H723VG` (`SAI1 DMA`, *Overdrive*, *EQ 3-bandas*, *Delay*, *Crossfade*) e protocolo serial inter-MCU. | `SS04`, `SS06` |
-| **Isabelle Lavínia** | Firmware IoT no `ESP32` (Wi-Fi/MQTT), cliente/aplicação de controle remoto, testes de integração e rastreabilidade documental. | `SS06`, `SS04` |
+| **Rodrigues Matheus Lima** | Projeto elétrico, esquemáticos KiCad (`Rev 4.10`), simulações SPICE, sistema de alimentação/proteções e integração física de bancada. | `SS01`, `SS02`, `SS07` |
+| **Arthur Ramalho Souza Alves** | Montagem analógica/bancada, interface do codec `CS4272`, chaves físicas com retenção, LEDs e ensaios com osciloscópio/gerador. | `SS02`, `SS03`, `SS05`, `SS07` |
+| **João Paulo Carneiro Fialho** | Firmware DSP em C++17 na `STM32H723VG` (`SAI1 DMA`, *Overdrive*, *EQ 3-bandas*, *Delay*, *Crossfade*) e protocolo serial inter-MCU. | `SS04`, `SS06` |
+| **Isabelle Lavínia dos Anjos Confessor** | Firmware IoT no `ESP32` (Wi-Fi/MQTT), cliente/aplicação de controle remoto, testes de integração e rastreabilidade documental. | `SS06`, `SS04` |
 
 > *Diretriz de equipe (Roteiro IFPB §27):* Embora haja líderes por subsistema, todos os quatro integrantes dominam a arquitetura global, a matriz de alimentação e os protocolos de comunicação para suporte cruzado durante a bancada e apresentação.
 

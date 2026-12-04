@@ -5,7 +5,7 @@
 | **Projeto** | Pedaleira Digital de Efeitos para Instrumentos Musicais (`PED-DIGITAL`) |
 | **Instituição** | Instituto Federal da Paraíba (IFPB) — Campus Campina Grande |
 | **Disciplina** | Técnicas de Prototipagem |
-| **Equipe de Engenharia** | **Arthur Ramalho**, **Isabelle Lavínia**, **João Paulo**, **Rodrigues Matheus** (ordem alfabética) |
+| **Equipe de Engenharia** | **Arthur Ramalho Souza Alves**, **Isabelle Lavínia dos Anjos Confessor**, **João Paulo Carneiro Fialho**, **Rodrigues Matheus Lima** (ordem alfabética) |
 | **Normas Técnicas** | Manual *Assert Capacita v1.0* (Polo de Inovação IFPB / Laboratório ASSERT) |
 | **Plataforma DSP** | WeAct Studio MiniSTM32H723 V1.2 (STM32H723VGT6 @ 550 MHz, ARM Cortex-M7) |
 | **Codec de Áudio** | Cirrus Logic CS4272 (I2C1 + SAI4 DMA, 48 kHz / 24-bit estéreo) |

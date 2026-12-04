@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex main"] 1796347292.42372 "main.aux" "main.bbl" "main" 1796347416.58373 0
+["bibtex main"] 1796347649.51392 "main.aux" "main.bbl" "main" 1796347652.3787 0
   "./referencias.bib" 1796346331.37098 2347 01ceeb3b1411f11710e1a81de8799693 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bib/abntex2/abntex2-options.bib" 1357081713 5396 4eb260dac60f150ae608d45252853090 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/abntex2/abntex2-alf.bst" 1543183680 60064 0819ac8568f9a482510a46e3a8a6f605 ""
-  "main.aux" 1796347416.19304 38210 56c6e69cab9444a5ae31a083fb43a72a "pdflatex"
+  "main.aux" 1796347651.97867 38210 1fd1ea01d17b5f4f297109d9714a9530 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796347413.80294 "main.tex" "main.pdf" "main" 1796347416.58395 0
+["pdflatex"] 1796347649.57165 "main.tex" "main.pdf" "main" 1796347652.37892 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1254269338 2375 baa924870cfb487815765f9094cf3728 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1202520719 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc" 1202520719 2840 216e6e45ad352e2456e1149f28885bee ""
@@ -285,12 +285,12 @@
   "figuras/sim4_bode_cadeia_analogica.png" 1796346331.35798 244622 19f2dde8f238e6a464af70806e9d59e2 ""
   "figuras/sim5_dsp_overdrive_eq.png" 1796346331.35898 369276 964c4235cc42b94a31f99943af87037a ""
   "figuras/sim6_dsp_crossfade_antipop.png" 1796346331.35998 344611 c307373b1e65e6100ad6f82d6a3089a5 ""
-  "main.aux" 1796347416.19304 38210 56c6e69cab9444a5ae31a083fb43a72a "pdflatex"
-  "main.bbl" 1796347292.47226 3086 2b22d002eadb355d8b7c97df7a2b8368 "bibtex main"
-  "main.lof" 1796347416.20604 2490 93b78f25289c17eb02128831bfe0debf "pdflatex"
-  "main.lot" 1796347416.20604 2230 5a076615130f2db04d2da813ce99500e "pdflatex"
-  "main.tex" 1796347394.61225 61678 8ee38d72006da1f214990bff72de0304 ""
-  "main.toc" 1796347416.20604 4257 d3673b8fc00ad87bc2da40f2a8eae067 "pdflatex"
+  "main.aux" 1796347651.97867 38210 1fd1ea01d17b5f4f297109d9714a9530 "pdflatex"
+  "main.bbl" 1796347649.5657 3086 2b22d002eadb355d8b7c97df7a2b8368 "bibtex main"
+  "main.lof" 1796347651.99167 2490 93b78f25289c17eb02128831bfe0debf "pdflatex"
+  "main.lot" 1796347651.99267 2230 5a076615130f2db04d2da813ce99500e "pdflatex"
+  "main.tex" 1796347598.43621 61890 75cf077898bb5a6609975ed6a35dfa75 ""
+  "main.toc" 1796347651.99267 4257 d3673b8fc00ad87bc2da40f2a8eae067 "pdflatex"
   (generated)
   "main.aux"
   "main.fls"

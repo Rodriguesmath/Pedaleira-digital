@@ -3,7 +3,7 @@
 **Instituição:** Instituto Federal da Paraíba (IFPB)  
 **Disciplina:** Técnicas de Prototipagem  
 **Projeto:** Pedaleira Digital de Efeitos para Instrumentos Musicais (`PED-DIGITAL`)  
-**Equipe:** Arthur Ramalho, Isabelle Lavínia, João Paulo, Rodrigues Matheus  
+**Equipe:** Arthur Ramalho Souza Alves, Isabelle Lavínia dos Anjos Confessor, João Paulo Carneiro Fialho, Rodrigues Matheus Lima  
 
 ---
 
