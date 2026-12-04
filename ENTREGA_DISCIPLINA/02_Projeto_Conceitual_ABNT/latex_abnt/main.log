@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  4 DEC 2026 01:38
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1507,30 +1507,30 @@ as been already used, duplicate ignored
 l.433 \end{enumerate}
                      ] [19]
 Cap\'{\i }tulo 4.
-<figuras/render1_isometrica_externa.png, id=395, 1445.4pt x 963.6pt>
+<figuras/render1_isometrica_externa.png, id=395, 1606.0pt x 1023.825pt>
 File: figuras/render1_isometrica_externa.png Graphic file (type png)
 <use figuras/render1_isometrica_externa.png>
 Package pdftex.def Info: figuras/render1_isometrica_externa.png  used on input 
 line 462.
-(pdftex.def)             Requested size: 382.19833pt x 254.79405pt.
-<figuras/render2_vista_explodida_interna.png, id=396, 1445.4pt x 963.6pt>
+(pdftex.def)             Requested size: 382.19833pt x 243.64525pt.
+<figuras/render2_vista_explodida_interna.png, id=396, 1606.0pt x 1023.825pt>
 File: figuras/render2_vista_explodida_interna.png Graphic file (type png)
 <use figuras/render2_vista_explodida_interna.png>
 Package pdftex.def Info: figuras/render2_vista_explodida_interna.png  used on i
 nput line 465.
-(pdftex.def)             Requested size: 382.19833pt x 254.79405pt.
-<figuras/render3_painel_superior.png, id=397, 1445.4pt x 963.6pt>
+(pdftex.def)             Requested size: 382.19833pt x 243.64525pt.
+<figuras/render3_painel_superior.png, id=397, 1606.0pt x 1023.825pt>
 File: figuras/render3_painel_superior.png Graphic file (type png)
 <use figuras/render3_painel_superior.png>
 Package pdftex.def Info: figuras/render3_painel_superior.png  used on input lin
 e 468.
-(pdftex.def)             Requested size: 382.19833pt x 254.79405pt.
-<figuras/render4_conectores_laterais.png, id=398, 1445.4pt x 963.6pt>
+(pdftex.def)             Requested size: 382.19833pt x 243.64525pt.
+<figuras/render4_conectores_laterais.png, id=398, 1606.0pt x 1023.825pt>
 File: figuras/render4_conectores_laterais.png Graphic file (type png)
 <use figuras/render4_conectores_laterais.png>
 Package pdftex.def Info: figuras/render4_conectores_laterais.png  used on input
  line 471.
-(pdftex.def)             Requested size: 382.19833pt x 254.79405pt.
+(pdftex.def)             Requested size: 382.19833pt x 243.64525pt.
 <figuras/pcb_mvp_reva_3d_top.png, id=401, 1573.88pt x 1067.99pt>
 File: figuras/pcb_mvp_reva_3d_top.png Graphic file (type png)
 <use figuras/pcb_mvp_reva_3d_top.png>
@@ -2093,7 +2093,7 @@ c/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt1
 2.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt8.pfb></usr
 /local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt9.pfb></usr/local/texl
 ive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (47 pages, 3445687 bytes).
+Output written on main.pdf (47 pages, 3305272 bytes).
 PDF statistics:
  972 PDF objects out of 1000 (max. 8388607)
  761 compressed objects within 8 object streams
