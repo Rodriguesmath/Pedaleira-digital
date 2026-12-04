@@ -1,11 +1,14 @@
 # Pedaleira Digital
 
+> Revisão elétrica 4.8: o CS4272 disponível é somente o CI TSSOP-28 em adaptador passivo. Os auxiliares são externos; usar a [documentação atual de hardware](docs/hardware/README.md). A passagem de áudio permanece condicionada às correções de firmware e ensaios descritos na auditoria. Orçamentos anteriores não incluem necessariamente a revisão 4.8.
+
+
 ![STM32](https://img.shields.io/badge/MCU-STM32H723VG-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![ESP32](https://img.shields.io/badge/Connectivity-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![MQTT](https://img.shields.io/badge/Protocol-MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![C](https://img.shields.io/badge/Language-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/Language-C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-em%20desenvolvimento-yellow?style=flat-square)
-![License](https://img.shields.io/badge/License-TBD-lightgrey?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 ## Sobre o projeto
 
@@ -29,25 +32,36 @@ O projeto é dividido em duas frentes de hardware que se comunicam entre si:
   essas configurações para a STM32 através de uma interface de comunicação
   entre os dois microcontroladores.
 
-A interação física com a pedaleira segue o padrão de uma pedaleira real:
-botões (footswitches) para acionar e alternar entre os efeitos, com a
-vantagem de que toda a configuração fina (ganho, frequências, mix, presets)
-pode ser feita remotamente pela aplicação, sem necessidade de displays ou
-potenciômetros físicos para cada parâmetro.
+A interação física com a pedaleira utiliza chaves normais com retenção mecânica
+(alavanca/gangorra) para acionar/bypassar os efeitos de forma determinística
+(leitura direta de nível lógico GPIO sem dependência de estado em software), com a
+vantagem de que toda a configuração fina (ganho, frequências de EQ, mix, presets)
+pode ser feita remotamente pela aplicação via MQTT, sem necessidade de displays ou
+potenciômetros físicos adicionais.
 
-> O projeto está em fase inicial de desenvolvimento. Arquitetura, escopo de
-> efeitos e protocolo de comunicação entre STM32 e ESP32 ainda estão sendo
-> definidos e podem mudar.
+> O projeto é desenvolvido no âmbito da disciplina de Técnicas de Prototipagem
+> do IFPB, adotando prototipagem ágil em bancada com dev boards e placa
+> perfurada/ilhada (sem confecção de PCB industrial).
 
 ## Arquitetura (visão geral)
 
+```mermaid
+flowchart LR
+    INST["Instrumento (Guitarra/Baixo)"] --> BUF["Buffer Hi-Z (TL072)"]
+    BUF --> CODEC["Codec CS4272 (ADC/DAC)"]
+    CODEC <-->|"SAI1 / I2S (DMA)"| STM["STM32H7xx (DSP Core C++)"]
+    CODEC --> OUT["Saída de Áudio (Amp/Fone)"]
+    STM <-->|"UART (Quadro Binário)"| ESP["ESP32 (Wi-Fi/MQTT)"]
+    ESP <-->|"MQTT (JSON)"| APP["Aplicação Web/Mobile"]
 ```
-[Instrumento] -> [STM32H7xx: captação e DSP] -> [Saída de áudio]
-                          ^
-                          | (interface STM32 <-> ESP32)
-                          v
-                    [ESP32: MQTT] <-> [Aplicação de configuração]
-```
+
+## Documentação do Projeto
+
+- **Requisitos do Sistema**: [`docs/requisitos.md`](docs/requisitos.md) (RF01–RF07 e RNF01–RNF06)
+- **Escopo e Planejamento IFPB**: [`docs/escopo.md`](docs/escopo.md) (Limites, riscos e divisões de trabalho)
+- **Hardware & BOM**: [`docs/hardware/pinout_e_bom.md`](docs/hardware/pinout_e_bom.md) (Pinout STM32/ESP32, circuito Hi-Z e orçamento)
+- **Protocolos de Comunicação**: [`docs/code/protocolo_comunicacao.md`](docs/code/protocolo_comunicacao.md) (UART binária e tópicos MQTT)
+- **Plano de Testes de Bancada dos Efeitos**: [`docs/code/plano_testes_bancada_efeitos.md`](docs/code/plano_testes_bancada_efeitos.md) (Procedimento de homologação experimental em 6 etapas)
 
 ## Estrutura do repositório
 
@@ -55,26 +69,41 @@ potenciômetros físicos para cada parâmetro.
 .
 ├── firmware/
 │   ├── stm32/        # Firmware do processamento de áudio (STM32H7xx, STM32CubeIDE)
-│   └── esp32/        # Firmware de comunicação MQTT (a adicionar)
+│   └── esp32/        # Firmware de comunicação MQTT (ESP-IDF)
+├── app/
+│   ├── backend/      # Serviço de intermediação com a pedaleira via MQTT
+│   └── frontend/     # Aplicação de configuração dos efeitos
 └── docs/
     ├── code/         # Documentação relacionada ao firmware/software
-    ├── hardware/      # Esquemáticos, PCB e documentação de hardware
+    ├── hardware/      # Esquemáticos de bancada e documentação de hardware
     └── components/    # Datasheets e documentação dos componentes utilizados
 ```
 
 ## Hardware
 
-| Função                  | Componente     |
-|--------------------------|----------------|
-| Processamento de áudio   | STM32H723VG    |
-| Comunicação / MQTT       | ESP32          |
-| Codec de áudio           | CS4272         |
+| Função                  | Componente / Módulo |
+|--------------------------|---------------------|
+| Processamento de áudio   | STM32H723VG (Dev Board) |
+| Comunicação / MQTT       | ESP32 DevKit        |
+| Codec de áudio           | CS4272 TSSOP-28 em adaptador passivo   |
+| Condicionamento Hi-Z     | TL072 (Amp-op JFET) |
+| Acionamento físico       | Chaves com retenção mecânica (toggle) |
 
-## Status
+## Status das Milestones
 
-- [x] Estrutura inicial do repositório e do firmware STM32
-- [ ] Pipeline de aquisição e saída de áudio (codec CS4272)
-- [ ] Primeiros efeitos digitais (equalização, distorção)
-- [ ] Firmware ESP32 (MQTT)
-- [ ] Interface STM32 <-> ESP32
-- [ ] Aplicação de configuração
+- [x] **M1: Especificação & Arquitetura Inicial** (Requisitos, Escopo, Pinout/BOM e Protocolos)
+- [ ] **M2: Validação Mínima de Áudio em Bancada** (Audio Pass-Through e buffer Hi-Z)
+- [ ] **M3: DSP Core & Comunicação Inter-MCU** (Overdrive, EQ 3 bandas e ponte MQTT)
+- [ ] **M4: Chaves Físicas com Retenção & Integração com App** (Controle físico e remoto)
+- [ ] **M5: Consolidação do Protótipo Físico** (Placa perfurada, chicotes e chassi simples)
+- [ ] **M6: Validação Experimental, Homologação & Entrega IFPB** (Latência, testes ao vivo)
+
+## Equipe de Desenvolvimento
+
+- **Arthur Ramalho**
+- **Isabelle Lavínia**
+- **João Paulo**
+- **Rodrigues Matheus**
+
+> O desenvolvimento e a padronização do firmware seguem rigorosamente as normas de codificação do manual *Assert Capacita v1.0* (Polo de Inovação IFPB).
+

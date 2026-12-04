@@ -16,7 +16,23 @@ build/
 .settings/language.settings.xml
 *.launch
 
+# ESP-IDF (firmware/esp32)
+managed_components/
+sdkconfig
+sdkconfig.old
+
 # OS / editor
 .DS_Store
 Thumbs.db
 *.swp
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Transient artifacts and simulation outputs
+output/
+tmp/
+scratch/
+

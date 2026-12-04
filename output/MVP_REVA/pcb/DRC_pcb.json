@@ -1,0 +1,4231 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-02T15:38:58",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "pedaleira_mvp_revA.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Retângulo no Edge.Cuts",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 52.5
+                    },
+                    "uuid": "de06b8f8-56db-42c0-92f0-f032f0642329"
+                },
+                {
+                    "description": "Retângulo de H_STM32 em F.Silkscreen",
+                    "pos": {
+                        "x": 120.32,
+                        "y": 114.94
+                    },
+                    "uuid": "1bfa7009-bc46-4d9d-8927-9c1112c04cc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Retângulo no Edge.Cuts",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 52.5
+                    },
+                    "uuid": "de06b8f8-56db-42c0-92f0-f032f0642329"
+                },
+                {
+                    "description": "Segmento de PSU_12V em F.Silkscreen",
+                    "pos": {
+                        "x": 46.8,
+                        "y": 62.22
+                    },
+                    "uuid": "33304c5b-b3cb-448b-9557-6a827e8f2021"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Retângulo no Edge.Cuts",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 52.5
+                    },
+                    "uuid": "de06b8f8-56db-42c0-92f0-f032f0642329"
+                },
+                {
+                    "description": "Segmento de PSU_12V em F.Silkscreen",
+                    "pos": {
+                        "x": 57.2,
+                        "y": 52.18
+                    },
+                    "uuid": "5327b5ae-8d58-4bce-a86d-6e12b3819b8b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Retângulo no Edge.Cuts",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 52.5
+                    },
+                    "uuid": "de06b8f8-56db-42c0-92f0-f032f0642329"
+                },
+                {
+                    "description": "Retângulo de H_ESP32 em F.Silkscreen",
+                    "pos": {
+                        "x": 159.1,
+                        "y": 96.23
+                    },
+                    "uuid": "89a865e5-e36b-44ce-9bc6-12e1f1f09237"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 145.81,
+                        "y": 121.81
+                    },
+                    "uuid": "027dffde-ef43-41ba-bf34-f01c979bccdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 69.19,
+                        "y": 112.0
+                    },
+                    "uuid": "0a2770db-15c6-4817-ab34-3f9777bb5ffc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 155.0,
+                        "y": 131.5
+                    },
+                    "uuid": "0ce5d3ec-6c4e-4862-a57c-7899ddf024ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 33.73,
+                        "y": 105.0
+                    },
+                    "uuid": "0cff90b6-d5fd-4f61-ba82-6c8f6feb682f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C34",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 145.0
+                    },
+                    "uuid": "0d375318-8bef-4a95-bdd2-5cef5c125cba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 127.69,
+                        "y": 116.0
+                    },
+                    "uuid": "0da27eb3-d245-4d33-a9b3-9d300dbf60b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 84.5,
+                        "y": 117.7
+                    },
+                    "uuid": "1043893f-bd49-48cc-a891-9925c57e1c64"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 121.0
+                    },
+                    "uuid": "1a96adb7-deea-46c2-acf8-d49c241af313"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D8",
+                    "pos": {
+                        "x": 58.81,
+                        "y": 74.0
+                    },
+                    "uuid": "1ad852d5-43f4-4670-a202-5d96533948d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 130.5
+                    },
+                    "uuid": "1e92ed9e-5a93-4d91-8d66-ec7186b36869"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 127.69,
+                        "y": 112.0
+                    },
+                    "uuid": "1ef1dcca-d970-4b16-aead-5de5ead108f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C26",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 117.7
+                    },
+                    "uuid": "216ecb50-87a3-46ff-ab6b-a8ffabdfac82"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 117.0
+                    },
+                    "uuid": "248e8f55-2799-436e-b8a1-9fffeead0b92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C24",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 145.0
+                    },
+                    "uuid": "27cc6141-d447-4c9b-9877-a7686f72dff6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R22",
+                    "pos": {
+                        "x": 40.69,
+                        "y": 83.0
+                    },
+                    "uuid": "28ec4c7d-a588-4c1b-af56-1a55f9a6bfcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C19",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 136.5
+                    },
+                    "uuid": "2a34419e-f715-4ec2-8cc5-0079171da7f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 117.0
+                    },
+                    "uuid": "2dee2173-b77d-457b-83c0-52364e0c4777"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 50.75,
+                        "y": 133.5
+                    },
+                    "uuid": "2df50a25-3768-499f-badc-bdd47ad6ceb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_URX",
+                    "pos": {
+                        "x": 127.6,
+                        "y": 71.81
+                    },
+                    "uuid": "2e97ab6b-6f07-4388-b335-5aaff94e4162"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH2",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 62.0
+                    },
+                    "uuid": "2eaa1ca0-322b-498a-87f9-0992c388a53e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 69.19,
+                        "y": 120.0
+                    },
+                    "uuid": "32a4ff88-17ab-4b41-adfb-327a15934a6d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 139.5,
+                        "y": 110.3
+                    },
+                    "uuid": "39ffcbd3-5def-44a4-a9e5-9348013eed9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_D5",
+                    "pos": {
+                        "x": 69.19,
+                        "y": 106.0
+                    },
+                    "uuid": "40902849-ade8-40a0-b40d-ff88b8cc85e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_D3",
+                    "pos": {
+                        "x": 69.19,
+                        "y": 98.0
+                    },
+                    "uuid": "40acb33f-e757-4b16-9734-1874021015e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 46.5,
+                        "y": 71.0
+                    },
+                    "uuid": "40c53db9-1a6b-4976-b669-04506401ad89"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D13",
+                    "pos": {
+                        "x": 151.19,
+                        "y": 115.0
+                    },
+                    "uuid": "41917cd1-acc7-48be-9f0c-e05a821dd355"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 151.19,
+                        "y": 111.0
+                    },
+                    "uuid": "44aed071-2f47-4705-8ec8-52cbcf14775f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 69.19,
+                        "y": 116.0
+                    },
+                    "uuid": "453de906-7007-4fa2-9c56-6e487d799acf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C39",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 83.0
+                    },
+                    "uuid": "47cc601d-1aec-49ea-8935-e3bcfcec0037"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 139.5,
+                        "y": 126.5
+                    },
+                    "uuid": "4944fef1-b2a2-40a4-bcc9-6c6c52e4a779"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 70.19,
+                        "y": 140.8
+                    },
+                    "uuid": "4c2976ff-25b3-4d22-8ab6-2f40a53be93f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R21",
+                    "pos": {
+                        "x": 51.19,
+                        "y": 78.0
+                    },
+                    "uuid": "4cbff100-a460-44d6-bb4a-4f7bd0cf86ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 110.73
+                    },
+                    "uuid": "50adce7e-2b68-413c-b990-eb61276f1dd9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C37",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 74.5
+                    },
+                    "uuid": "54792ceb-5314-4445-b519-cc89d0f0dd2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C18",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 140.5
+                    },
+                    "uuid": "54a4a25b-1517-41e6-b47a-c8d32ffd2dd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 145.0
+                    },
+                    "uuid": "562e182a-f165-47d3-8411-057db85b11ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 41.23,
+                        "y": 105.0
+                    },
+                    "uuid": "568370a0-17cc-41f4-986d-378d1094983b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C23",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 145.0
+                    },
+                    "uuid": "5cbc1619-362b-4ef5-b041-87d301f94817"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C20",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 128.5
+                    },
+                    "uuid": "5d1fdf3f-773e-43e2-811e-f8a40db89ad5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 88.0
+                    },
+                    "uuid": "5df5951a-db91-4ec7-ae3f-76082bdf9be5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH3",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 138.0
+                    },
+                    "uuid": "60606b5e-8e74-43d6-a07d-e44f1ea7d426"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R24",
+                    "pos": {
+                        "x": 127.69,
+                        "y": 128.5
+                    },
+                    "uuid": "61851059-6645-48a0-ba77-989a9aa1c91e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 136.5
+                    },
+                    "uuid": "62cfef81-66fb-45ab-aa66-1505a801a054"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 60.69,
+                        "y": 57.5
+                    },
+                    "uuid": "63115160-7759-412c-8aab-1e98e7e16f47"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 48.19,
+                        "y": 140.5
+                    },
+                    "uuid": "6d344ba6-a2a2-4622-8f68-7764ed201bf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 52.46,
+                        "y": 68.5
+                    },
+                    "uuid": "6f6cce93-04e5-4a2a-b2eb-265c757dc47e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 145.81,
+                        "y": 138.81
+                    },
+                    "uuid": "70cd84ec-a27b-4b68-a2a8-2e49614020f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 127.69,
+                        "y": 120.0
+                    },
+                    "uuid": "7c8e4112-01ee-4bc8-af9f-c540f3991684"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 104.5
+                    },
+                    "uuid": "7cb7cef3-aed3-4f96-8736-03f8e28ced16"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 145.0
+                    },
+                    "uuid": "88044bf3-9999-4323-bc7a-4fef3461afd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH4",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 138.0
+                    },
+                    "uuid": "8b74174d-1410-4842-b18b-c45b87a012fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 40.69,
+                        "y": 121.5
+                    },
+                    "uuid": "909a12ce-3afc-4b24-8175-715d8cea9833"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH1",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 62.0
+                    },
+                    "uuid": "91321e7a-4648-4e41-801d-680e5300b0af"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 56.23,
+                        "y": 105.0
+                    },
+                    "uuid": "9c12a6e4-6ba6-46ed-bef3-aa4d676b6996"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 142.5
+                    },
+                    "uuid": "a3ae05d9-35e2-4b9b-9364-cae0c8fddab1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 63.5,
+                        "y": 71.0
+                    },
+                    "uuid": "a474fdf1-bf98-4d56-9df6-e396badcd617"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 52.69,
+                        "y": 113.0
+                    },
+                    "uuid": "a5eac8db-0478-489b-aa78-bcc2655b7e92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 125.0
+                    },
+                    "uuid": "a5f452fd-f640-45fe-b2ba-244839443aa3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 116.73
+                    },
+                    "uuid": "a73c0b53-91ae-4f60-a3a2-e0e7d13835f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 81.73
+                    },
+                    "uuid": "a835abe6-7ddc-47d7-812b-0a39cff54a11"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint SW4",
+                    "pos": {
+                        "x": 58.96,
+                        "y": 97.0
+                    },
+                    "uuid": "aa07baa6-7d95-41d9-b0b5-4b4a317e7c65"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_UTX",
+                    "pos": {
+                        "x": 123.6,
+                        "y": 71.81
+                    },
+                    "uuid": "afb2d501-12ac-4834-ac33-37d6e462c092"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 123.0,
+                        "y": 111.81
+                    },
+                    "uuid": "b110ebdf-349b-4d2f-b1c5-19673d5229eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Footprint PSU_12V",
+                    "pos": {
+                        "x": 49.46,
+                        "y": 57.5
+                    },
+                    "uuid": "b263b73d-31af-45d3-9f29-65d4ccf40357"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R28",
+                    "pos": {
+                        "x": 48.19,
+                        "y": 144.5
+                    },
+                    "uuid": "b3a81575-8ef0-4ead-a03c-2c4259748d90"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D14",
+                    "pos": {
+                        "x": 151.19,
+                        "y": 123.0
+                    },
+                    "uuid": "b73d50b0-659d-45b2-98b0-ab0048a05d92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 109.25,
+                        "y": 142.5
+                    },
+                    "uuid": "b9e81cf7-ace1-4870-8d74-7fc7a160fce8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 108.5,
+                        "y": 117.7
+                    },
+                    "uuid": "bafa83ff-3388-4b2f-84d4-7b1b544ab289"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 48.73,
+                        "y": 105.0
+                    },
+                    "uuid": "bc24dc1e-7692-44a9-8faf-30dd5c0212e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 148.69,
+                        "y": 136.5
+                    },
+                    "uuid": "bcbc2904-6e84-4693-9952-599123ba5a70"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 71.25,
+                        "y": 62.5
+                    },
+                    "uuid": "bd96d30a-31df-431a-9bfa-ab43ce1d9737"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R19",
+                    "pos": {
+                        "x": 127.69,
+                        "y": 132.5
+                    },
+                    "uuid": "bdc8e5f8-92e2-4196-8efc-4b420c7a63fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 165.5,
+                        "y": 120.0
+                    },
+                    "uuid": "bea4c9db-55a5-4334-b992-d71157b94ef4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 151.19,
+                        "y": 127.0
+                    },
+                    "uuid": "c378765a-e2db-4ecc-8f88-4abd339227a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 40.69,
+                        "y": 113.0
+                    },
+                    "uuid": "c4a08ca8-3e7f-4206-9c8e-dae982b53f71"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 49.5,
+                        "y": 128.0
+                    },
+                    "uuid": "c4ebe645-ceed-4b4f-b2e0-a71ac91019bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D7",
+                    "pos": {
+                        "x": 151.19,
+                        "y": 119.0
+                    },
+                    "uuid": "c5b9b053-b86f-478f-8416-83800c21aa1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 58.19,
+                        "y": 135.5
+                    },
+                    "uuid": "c6812433-1b2b-421c-b87b-abd04dd954f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 127.69,
+                        "y": 124.0
+                    },
+                    "uuid": "c7e901d4-ffec-4eb0-a05b-d096d29f5516"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint SW3",
+                    "pos": {
+                        "x": 49.96,
+                        "y": 97.0
+                    },
+                    "uuid": "cc07b2f0-dfe9-42d0-8963-3ea14fc64ae5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 122.1,
+                        "y": 142.5
+                    },
+                    "uuid": "ce4a2fad-0fc5-498c-bb0a-40245efe87a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_D2",
+                    "pos": {
+                        "x": 69.19,
+                        "y": 94.0
+                    },
+                    "uuid": "ce5c6e71-6900-442b-b341-436f45953972"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 40.96,
+                        "y": 97.0
+                    },
+                    "uuid": "cfba7a40-614b-4279-a166-5e00e9731fa3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 55.5,
+                        "y": 121.5
+                    },
+                    "uuid": "d6a679a3-218f-4e8c-a39e-e509cf12654f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 132.5
+                    },
+                    "uuid": "d89ab2fa-b64c-4e42-a53d-d64cb44c91dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R20",
+                    "pos": {
+                        "x": 127.69,
+                        "y": 140.5
+                    },
+                    "uuid": "e6830907-23ad-4150-8b4d-2f68222b5451"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R16",
+                    "pos": {
+                        "x": 70.19,
+                        "y": 144.8
+                    },
+                    "uuid": "e7531ab6-8718-4a0c-bcbd-7d51fae957e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_D4",
+                    "pos": {
+                        "x": 69.19,
+                        "y": 102.0
+                    },
+                    "uuid": "ed57a399-649b-4f3f-af4c-5a7eae81ef40"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R18",
+                    "pos": {
+                        "x": 148.69,
+                        "y": 144.5
+                    },
+                    "uuid": "ede101f0-fa7a-4d51-89f4-879e33b9fc86"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 40.69,
+                        "y": 87.0
+                    },
+                    "uuid": "f32bf7d3-7570-4f7f-b1fe-e33e0cdc4ff2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 31.96,
+                        "y": 97.0
+                    },
+                    "uuid": "f84072da-24c2-4226-8a17-776891566ac1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 145.0
+                    },
+                    "uuid": "f92fd64b-8c57-43cd-b697-f8e8a2cd1454"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R26",
+                    "pos": {
+                        "x": 165.5,
+                        "y": 129.81
+                    },
+                    "uuid": "fcfc9ba1-6b20-4ead-baeb-4388df293b04"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "A configuração atual não inclui a biblioteca de footprints 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C25",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 117.7
+                    },
+                    "uuid": "fd5dcdc6-ce12-4b1c-a773-0359ef3dc282"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C31",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 124.0
+                    },
+                    "uuid": "6d733cdc-7fbb-4ac2-b17e-70ab9ff53151"
+                },
+                {
+                    "description": "Campo de referência do U1",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 124.14
+                    },
+                    "uuid": "8fccc8bd-52de-4d87-a95f-66f3f53b3889"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R2",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 113.63
+                    },
+                    "uuid": "3d8e3be1-b207-41cb-96d0-bd9627b6bb06"
+                },
+                {
+                    "description": "Segmento de R1 em F.Silkscreen",
+                    "pos": {
+                        "x": 128.23,
+                        "y": 113.37
+                    },
+                    "uuid": "f320a5ed-3038-467b-aebd-9dbf7a0c8dd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de R2 em F.Silkscreen",
+                    "pos": {
+                        "x": 128.23,
+                        "y": 117.37
+                    },
+                    "uuid": "5897dd0c-2f44-4f54-a034-5ff1c177bcad"
+                },
+                {
+                    "description": "Campo de referência do R7",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 117.63
+                    },
+                    "uuid": "ea6f7dcd-58ff-4b22-b4c5-cc3a02bda6a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R8",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 121.63
+                    },
+                    "uuid": "04cb7bf0-d3fb-45dd-b131-0e56b2bcecef"
+                },
+                {
+                    "description": "Segmento de R7 em F.Silkscreen",
+                    "pos": {
+                        "x": 128.23,
+                        "y": 121.37
+                    },
+                    "uuid": "6ad5a3b5-12d6-40d1-99bf-fb653adf9635"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de D14 em F.Silkscreen",
+                    "pos": {
+                        "x": 152.28,
+                        "y": 124.47
+                    },
+                    "uuid": "932f2546-154f-4302-9ac1-990fe2299a72"
+                },
+                {
+                    "description": "Campo de referência do R3",
+                    "pos": {
+                        "x": 155.0,
+                        "y": 124.63
+                    },
+                    "uuid": "bbe1e8f5-fd17-4393-99b3-1eebbd175396"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C18",
+                    "pos": {
+                        "x": 152.5,
+                        "y": 138.0
+                    },
+                    "uuid": "0fd275ff-f5d9-4fab-9f5b-7caa5c987e6a"
+                },
+                {
+                    "description": "Segmento de R17 em F.Silkscreen",
+                    "pos": {
+                        "x": 149.23,
+                        "y": 137.87
+                    },
+                    "uuid": "6445ac2c-68ee-4935-93dd-efa3bf77bb49"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C18 em F.Silkscreen",
+                    "pos": {
+                        "x": 155.12,
+                        "y": 141.87
+                    },
+                    "uuid": "0ceb3829-d4d7-4fdd-8005-8bbf3369b257"
+                },
+                {
+                    "description": "Campo de referência do R18",
+                    "pos": {
+                        "x": 152.5,
+                        "y": 142.13
+                    },
+                    "uuid": "133e6311-e134-4a52-89b9-1e32a95deee8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de D7 em F.Silkscreen",
+                    "pos": {
+                        "x": 152.28,
+                        "y": 120.47
+                    },
+                    "uuid": "1265531d-dd67-4ea1-8fc8-2b51a3645a7c"
+                },
+                {
+                    "description": "Campo de referência do D14",
+                    "pos": {
+                        "x": 155.0,
+                        "y": 120.53
+                    },
+                    "uuid": "3d3353f1-508e-47f2-82d5-10af6b3b74cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C19",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 134.0
+                    },
+                    "uuid": "c9ae53cf-44cb-48f3-a396-e3de8f68375d"
+                },
+                {
+                    "description": "Segmento de R19 em F.Silkscreen",
+                    "pos": {
+                        "x": 128.23,
+                        "y": 133.87
+                    },
+                    "uuid": "cb2ac3f1-841f-4d35-adde-fbd64f2e3925"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de R24 em F.Silkscreen",
+                    "pos": {
+                        "x": 128.23,
+                        "y": 129.87
+                    },
+                    "uuid": "d79a5834-1ecb-4686-b589-b9d45f5da86c"
+                },
+                {
+                    "description": "Campo de referência do R19",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 130.13
+                    },
+                    "uuid": "da0e624c-0c83-471e-a928-f6b188eaf992"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R20",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 138.13
+                    },
+                    "uuid": "15f319c3-426d-4ca4-815b-5f6d310a98df"
+                },
+                {
+                    "description": "Segmento de C19 em F.Silkscreen",
+                    "pos": {
+                        "x": 134.12,
+                        "y": 137.87
+                    },
+                    "uuid": "cec5d9a9-e33f-4742-84dc-228602b65bd0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do D7",
+                    "pos": {
+                        "x": 155.0,
+                        "y": 116.53
+                    },
+                    "uuid": "96f72ce8-6bf4-49da-a4a7-39d8a56b513c"
+                },
+                {
+                    "description": "Segmento de D13 em F.Silkscreen",
+                    "pos": {
+                        "x": 152.28,
+                        "y": 116.47
+                    },
+                    "uuid": "c4bb58dd-3979-460f-97d3-76127c79f65f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de R22 em F.Silkscreen",
+                    "pos": {
+                        "x": 41.23,
+                        "y": 84.37
+                    },
+                    "uuid": "082b96dc-301b-4532-bb9d-12d8da0e546a"
+                },
+                {
+                    "description": "Campo de referência do R23",
+                    "pos": {
+                        "x": 44.5,
+                        "y": 84.63
+                    },
+                    "uuid": "a0f0e277-4f46-4c6f-9f5d-f4f9ef027cb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de SW2 em F.Silkscreen",
+                    "pos": {
+                        "x": 42.23,
+                        "y": 95.62
+                    },
+                    "uuid": "a6025f8e-68ab-4d3d-bb4f-739d64ad41ef"
+                },
+                {
+                    "description": "Campo de referência do SW3",
+                    "pos": {
+                        "x": 47.58,
+                        "y": 97.0
+                    },
+                    "uuid": "e45c9a04-7874-497c-91e2-c741e38e2440"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de SW2 em F.Silkscreen",
+                    "pos": {
+                        "x": 47.42,
+                        "y": 98.38
+                    },
+                    "uuid": "13aee4b0-daf7-4f70-96de-6392925b2a35"
+                },
+                {
+                    "description": "Campo de referência do SW3",
+                    "pos": {
+                        "x": 47.58,
+                        "y": 97.0
+                    },
+                    "uuid": "e45c9a04-7874-497c-91e2-c741e38e2440"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de SW3 em F.Silkscreen",
+                    "pos": {
+                        "x": 51.23,
+                        "y": 98.38
+                    },
+                    "uuid": "02bb50ac-2d96-4d94-8f83-fb4c2a03349c"
+                },
+                {
+                    "description": "Campo de referência do SW4",
+                    "pos": {
+                        "x": 56.58,
+                        "y": 97.0
+                    },
+                    "uuid": "cdb6b0cd-6342-4276-9351-b384e101468e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do SW4",
+                    "pos": {
+                        "x": 56.58,
+                        "y": 97.0
+                    },
+                    "uuid": "cdb6b0cd-6342-4276-9351-b384e101468e"
+                },
+                {
+                    "description": "Segmento de SW3 em F.Silkscreen",
+                    "pos": {
+                        "x": 56.42,
+                        "y": 98.38
+                    },
+                    "uuid": "d7770f3d-ad68-4376-9e95-86d5b18b6ebd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de SW2 em F.Silkscreen",
+                    "pos": {
+                        "x": 42.23,
+                        "y": 98.38
+                    },
+                    "uuid": "e145fef7-e492-4b22-8dbc-f1e714e738af"
+                },
+                {
+                    "description": "Campo de referência do SW3",
+                    "pos": {
+                        "x": 47.58,
+                        "y": 97.0
+                    },
+                    "uuid": "e45c9a04-7874-497c-91e2-c741e38e2440"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de SW1 em F.Silkscreen",
+                    "pos": {
+                        "x": 38.42,
+                        "y": 98.38
+                    },
+                    "uuid": "56f74dc9-b932-4e02-a9cd-28fa074ccd4d"
+                },
+                {
+                    "description": "Campo de referência do SW2",
+                    "pos": {
+                        "x": 38.58,
+                        "y": 97.0
+                    },
+                    "uuid": "656e8f1a-d2d3-43f6-a931-779350bc19e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do SW2",
+                    "pos": {
+                        "x": 38.58,
+                        "y": 97.0
+                    },
+                    "uuid": "656e8f1a-d2d3-43f6-a931-779350bc19e1"
+                },
+                {
+                    "description": "Segmento de SW1 em F.Silkscreen",
+                    "pos": {
+                        "x": 33.23,
+                        "y": 98.38
+                    },
+                    "uuid": "f5f6a328-63e6-4202-9fd7-ef8f14ba573a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do SW2",
+                    "pos": {
+                        "x": 38.58,
+                        "y": 97.0
+                    },
+                    "uuid": "656e8f1a-d2d3-43f6-a931-779350bc19e1"
+                },
+                {
+                    "description": "Segmento de SW1 em F.Silkscreen",
+                    "pos": {
+                        "x": 33.23,
+                        "y": 95.62
+                    },
+                    "uuid": "69ebf16d-66b7-47b2-b381-30cea2ef4907"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R12",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 113.63
+                    },
+                    "uuid": "4b2f7f6f-e5fc-4ede-94e9-e433777679b9"
+                },
+                {
+                    "description": "Segmento de R11 em F.Silkscreen",
+                    "pos": {
+                        "x": 69.73,
+                        "y": 113.37
+                    },
+                    "uuid": "e54cd48a-75f2-44b1-acb1-0a8c4e86ad2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de R12 em F.Silkscreen",
+                    "pos": {
+                        "x": 69.73,
+                        "y": 117.37
+                    },
+                    "uuid": "1fd5d5f3-2e8a-4d91-ae90-1045304bea5b"
+                },
+                {
+                    "description": "Campo de referência do R13",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 117.63
+                    },
+                    "uuid": "b716dc81-a91c-448a-92c3-e2ff81c4d754"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de R_D4 em F.Silkscreen",
+                    "pos": {
+                        "x": 69.73,
+                        "y": 103.37
+                    },
+                    "uuid": "16ba666a-658f-43a9-834f-6e085610715f"
+                },
+                {
+                    "description": "Campo de referência do R_D5",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 103.63
+                    },
+                    "uuid": "5d4c2c03-45e9-48d4-8ded-abba4bca76d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C6",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 114.5
+                    },
+                    "uuid": "15efb79a-cdc5-450f-b529-044415c54e3b"
+                },
+                {
+                    "description": "Segmento de R5 em F.Silkscreen",
+                    "pos": {
+                        "x": 53.23,
+                        "y": 114.37
+                    },
+                    "uuid": "3f275356-919c-432b-988b-3c517de2bde7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C4",
+                    "pos": {
+                        "x": 44.5,
+                        "y": 114.5
+                    },
+                    "uuid": "05461371-9921-4b6d-8e82-6c1f0a8f1341"
+                },
+                {
+                    "description": "Segmento de R4 em F.Silkscreen",
+                    "pos": {
+                        "x": 41.23,
+                        "y": 114.37
+                    },
+                    "uuid": "49d7dd26-493c-4828-910e-68fc0e932e5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R_D3",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 95.63
+                    },
+                    "uuid": "3116af01-533f-4735-b0c8-5bc1c6e5ac3c"
+                },
+                {
+                    "description": "Segmento de R_D2 em F.Silkscreen",
+                    "pos": {
+                        "x": 69.73,
+                        "y": 95.37
+                    },
+                    "uuid": "ce49d07f-1b42-4e8a-b78e-4e7a168ac45e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R_D4",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 99.63
+                    },
+                    "uuid": "94698ccc-3431-4a01-b858-57e794071d72"
+                },
+                {
+                    "description": "Segmento de R_D3 em F.Silkscreen",
+                    "pos": {
+                        "x": 69.73,
+                        "y": 99.37
+                    },
+                    "uuid": "e23b7230-c6c6-4e3f-9b08-2a1aece779e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R21",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 75.63
+                    },
+                    "uuid": "3277ec09-0d48-43cb-a454-1ccb7c494891"
+                },
+                {
+                    "description": "Campo de referência do D8",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 76.47
+                    },
+                    "uuid": "5cc95e76-e36a-416f-b65f-58d2a3f07564"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do D8",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 76.47
+                    },
+                    "uuid": "5cc95e76-e36a-416f-b65f-58d2a3f07564"
+                },
+                {
+                    "description": "Segmento de R21 em F.Silkscreen",
+                    "pos": {
+                        "x": 51.73,
+                        "y": 76.63
+                    },
+                    "uuid": "fbfef311-8a3d-4252-b864-d1cc24defdb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R21",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 75.63
+                    },
+                    "uuid": "3277ec09-0d48-43cb-a454-1ccb7c494891"
+                },
+                {
+                    "description": "Segmento de D8 em F.Silkscreen",
+                    "pos": {
+                        "x": 57.72,
+                        "y": 75.47
+                    },
+                    "uuid": "91b8871b-8fa9-4a61-9c1f-586865fd3f35"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 71.98,
+                        "y": 75.74
+                    },
+                    "uuid": "eab00787-b714-495f-a6e4-38a1bf069b90"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.02,
+                        "y": 75.74
+                    },
+                    "uuid": "1862f32a-febf-44e7-8262-efe1864b7cc0"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.06,
+                        "y": 75.74
+                    },
+                    "uuid": "804a0955-b3d8-40a6-941d-25baa87e8a8b"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.66,
+                        "y": 75.74
+                    },
+                    "uuid": "7390ff78-d062-472a-95a6-cdc58edc0713"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.1,
+                        "y": 75.74
+                    },
+                    "uuid": "6e6bae77-da85-4c3e-8e60-c93f4558b08a"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.14,
+                        "y": 75.74
+                    },
+                    "uuid": "8ce148ba-3357-46c8-84d1-f6fa21f9aff4"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.18,
+                        "y": 75.74
+                    },
+                    "uuid": "d1921130-c38f-4dfb-bc8e-dec443e6690b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.22,
+                        "y": 75.74
+                    },
+                    "uuid": "11bb1887-41e6-467f-9bf7-bd67720a23b9"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.26,
+                        "y": 75.74
+                    },
+                    "uuid": "73193b4c-6a53-4d61-af58-5b3e49187516"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.3,
+                        "y": 75.74
+                    },
+                    "uuid": "fc27ed78-da38-498a-aeb6-c73e130c6a0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.34,
+                        "y": 75.74
+                    },
+                    "uuid": "b64e9713-c6de-43cb-83f3-80e42109b666"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.38,
+                        "y": 75.74
+                    },
+                    "uuid": "fb2be921-cec5-4643-a5d5-1e1d500e3702"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.42,
+                        "y": 75.74
+                    },
+                    "uuid": "7c9cd645-2dc3-4373-b9b5-f8496edc7c5b"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.46,
+                        "y": 75.74
+                    },
+                    "uuid": "9111252b-7bd7-4448-a27f-210ff9ceea11"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 75.74
+                    },
+                    "uuid": "391b49a5-5c62-4626-890b-afcd4e60f9cd"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.54,
+                        "y": 75.74
+                    },
+                    "uuid": "ed20242f-e3cc-4e79-95de-f29ac7457953"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.58,
+                        "y": 75.74
+                    },
+                    "uuid": "a95e7b87-dc13-4be5-ae5f-f2e7327a27e0"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.62,
+                        "y": 75.74
+                    },
+                    "uuid": "0101d3e7-244a-4cca-b489-5a9714afa620"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 71.54,
+                        "y": 69.527
+                    },
+                    "uuid": "4714272f-0f7e-4821-a7ae-3048a01eb77a"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 71.58,
+                        "y": 69.535
+                    },
+                    "uuid": "495e5bb4-1269-4b2b-9f3e-8103ccbc4ead"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 71.62,
+                        "y": 69.544
+                    },
+                    "uuid": "e73affd8-1a11-43a5-9d1d-a4ca471e8152"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 71.66,
+                        "y": 69.553
+                    },
+                    "uuid": "bd818600-d516-4978-a2fb-0f4b15ba44e9"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 71.7,
+                        "y": 69.563
+                    },
+                    "uuid": "f22ff653-6938-4abb-bbd8-4fca9224f929"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 71.78,
+                        "y": 75.74
+                    },
+                    "uuid": "8044439b-0358-445b-80c3-6aced60f2726"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 71.74,
+                        "y": 69.572
+                    },
+                    "uuid": "e8f8eecf-4d04-4ed2-b22c-891becf63130"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Círculo de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 70.5,
+                        "y": 74.5
+                    },
+                    "uuid": "8baf1d92-2fa9-492a-9063-c5df618184b9"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.7,
+                        "y": 75.74
+                    },
+                    "uuid": "6bc227d1-f0d5-4536-a7e7-6ed33bc0f1f2"
+                },
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do J5",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 79.35
+                    },
+                    "uuid": "bde4c9d7-de9f-496e-9a62-0bc7e320a014"
+                },
+                {
+                    "description": "Segmento de C37 em F.Silkscreen",
+                    "pos": {
+                        "x": 72.74,
+                        "y": 75.74
+                    },
+                    "uuid": "da42b303-411a-463f-a97b-32fb6b87dcfd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C25 em F.Silkscreen",
+                    "pos": {
+                        "x": 92.38,
+                        "y": 116.33
+                    },
+                    "uuid": "1df79403-5d3d-4913-9aab-22df3100c78d"
+                },
+                {
+                    "description": "Campo de referência do H_STM32",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 116.44
+                    },
+                    "uuid": "23bbc380-b945-4e0f-843a-22e9b81f7d1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C26 em F.Silkscreen",
+                    "pos": {
+                        "x": 100.38,
+                        "y": 116.33
+                    },
+                    "uuid": "09c7f384-099d-496f-a928-63ae2d291163"
+                },
+                {
+                    "description": "Campo de referência do H_STM32",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 116.44
+                    },
+                    "uuid": "23bbc380-b945-4e0f-843a-22e9b81f7d1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Retângulo de H_STM32 em F.Silkscreen",
+                    "pos": {
+                        "x": 120.32,
+                        "y": 114.94
+                    },
+                    "uuid": "1bfa7009-bc46-4d9d-8927-9c1112c04cc5"
+                },
+                {
+                    "description": "Campo de referência do C27",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 115.2
+                    },
+                    "uuid": "d174babb-6d06-4219-a8ba-1c5b37aeaec9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Retângulo de H_STM32 em F.Silkscreen",
+                    "pos": {
+                        "x": 120.32,
+                        "y": 114.94
+                    },
+                    "uuid": "1bfa7009-bc46-4d9d-8927-9c1112c04cc5"
+                },
+                {
+                    "description": "Campo de referência do C26",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 115.2
+                    },
+                    "uuid": "c52059a3-e933-45cd-9454-84aad9e2d230"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do H_STM32",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 116.44
+                    },
+                    "uuid": "23bbc380-b945-4e0f-843a-22e9b81f7d1e"
+                },
+                {
+                    "description": "Campo de referência do C26",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 115.2
+                    },
+                    "uuid": "c52059a3-e933-45cd-9454-84aad9e2d230"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Retângulo de H_STM32 em F.Silkscreen",
+                    "pos": {
+                        "x": 120.32,
+                        "y": 114.94
+                    },
+                    "uuid": "1bfa7009-bc46-4d9d-8927-9c1112c04cc5"
+                },
+                {
+                    "description": "Campo de referência do C25",
+                    "pos": {
+                        "x": 95.0,
+                        "y": 115.2
+                    },
+                    "uuid": "459492a1-011f-425a-8b8f-f7d16a5146e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Retângulo de H_STM32 em F.Silkscreen",
+                    "pos": {
+                        "x": 120.32,
+                        "y": 114.94
+                    },
+                    "uuid": "1bfa7009-bc46-4d9d-8927-9c1112c04cc5"
+                },
+                {
+                    "description": "Campo de referência do C28",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 115.2
+                    },
+                    "uuid": "1e075645-f5b8-440e-a977-3883a3b6d699"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do R_URX",
+                    "pos": {
+                        "x": 125.23,
+                        "y": 68.0
+                    },
+                    "uuid": "111d5ce3-180b-49cf-813b-9b31987849a5"
+                },
+                {
+                    "description": "Segmento de R_UTX em F.Silkscreen",
+                    "pos": {
+                        "x": 124.97,
+                        "y": 71.27
+                    },
+                    "uuid": "27b525e4-f9f7-469b-98a7-174c4884e95c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Retângulo de H_STM32 em F.Silkscreen",
+                    "pos": {
+                        "x": 120.32,
+                        "y": 114.94
+                    },
+                    "uuid": "1bfa7009-bc46-4d9d-8927-9c1112c04cc5"
+                },
+                {
+                    "description": "Campo de referência do R14",
+                    "pos": {
+                        "x": 120.63,
+                        "y": 108.0
+                    },
+                    "uuid": "e1b866b3-372a-4df1-b661-63f79d98df54"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de D6 em F.Silkscreen",
+                    "pos": {
+                        "x": 152.28,
+                        "y": 112.47
+                    },
+                    "uuid": "8b0ccf03-0b71-4886-8fcf-21a92be00a43"
+                },
+                {
+                    "description": "Campo de referência do D13",
+                    "pos": {
+                        "x": 155.0,
+                        "y": 112.53
+                    },
+                    "uuid": "fa4f924b-2962-4c2c-8fed-98e7ab923239"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C12",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 138.1
+                    },
+                    "uuid": "08cd4d5f-18ca-49fb-9d7b-dfbb3a17e3c8"
+                },
+                {
+                    "description": "Retângulo de U2 em F.Silkscreen",
+                    "pos": {
+                        "x": 118.39,
+                        "y": 119.67
+                    },
+                    "uuid": "ad3060bb-e2b8-4f2b-a6b8-4b28bfc627d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C13",
+                    "pos": {
+                        "x": 102.5,
+                        "y": 142.5
+                    },
+                    "uuid": "8c48a695-86b5-4abf-a655-1099879ce57a"
+                },
+                {
+                    "description": "Segmento de C24 em F.Silkscreen",
+                    "pos": {
+                        "x": 102.37,
+                        "y": 139.88
+                    },
+                    "uuid": "ab457b67-2a9c-4ffd-a966-d3a7e17e03c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C14 em F.Silkscreen",
+                    "pos": {
+                        "x": 89.37,
+                        "y": 139.88
+                    },
+                    "uuid": "4741243c-e5b5-4f92-b916-ea98722e4980"
+                },
+                {
+                    "description": "Campo de referência do C34",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 142.5
+                    },
+                    "uuid": "6b5d911b-ae35-49c6-9c8f-967bfcecb0df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C23",
+                    "pos": {
+                        "x": 94.5,
+                        "y": 142.5
+                    },
+                    "uuid": "03e3fefa-35b8-447e-bfd7-90318fa4bf31"
+                },
+                {
+                    "description": "Segmento de C34 em F.Silkscreen",
+                    "pos": {
+                        "x": 93.87,
+                        "y": 139.88
+                    },
+                    "uuid": "ea64aa4b-5dd9-4fb5-9a83-723e43489ae2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C24",
+                    "pos": {
+                        "x": 98.5,
+                        "y": 142.5
+                    },
+                    "uuid": "74466b16-69bf-4175-af71-f11f3a3e3eca"
+                },
+                {
+                    "description": "Segmento de C23 em F.Silkscreen",
+                    "pos": {
+                        "x": 98.37,
+                        "y": 139.88
+                    },
+                    "uuid": "95cc53be-814d-438e-937c-a81565aa9d9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C14",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 142.5
+                    },
+                    "uuid": "1fc665a4-6a5f-4829-8627-582397024c9c"
+                },
+                {
+                    "description": "Segmento de C15 em F.Silkscreen",
+                    "pos": {
+                        "x": 85.37,
+                        "y": 139.88
+                    },
+                    "uuid": "7f943a8b-3b3d-4129-8769-44c7b716451a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.56,
+                        "y": 126.04
+                    },
+                    "uuid": "debeb1a2-0013-4d2d-bd96-2fab381adfb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.6,
+                        "y": 126.04
+                    },
+                    "uuid": "9f197618-f257-40cd-80d0-9b26ac54cbda"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.64,
+                        "y": 126.04
+                    },
+                    "uuid": "6e8da8a7-5ef7-40e7-9a65-838ba0490c1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.68,
+                        "y": 126.04
+                    },
+                    "uuid": "85bbee3a-c769-496b-a4fa-2f75b3d73dbb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.72,
+                        "y": 126.04
+                    },
+                    "uuid": "cd810de5-bea7-4aca-b39e-f6f69bfc9cc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.76,
+                        "y": 126.04
+                    },
+                    "uuid": "b9685073-4dcf-43f0-af3d-e86bc05f1fa6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.8,
+                        "y": 126.04
+                    },
+                    "uuid": "c29dbe7e-b37e-47d7-b9dc-c8a8a8f0750b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.84,
+                        "y": 126.04
+                    },
+                    "uuid": "b1fd2af0-0e0a-4d14-adbe-e0493523b3db"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.88,
+                        "y": 126.04
+                    },
+                    "uuid": "1e6fc770-e5fa-481c-9976-173f64be1d61"
+                },
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.92,
+                        "y": 126.04
+                    },
+                    "uuid": "d09e7d15-075f-424c-9c3a-8d31acbb1a56"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.96,
+                        "y": 126.04
+                    },
+                    "uuid": "3256d203-fd89-4c33-945b-2d6ccd398c60"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 126.04
+                    },
+                    "uuid": "b79739e8-2d08-4693-b84f-303ed49c7cba"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Círculo de C16 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 130.5
+                    },
+                    "uuid": "a6368596-99b7-4192-a0ed-7cee63ee51c3"
+                },
+                {
+                    "description": "Campo de referência do R10",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 133.13
+                    },
+                    "uuid": "c8bd92a1-fe46-4df0-b339-65e9cfda3116"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de R27 em F.Silkscreen",
+                    "pos": {
+                        "x": 48.73,
+                        "y": 141.87
+                    },
+                    "uuid": "09049722-e744-4a0b-85eb-e186a4ee7960"
+                },
+                {
+                    "description": "Campo de referência do R28",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 142.13
+                    },
+                    "uuid": "76f67436-ca71-4b2f-8461-0c7d5cd39cce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C36 em F.Silkscreen",
+                    "pos": {
+                        "x": 77.12,
+                        "y": 137.87
+                    },
+                    "uuid": "59c2855d-fd93-4c9a-9c08-6a305118fc07"
+                },
+                {
+                    "description": "Campo de referência do R15",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 138.43
+                    },
+                    "uuid": "d4ceed2d-28ab-42f7-a821-5b8d12508645"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de R15 em F.Silkscreen",
+                    "pos": {
+                        "x": 70.73,
+                        "y": 142.17
+                    },
+                    "uuid": "28b1b684-eb29-4c30-be4c-ac74480cf08f"
+                },
+                {
+                    "description": "Campo de referência do R16",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 142.43
+                    },
+                    "uuid": "7d503532-2f9e-4ec0-b739-7b185c843ac0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C35 em F.Silkscreen",
+                    "pos": {
+                        "x": 77.12,
+                        "y": 133.87
+                    },
+                    "uuid": "193df3a3-6928-40a8-9bb8-e36414cf4559"
+                },
+                {
+                    "description": "Campo de referência do C36",
+                    "pos": {
+                        "x": 74.5,
+                        "y": 134.0
+                    },
+                    "uuid": "82ca2674-da87-479f-92b4-46ecc61a1684"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C41 em F.Silkscreen",
+                    "pos": {
+                        "x": 54.62,
+                        "y": 129.37
+                    },
+                    "uuid": "89c67a99-48ea-4ea3-8b53-1d1644fe51e1"
+                },
+                {
+                    "description": "Campo de referência do C40",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 129.1
+                    },
+                    "uuid": "d03f8c4b-6efb-49a5-8c03-5631cb3211d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.28,
+                        "y": 126.04
+                    },
+                    "uuid": "e8210ee6-44d0-4168-b802-62c315e3b2df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.32,
+                        "y": 126.04
+                    },
+                    "uuid": "ebcfd6a5-2a31-4fae-81e7-f97b0a21d0a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.04
+                    },
+                    "uuid": "27ffe140-7d27-40c1-b79f-e39700ea5382"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.04,
+                        "y": 126.04
+                    },
+                    "uuid": "4991a3ff-c741-4b3d-a93f-051299b511de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.08,
+                        "y": 126.04
+                    },
+                    "uuid": "02f930c7-e450-40e5-8fb9-3b931cf4f9e9"
+                },
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.12,
+                        "y": 126.04
+                    },
+                    "uuid": "20bffb28-bebd-4b75-b637-17cc392045ad"
+                },
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.16,
+                        "y": 126.04
+                    },
+                    "uuid": "d1b61ff9-cf7b-4b61-ba27-acdef048a6af"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.2,
+                        "y": 126.04
+                    },
+                    "uuid": "6da8a5c0-caa7-4b5b-9e70-e95aac6b7649"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.24,
+                        "y": 126.04
+                    },
+                    "uuid": "8ca227dc-f279-4f47-8826-1daf6f9962e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.36,
+                        "y": 126.04
+                    },
+                    "uuid": "fcb83996-78d0-4e4e-bb03-8145aa099948"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.4,
+                        "y": 126.04
+                    },
+                    "uuid": "4ecc8bd6-1f93-4e82-b04a-312c51871274"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 64.44,
+                        "y": 126.04
+                    },
+                    "uuid": "418b163f-1ba5-4952-98cc-3c961d956bea"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.16,
+                        "y": 126.04
+                    },
+                    "uuid": "3a8fe8d5-c1b2-41d4-9c90-3fa9350e89b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.2,
+                        "y": 126.04
+                    },
+                    "uuid": "dfe6d2eb-6a4e-4fe3-9e06-461e0ce0bdfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.24,
+                        "y": 126.04
+                    },
+                    "uuid": "3fe66c73-ffe7-4b48-a1a3-06c0d92be01f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.28,
+                        "y": 126.04
+                    },
+                    "uuid": "53b090a8-870f-4a93-ab26-9e598520a37d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.04,
+                        "y": 126.04
+                    },
+                    "uuid": "a95544cb-4eaf-4c43-8337-248b7dcbb571"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.08,
+                        "y": 126.04
+                    },
+                    "uuid": "ef12a328-0608-471a-99cd-1a32cadf0c40"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.12,
+                        "y": 126.04
+                    },
+                    "uuid": "35fbefc3-b039-440c-85cd-3540f18fa055"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.32,
+                        "y": 126.04
+                    },
+                    "uuid": "90651bb9-3f5c-4579-93c9-6e5e339fa722"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C16",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 126.75
+                    },
+                    "uuid": "25048553-f858-4dab-8a84-bb88ebcc12a7"
+                },
+                {
+                    "description": "Segmento de C2 em F.Silkscreen",
+                    "pos": {
+                        "x": 65.36,
+                        "y": 126.04
+                    },
+                    "uuid": "8201fd47-855c-4507-a7c0-29e803afe0df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Campo de referência do C35",
+                    "pos": {
+                        "x": 74.5,
+                        "y": 130.0
+                    },
+                    "uuid": "671d42a7-c666-44b0-960a-0b6e81ff585d"
+                },
+                {
+                    "description": "Segmento de C20 em F.Silkscreen",
+                    "pos": {
+                        "x": 77.12,
+                        "y": 129.87
+                    },
+                    "uuid": "f1deab60-1d69-4030-b6f8-b6e6807eb4d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Campo de referência do H_STM32",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 116.44
+                    },
+                    "uuid": "23bbc380-b945-4e0f-843a-22e9b81f7d1e"
+                },
+                {
+                    "description": "Ilha PTH 2 [GND] de C25",
+                    "pos": {
+                        "x": 97.5,
+                        "y": 117.7
+                    },
+                    "uuid": "0524cc1a-e1e6-4ce0-97d6-5dc7222f30ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Campo de referência do H_STM32",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 116.44
+                    },
+                    "uuid": "23bbc380-b945-4e0f-843a-22e9b81f7d1e"
+                },
+                {
+                    "description": "Ilha PTH 1 [+3V3_STM] de C26",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 117.7
+                    },
+                    "uuid": "4c42d771-7390-425d-8bf1-722944119041"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
