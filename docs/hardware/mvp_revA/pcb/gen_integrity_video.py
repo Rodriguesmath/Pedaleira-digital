@@ -53,9 +53,10 @@ def draw_chrome(d: ImageDraw.ImageDraw, scene_title: str, scene_sub: str, progre
     )
 
 
-def draw_scope_frame(d: ImageDraw.ImageDraw, box, title: str, ymin: float, ymax: float, ylabel: str, xlabel: str):
+def draw_scope_frame(d: ImageDraw.ImageDraw, box, title: str, ymin: float, ymax: float, xmin: float, xmax: float,
+                     ylabel: str, xlabel: str, legend: list[tuple[tuple[int, int, int], str]] | None = None):
     x0, y0, x1, y1 = box
-    d.rounded_rectangle([x0 - 62, y0 - 36, x1 + 14, y1 + 36], radius=8, fill=CARD, outline=BORDER, width=2)
+    d.rounded_rectangle([x0 - 62, y0 - 36, x1 + 14, y1 + 38], radius=8, fill=CARD, outline=BORDER, width=2)
     d.text((x0, y0 - 28), title, fill=DARK, font=F_TTL)
     d.rectangle(box, fill=(250, 251, 252), outline=SLATE, width=1)
     for k in range(5):
@@ -64,9 +65,19 @@ def draw_scope_frame(d: ImageDraw.ImageDraw, box, title: str, ymin: float, ymax:
         d.line([(gx, y0), (gx, y1)], fill=GRID, width=1)
         d.line([(x0, gy), (x1, gy)], fill=GRID, width=1)
         yv = ymin + (ymax - ymin) * k / 4
+        xv = xmin + (xmax - xmin) * k / 4
         d.text((x0 - 36, gy - 7), f"{yv:.1f}", fill=SLATE, font=F_SM)
-    d.text((x0 - 58, (y0 + y1) / 2 - 8), ylabel, fill=SLATE, font=F_SM)
-    d.text(((x0 + x1) / 2 - 35, y1 + 10), xlabel, fill=SLATE, font=F_SM)
+        d.text((gx - 12, y1 + 4), f"{xv:.1f}" if xmax <= 10 else f"{xv:.0f}", fill=SLATE, font=F_SM)
+    d.text((x0 - 58, y0 + (y1 - y0) * 0.125 - 7), ylabel, fill=SLATE, font=F_SM)
+    d.text(((x0 + x1) / 2 - 45, y1 + 20), xlabel, fill=SLATE, font=F_SM)
+    if legend:
+        lw = max(int(d.textlength(lbl, font=F_SM)) for _, lbl in legend) + 52
+        lx, ly = x1 - lw - 8, y0 + 8
+        d.rectangle([lx, ly, x1 - 8, ly + 10 + 20 * len(legend)], fill=(255, 255, 255), outline=BORDER, width=1)
+        for k, (col, lbl) in enumerate(legend):
+            yy = ly + 8 + k * 20
+            d.line([(lx + 8, yy + 6), (lx + 30, yy + 6)], fill=col, width=3)
+            d.text((lx + 38, yy), lbl, fill=DARK, font=F_SM)
 
 
 def plot_curve(d: ImageDraw.ImageDraw, box, x_norm: np.ndarray, y_val: np.ndarray, ymin: float, ymax: float, col, width: int = 3):
@@ -139,7 +150,10 @@ def render_scene1(f_idx: int, n_frames: int) -> Image.Image:
 
     # Painel direito: osciloscopio animado
     box = (580, 130, 1236, 632)
-    draw_scope_frame(d, box, "Osciloscopio: Partida e Degrau de Carga (0 -> 4.0 s)", 0.0, 12.5, "V", "Tempo (0..4.0 s)")
+    draw_scope_frame(
+        d, box, "Osciloscopio: Partida e Degrau de Carga (0 -> 4.0 s)", 0.0, 12.5, 0.0, 4.0, "V", "Tempo (s)",
+        legend=[(ORANGE, "+RAW (11.25 V)"), (PURPLE, "VREF_OP (5.625 V)"), (BLUE, "+5VA (5.00 V)"), (GREEN, "ADC_BIAS (2.40 V)")],
+    )
     n_pts = max(2, int(250 * p) + 2)
     t_arr = np.linspace(0.0, max(0.02, t_sim), n_pts)
     x_norm = t_arr / 4.0
@@ -184,7 +198,10 @@ def render_scene2(f_idx: int, n_frames: int) -> Image.Image:
     d.text((56, 566), "- Zero risco de latch-up no CS4272", fill=SLATE, font=F_SM)
 
     box = (580, 130, 1236, 632)
-    draw_scope_frame(d, box, "Osciloscopio: Sinal de Entrada vs. Entrada Protegida do ADC", -1.0, 6.2, "V", "Ciclos (1 kHz)")
+    draw_scope_frame(
+        d, box, "Osciloscopio: Sinal de Entrada vs. Entrada Protegida do ADC", -1.0, 6.2, 0.0, 2.0, "V", "Tempo (ms)",
+        legend=[(SLATE, "Entrada sem clamp (TL072)"), (GREEN, "AIN Protegido [+0.30, +4.99] V")],
+    )
     # Linhas de limite do ADC (0.0V e 5.0V)
     x0, y0, x1, y1 = box
     for lim, lbl_l in [(5.0, "VA = +5.0 V (Limite)"), (0.0, "GND = 0.0 V (Limite)")]:
@@ -231,20 +248,23 @@ def render_scene3(f_idx: int, n_frames: int) -> Image.Image:
     badge(d, 48, 578, "STATUS GLOBAL: INTEGRIDADE VALIDADA (PASS)", GREEN)
 
     box = (580, 130, 1236, 632)
-    draw_scope_frame(d, box, "Saida DSP em Tempo Real: Overdrive -> EQ -> Delay (0..550 ms)", -1.0, 1.0, "Amp", "Tempo (0..550 ms)")
+    draw_scope_frame(
+        d, box, "Saida DSP em Tempo Real: Overdrive -> EQ -> Delay", -1.0, 1.0, 0.0, 550.0, "Amp", "Tempo (ms)",
+        legend=[(GREEN, "Sinal Limpo (Dry)"), (PURPLE, "Overdrive + EQ + Delay (ecos 120 ms)")],
+    )
     fs = 48000.0
     n_tot = 26400
     t = np.arange(n_tot, dtype=np.float32) / fs
     env = np.where(t < 0.035, np.sin(np.pi * t / 0.035), 0.0)
     dry = 0.65 * env * np.sin(2 * np.pi * 440.0 * t)
-    od = np.tanh(2.8 * dry) * 0.65
+    od = np.tanh(3.2 * dry) * 0.78
     d_samp = int(0.120 * fs)
     buf = np.zeros(n_tot, dtype=np.float32)
     chain = np.zeros(n_tot, dtype=np.float32)
     for n in range(n_tot):
         dl = buf[n - d_samp] if n >= d_samp else 0.0
-        buf[n] = np.clip(od[n] + 0.50 * dl, -1.0, 1.0)
-        chain[n] = 0.55 * od[n] + 0.45 * dl
+        buf[n] = np.clip(od[n] + 0.55 * dl, -1.0, 1.0)
+        chain[n] = np.clip(0.85 * od[n] + 0.55 * dl, -1.0, 1.0)
 
     upto = max(20, int(n_tot * min(1.0, p * 1.15)))
     step = 24
