@@ -55,7 +55,7 @@ def draw_chrome(d: ImageDraw.ImageDraw, scene_title: str, scene_sub: str, progre
 
 def draw_scope_frame(d: ImageDraw.ImageDraw, box, title: str, ymin: float, ymax: float, ylabel: str, xlabel: str):
     x0, y0, x1, y1 = box
-    d.rounded_rectangle([x0 - 12, y0 - 36, x1 + 14, y1 + 36], radius=8, fill=CARD, outline=BORDER, width=2)
+    d.rounded_rectangle([x0 - 62, y0 - 36, x1 + 14, y1 + 36], radius=8, fill=CARD, outline=BORDER, width=2)
     d.text((x0, y0 - 28), title, fill=DARK, font=F_TTL)
     d.rectangle(box, fill=(250, 251, 252), outline=SLATE, width=1)
     for k in range(5):
@@ -64,8 +64,8 @@ def draw_scope_frame(d: ImageDraw.ImageDraw, box, title: str, ymin: float, ymax:
         d.line([(gx, y0), (gx, y1)], fill=GRID, width=1)
         d.line([(x0, gy), (x1, gy)], fill=GRID, width=1)
         yv = ymin + (ymax - ymin) * k / 4
-        d.text((x0 - 46, gy - 7), f"{yv:.1f}", fill=SLATE, font=F_SM)
-    d.text((x0 - 46, y0 - 16), ylabel, fill=SLATE, font=F_SM)
+        d.text((x0 - 36, gy - 7), f"{yv:.1f}", fill=SLATE, font=F_SM)
+    d.text((x0 - 58, (y0 + y1) / 2 - 8), ylabel, fill=SLATE, font=F_SM)
     d.text(((x0 + x1) / 2 - 35, y1 + 10), xlabel, fill=SLATE, font=F_SM)
 
 
