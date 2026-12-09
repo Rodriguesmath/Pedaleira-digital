@@ -34,13 +34,13 @@
 \contentsline {section}{\numberline {5.3}Validação Funcional dos Algoritmos DSP (C++17, $f_s = 48\text { kHz}$)}{24}{section.5.3}%
 \contentsline {chapter}{\chapternumberline {6}Planejamento, Verificação e Gestão do Projeto}{29}{chapter.6}%
 \contentsline {section}{\numberline {6.1}Organização da Equipe e Cronograma}{29}{section.6.1}%
-\contentsline {section}{\numberline {6.2}Orçamento Estimado}{29}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Estratégia de Prototipagem Conceitual e Plano de Verificação}{30}{section.6.3}%
-\contentsline {section}{\numberline {6.4}Análise de Riscos Técnicos}{30}{section.6.4}%
-\contentsline {section}{\numberline {6.5}Repositório, Registro do Desenvolvimento e Checklist de Entrega}{30}{section.6.5}%
+\contentsline {section}{\numberline {6.2}Orçamento Estimado}{30}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Estratégia de Prototipagem Conceitual e Plano de Verificação}{31}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Análise de Riscos Técnicos}{31}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Repositório, Registro do Desenvolvimento e Checklist de Entrega}{32}{section.6.5}%
 \vspace {\cftbeforepartskip }
-\contentsline {chapter}{Refer\^encias}{33}{chapter*.11}%
+\contentsline {chapter}{Refer\^encias}{34}{chapter*.11}%
 \cftinsert {AAA}
 \renewcommand *{\cftappendixname }{ANEXO \space }
-\contentsline {part}{Anexos}{34}{section*.12}%
-\contentsline {appendix}{\chapternumberline {A}Diagramas Esquemáticos do Circuito Eletrônico}{35}{appendix.anexochapback.1}%
+\contentsline {part}{Anexos}{35}{section*.12}%
+\contentsline {appendix}{\chapternumberline {A}Diagramas Esquemáticos do Circuito Eletrônico}{36}{appendix.anexochapback.1}%

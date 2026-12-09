@@ -204,13 +204,13 @@ O sistema foi particionado em sete subsistemas modulares (`SS01..SS07`):
 
 | Subsistema | Função Principal | Componentes / Módulos | Responsável |
 | :--- | :--- | :--- | :--- |
-| **SS01 — Processamento DSP** | Motor `SAI1 DMA`, biblioteca expansível, mapeamento dinâmico e *crossfade*. | `STM32H723VG`, `DspEngine`, `DspOverdrive/EQ/Delay`, `DspCrossfade`. | [A definir] |
-| **SS02 — Web e MQTT** | Ponte UART (`CRC-8`), cliente MQTT e aplicação Web de configuração. | `ESP32 DevKit V1`, `R_UTX/R_URX` (`1 kΩ`), App Web + Broker MQTT. | [A definir] |
-| **SS03 — Interface Física** | Leitura das chaves configuráveis (`SW1..SW3`), chave Config (`SW4`) e LEDs. | `SW1..SW4` (`MTS-102`), LEDs `D2..D5`, resistores `330 Ω`. | [A definir] |
-| **SS04 — Codec de Áudio** | Amostragem e reconstrução em 24 bits / 48 kHz via I2S e I2C. | `U2 CS4272` (TSSOP-28 em adaptador) e filtros. | [A definir] |
-| **SS05 — Cadeia Analógica** | Buffer Hi-Z, driver diferencial com clamp ativo, receptor e filtro RC de saída. | `J2`, `J3`, `U1/U3 TL072`, clamp `Q5..Q10`, `D6/D7/D13/D14` (`1N4007`), `C5/R6`. | [A definir] |
-| **SS06 — Alimentação** | Entrada `12 V DC`, regulação `+5VA` (`CW7805`), referências e reset. | `J1`, `D1` (`1N4007`), `U5 CW7805`, `VREF_OP`, `ADC_BIAS`, `/RST`. | [A definir] |
-| **SS07 — PCB e Gabinete 3D** | Placa de circuito impresso dupla face (CNC) e gabinete mecânico 3D. | PCB `145 × 95 mm` (75 vias, 0 DRC) e malhas STL (`Gabinete_3D_Pedaleira_Digital_Imprimivel.stl`). | [A definir] |
+| **SS01 — Processamento DSP** | Motor `SAI1 DMA`, biblioteca expansível, mapeamento dinâmico e *crossfade*. | `STM32H723VG`, `DspEngine`, `DspOverdrive/EQ/Delay`, `DspCrossfade`. | João Paulo Fialho |
+| **SS02 — Web e MQTT** | Ponte UART (`CRC-8`), cliente MQTT e aplicação Web de configuração. | `ESP32 DevKit V1`, `R_UTX/R_URX` (`1 kΩ`), App Web + Broker MQTT. | João Paulo Fialho |
+| **SS03 — Interface Física** | Leitura das chaves configuráveis (`SW1..SW3`), chave Config (`SW4`) e LEDs. | `SW1..SW4` (`MTS-102`), LEDs `D2..D5`, resistores `330 Ω`. | Rodrigues Lima |
+| **SS04 — Codec de Áudio** | Amostragem e reconstrução em 24 bits / 48 kHz via I2S e I2C. | `U2 CS4272` (TSSOP-28 em adaptador) e filtros. | Rodrigues Lima |
+| **SS05 — Cadeia Analógica** | Buffer Hi-Z, driver diferencial com clamp ativo, receptor e filtro RC de saída. | `J2`, `J3`, `U1/U3 TL072`, clamp `Q5..Q10`, `D6/D7/D13/D14` (`1N4007`), `C5/R6`. | Rodrigues Lima; Arthur Ramalho (sim.) |
+| **SS06 — Alimentação** | Entrada `12 V DC`, regulação `+5VA` (`CW7805`), referências e reset. | `J1`, `D1` (`1N4007`), `U5 CW7805`, `VREF_OP`, `ADC_BIAS`, `/RST`. | Rodrigues Lima; Arthur Ramalho (sim.) |
+| **SS07 — PCB e Gabinete 3D** | Placa de circuito impresso dupla face (CNC) e gabinete mecânico 3D. | PCB `145 × 95 mm` (75 vias, 0 DRC) e malhas STL (`Gabinete_3D_Pedaleira_Digital_Imprimivel.stl`). | Isabelle Confessor (3D); Rodrigues Lima (PCB) |
 
 ---
 
@@ -315,15 +315,17 @@ A estimativa de custo unitário de referência do protótipo totaliza **R$ 427,5
 
 ## 23. Planejamento e Cronograma
 
-O cronograma é restrito às cinco etapas obrigatórias da disciplina (documentação de requisitos, esquemáticos/PCB, modelo 3D, simulações elétricas/DSP e relatório técnico ABNT):
+O cronograma executado contempla as cinco etapas obrigatórias da disciplina (documentação de requisitos, esquemáticos/PCB, modelo 3D, código/simulações elétricas e DSP, e relatório técnico ABNT), com início das atividades no **final de agosto de 2026** e encerramento em **dezembro de 2026**:
 
-| Etapa | Entregável | Descrição das Atividades Obrigatórias | Responsável | Estado |
+| Etapa | Entregável | Descrição das Atividades Obrigatórias | Responsável | Estado / Período |
 | :--- | :--- | :--- | :--- | :--- |
-| **Etapa 1** | Requisitos | Definição do problema, `RF01..RF07`, `RNF01..RNF06` e escopo. | [A definir] | [A preencher] |
-| **Etapa 2** | Esquemáticos e PCB | Esquemáticos KiCad (7 folhas, 0 ERC) e PCB CNC (`145 × 95 mm`, 75 vias, 0 DRC). | [A definir] | [A preencher] |
-| **Etapa 3** | Modelo 3D | Gabinete 3D paramétrico (`Gabinete_3D_Pedaleira_Digital_Imprimivel.stl`), montagem com PCB e vistas técnicas. | [A definir] | [A preencher] |
-| **Etapa 4** | Simulações | Simulações elétricas (SPICE/analíticas) e funcionais DSP (C++17, 48 kHz). | [A definir] | [A preencher] |
-| **Etapa 5** | Projeto ABNT | Consolidação do relatório técnico em `abnTeX2` (`main.tex`) e entrega final. | [A definir] | [A preencher] |
+| **Etapa 1** | Requisitos | Estruturação do repositório, definição do problema, `RF01..RF07`, `RNF01..RNF06` e escopo. | Equipe completa | Concluída (Fin. Ago–Out/26) |
+| **Etapa 2** | Esquemáticos e PCB | Esquemáticos KiCad (7 folhas, 0 ERC), BOM (92 itens) e PCB CNC (`145 × 95 mm`, 75 vias, 0 DRC). | Rodrigues Lima | Concluída (Out–Dez/26) |
+| **Etapa 3** | Modelo 3D | Gabinete 3D paramétrico (`Gabinete_3D_Pedaleira_Digital_Imprimivel.stl`), montagem com PCB e 4 vistas técnicas. | Isabelle Confessor | Concluída (Nov–Dez/26) |
+| **Etapa 4** | Código e Simulações | Firmware DSP C++17/`ESP32` e simulações elétricas (SPICE/analíticas) e funcionais DSP (48 kHz). | João Paulo Fialho; Arthur Ramalho | Concluída (Out–Dez/26) |
+| **Etapa 5** | Projeto ABNT | Consolidação do relatório técnico em `abnTeX2` (`main.tex`), revisão cruzada e entrega final. | Equipe completa | Concluída (Nov–Dez/26) |
+
+**Acompanhamento do cronograma:** As atividades iniciaram no final de agosto de 2026, com a criação da estrutura do repositório Git, incorporação das diretrizes da disciplina no início de setembro e conclusão da especificação de requisitos e arquitetura em outubro (*Milestone 1*, em 22/10/2026). Entre o final de outubro e meados de novembro, a equipe executou em paralelo o desenvolvimento do código DSP em C++17, da ponte `ESP32`/MQTT e dos testes unitários de host (25/10 a 12/11/2026) enquanto os esquemáticos evoluíam até a consolidação das 7 folhas com 0 ERC (12/11/2026). Entre o final de novembro e o início de dezembro, foram finalizados a PCB CNC dupla face (02/12/2026), o gabinete 3D paramétrico com montagem Case+PCB e vistas técnicas (24/11 a 03/12/2026), as 7 simulações elétricas/DSP com vídeo de integridade (12/11 a 04/12/2026) e a revisão integrada do relatório técnico ABNT e deste Documento de Requisitos (03/12 a 09/12/2026), cumprindo integralmente todas as etapas obrigatórias no prazo.
 
 ---
 
@@ -379,10 +381,10 @@ Matriz de riscos técnicos considerados no projeto conceitual e medidas adotadas
 
 | Integrante | Responsabilidades Principais | Subsistemas |
 | :--- | :--- | :--- |
-| **Arthur Ramalho Souza Alves** | [A preencher pela equipe] | [A definir] |
-| **Isabelle Lavínia dos Anjos Confessor** | [A preencher pela equipe] | [A definir] |
-| **João Paulo Carneiro Fialho** | [A preencher pela equipe] | [A definir] |
-| **Rodrigues Matheus Lima** | [A preencher pela equipe] | [A definir] |
+| **Arthur Ramalho Souza Alves** | Simulações elétricas (SPICE/analíticas: clamp, Bode `TL072`, regulação `CW7805` e buffer Hi-Z), validação numérica DSP (48 kHz) e vídeo técnico de integridade. | `SS05`, `SS06` (sim.), `SS01` (val. DSP) |
+| **Isabelle Lavínia dos Anjos Confessor** | Modelagem 3D paramétrica do gabinete imprimível (`.stl`), montagem integrada Case+PCB, conferência de furos/recortes e geração das vistas técnicas 3D. | `SS07` (Gabinete 3D) |
+| **João Paulo Carneiro Fialho** | Desenvolvimento do código-fonte e firmware DSP em C++17 (`STM32H723VG`, motor `SAI/DMA`, efeitos e *crossfade*), ponte UART `CRC-8`/MQTT (`ESP32`) e suíte de testes de host. | `SS01`, `SS02` |
+| **Rodrigues Matheus Lima** | Projeto dos esquemáticos elétricos no KiCad 10 (7 folhas, 0 ERC), lista de materiais (BOM), roteamento da PCB CNC (0 DRC) e consolidação documental ABNT. | `SS03`, `SS04`, `SS05`, `SS06`, `SS07` (PCB) |
 
 ---
 
@@ -405,7 +407,7 @@ Pedaleira-digital/
 
 ## 29. Registro do Desenvolvimento
 
-[A preencher pela equipe com o resumo de contribuições individuais e status final de cada entregável obrigatório]. Conforme o escopo definido, a validação do projeto é integralmente conduzida por revisão de esquemáticos, projeto de PCB, modelagem 3D e simulações elétricas/DSP, sem execução de ensaios em bancada:
+As atividades foram conduzidas de forma incremental desde o final de agosto até dezembro de 2026, com histórico rastreável no repositório Git e divisão de responsabilidades por frente técnica: **Rodrigues Matheus Lima** concentrou-se nos esquemáticos elétricos (KiCad 10, 7 folhas, 0 ERC), na BOM (92 itens) e no roteamento da PCB CNC (0 DRC); **João Paulo Carneiro Fialho** desenvolveu o código-fonte do firmware DSP em C++17 (`STM32H723VG`), a ponte UART `CRC-8`/MQTT (`ESP32`) e os testes automatizados de host; **Arthur Ramalho Souza Alves** conduziu as simulações elétricas (SPICE/analíticas), as validações numéricas DSP a 48 kHz e o vídeo técnico de integridade; e **Isabelle Lavínia dos Anjos Confessor** realizou a modelagem 3D paramétrica do gabinete imprimível (`.stl`), a conferência mecânica Case+PCB e as vistas técnicas 3D. Todos os cinco entregáveis obrigatórios encontram-se concluídos e sincronizados na revisão `v1.2.0`. Conforme o escopo definido, a validação do projeto é integralmente conduzida por revisão de esquemáticos, projeto de PCB, modelagem 3D e simulações elétricas/DSP, sem execução de ensaios em bancada:
 
 - **Esquemáticos KiCad 10**: **7 folhas** consolidadas com **92 componentes** e **0 violações ERC** (alimentação `CW7805` e referências, entrada analógica com clamp ativo `Q5..Q10` e `D6/D7/D13/D14 = 1N4007`, codec `CS4272`, estágio de saída `U1B` + RC 2ª ordem + `C5`/`R6` -> `J3`, `STM32H723VG`, interface UART com `ESP32` via `R_UTX/R_URX` `1 kΩ`, e chaves `SW1..SW4` com LEDs `D2..D5`).
 - **Projeto de PCB CNC**: Placa dupla face (`145 × 95 mm`) para fresagem em CNC Bungard CCD, com 100% de roteamento concluído (**75 vias passantes**, **0 violações de DRC**, 250 pinos conferidos) e furação compatível com os *standoffs* M3 ($\pm 64, \pm 38\text{ mm}$) do gabinete.
@@ -458,7 +460,7 @@ Verificação integral dos 23 critérios obrigatórios da Seção 32 do Roteiro 
 - [x] **16. Os datasheets foram consultados?** Sim — Seção 18.
 - [x] **17. Existe uma estimativa de custo?** Sim — Seção 22 (R$ 427,50).
 - [x] **18. Existe um cronograma?** Sim — Seção 23 (Etapas 1–5).
-- [ ] **19. Existem responsáveis pelas atividades?** Pend. — Seções 15, 23 e 27 (placeholders).
+- [x] **19. Existem responsáveis pelas atividades?** Sim — Seções 15, 23 e 27.
 - [x] **20. Existe uma estratégia de prototipagem?** Sim — Seção 24 (`E1`, `E2`, `E3`).
 - [x] **21. Existe um plano de verificação?** Sim — Seção 25 (`VER-RF01..VER-RNF01`).
 - [x] **22. Os principais riscos foram identificados?** Sim — Seção 26 (`R01..R06`).
