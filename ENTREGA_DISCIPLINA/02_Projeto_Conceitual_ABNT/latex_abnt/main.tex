@@ -177,7 +177,7 @@ A Tabela~\ref{tab:publico} apresenta os perfis de usuários contemplados.
     \textbf{Perfil} & \textbf{Necessidade Principal} & \textbf{Cenário de Uso} \\
     \midrule
     Músico Instrumentista & Alternar timbres com resposta imediata e reconfigurar efeitos conforme o repertório. & Seleciona efeitos e parâmetros no app Web, habilita \texttt{SW4} (Config) para sincronizar e aciona os efeitos em \texttt{SW1..SW3}. \\
-    Estudante / Pesquisador & Plataforma aberta para programar novos algoritmos DSP em C++17 e ensaiar em bancada. & Adiciona novos efeitos à biblioteca, depura via ST-LINK e mede sinais nos pontos \texttt{TP1..TP11}. \\
+    Estudante / Pesquisador & Plataforma aberta para programar novos algoritmos DSP em C++17 e ensaiar em bancada. & Adiciona novos efeitos à biblioteca, depura via ST-LINK e mede sinais nos pontos de inspeção dos nós principais de alimentação e áudio. \\
     Técnico / Operador & Ajustar ganho, equalização e delay à distância durante ensaios. & Envia ajustes pela interface Web/MQTT sem interromper a execução do instrumentista. \\
     \bottomrule
   \end{tabularx}
@@ -191,8 +191,8 @@ A Tabela~\ref{tab:publico} apresenta os perfis de usuários contemplados.
 \begin{enumerate}
   \item \textbf{Modelar a biblioteca modular de efeitos DSP} em C++17 (\textit{Overdrive}, Equalizador de 3 bandas, \textit{Delay} e \textit{Crossfade anti-pop}), de modo a adicionar novos efeitos no código sem alterar o motor de áudio.
   \item \textbf{Especificar o mapeamento configurável de $N$ efeitos em $N$ chaves}, adotando no protótipo 3 chaves de efeito (\texttt{SW1..SW3}) e 1 chave de Modo de Configuração (\texttt{SW4}).
-  \item \textbf{Estruturar a ponte de controle Web/MQTT} entre aplicação externa, \texttt{ESP32} e \texttt{STM32H723VG} via UART isolada com quadro binário e CRC-8.
-  \item \textbf{Dimensionar e simular a infraestrutura elétrica de suporte} (entrada Hi-Z \texttt{TL072}, codec \texttt{CS4272} 24~bits/48~kHz, proteção ativa do ADC e filtro RC de saída).
+  \item \textbf{Estruturar a ponte de controle Web/MQTT} entre aplicação externa, \texttt{ESP32} e \texttt{STM32H723VG} via UART com resistores limitadores de $1\text{ k}\Omega$, quadro binário e CRC-8.
+  \item \textbf{Dimensionar e simular a infraestrutura elétrica de suporte} (entrada Hi-Z \texttt{TL072}, codec \texttt{CS4272} 24~bits/48~kHz, proteção do ADC por clamp e filtro RC de saída).
   \item \textbf{Desenvolver o modelo 3D do gabinete} para impressão FDM e consolidar esquemáticos no KiCad sem erros ERC.
 \end{enumerate}
 
@@ -212,7 +212,7 @@ A Tabela~\ref{tab:rf} especifica os sete requisitos funcionais do sistema.
     \textbf{RF02} & \textbf{Mapeamento Dinâmico e Chaves} & Arquitetura escalável para $N$ efeitos/$N$ chaves; protótipo lê 4 chaves \texttt{MTS-102} (debounce 20~ms): \texttt{SW1..SW3} acionam efeitos atribuídos e \texttt{SW4} ativa Modo Config, com LEDs \texttt{D2..D5}. & Essencial & Alternância determinística ativo/\textit{bypass} em \texttt{SW1..SW3} e sinalização de Config em \texttt{SW4}/\texttt{D5}. \\
     \textbf{RF03} & \textbf{App Web e MQTT} & Selecionar os efeitos atribuídos a cada chave e ajustar seus parâmetros por aplicação Web via broker MQTT e \texttt{ESP32}. & Alta & Atualização de parâmetros e reatribuição de chaves em até 200~ms em rede local. \\
     \textbf{RF04} & \textbf{Ponte UART Inter-MCU} & Comunicação \texttt{ESP32 <-> STM32} a 115.200~bps via resistores limitadores (\texttt{1 k}$\Omega$) com quadro \texttt{[0xAA, 0x55, CMD, LEN, PAYLOAD, CRC8]}. & Alta & Perda $< 0{,}1\%$ em 1.000 quadros e zero corrupção aceita. \\
-    \textbf{RF05} & \textbf{Entrada Hi-Z e ADC} & Captar sinal do instrumento em \texttt{J2} via buffer Hi-Z ($1\text{ M}\Omega$, \texttt{TL072}), proteção ativa do ADC e conversão no \texttt{CS4272} (24b/48k). & Essencial & Linearidade de $100\text{ mV}_{\text{pp}}$ a $2\text{ V}_{\text{pp}}$; excursão contida nos limites do codec. \\
+    \textbf{RF05} & \textbf{Entrada Hi-Z e ADC} & Captar sinal do instrumento em \texttt{J2} via buffer Hi-Z ($1\text{ M}\Omega$, \texttt{TL072}), proteção do ADC por clamp e conversão no \texttt{CS4272} (24b/48k). & Essencial & Linearidade de $100\text{ mV}_{\text{pp}}$ a $2\text{ V}_{\text{pp}}$; excursão contida nos limites do codec. \\
     \textbf{RF06} & \textbf{Reconstrução D/A e Saída} & Enviar amostras via \texttt{SAI1 TX DMA} ao DAC do \texttt{CS4272}, recombinar em \texttt{U1B}, filtrar (RC 2ª ordem) e entregar em \texttt{J3}. & Essencial & Áudio contínuo (20~Hz--20~kHz) e $\text{THD} < 0{,}05\%$ em \textit{bypass}. \\
     \textbf{RF07} & \textbf{Crossfade Anti-Pop} & Rampa de \textit{crossfade} de potência constante ($\cos/\sin$) nas comutações DSP e acoplamento AC controlado em \texttt{J3}. & Alta & Atenuação de degrau $\ge 45\text{ dB}$ ($-47{,}0\text{ dB}$ simulado). \\
     \bottomrule
@@ -231,7 +231,7 @@ A Tabela~\ref{tab:rnf} define os requisitos não funcionais e suas métricas.
     \midrule
     \textbf{RNF01} & \textbf{Latência Total} & Atraso ponta a ponta (\texttt{J2 -> J3}) imperceptível ao vivo. & $\le 10{,}0\text{ ms}$ (nominal $4\text{ a }7\text{ ms}$). & Tempo Real \\
     \textbf{RNF02} & \textbf{Fidelidade de Áudio} & Conversão 24~bits/48~kHz e aritmética \texttt{float32} na FPU. & Faixa dinâmica $> 95\text{ dB}$; 20~Hz--20~kHz ($\pm 0{,}5\text{ dB}$). & Qualidade \\
-    \textbf{RNF03} & \textbf{Desacoplamento Áudio/Rede} & Falhas de Wi-Fi/MQTT ou do \texttt{ESP32} não travam o áudio nem causam retorno elétrico. & \texttt{0} interrupções de áudio; isolação UART e proteção de \texttt{+5VA}. & Robustez \\
+    \textbf{RNF03} & \textbf{Desacoplamento Áudio/Rede} & Falhas de Wi-Fi/MQTT ou do \texttt{ESP32} não travam o áudio nem causam retorno elétrico. & \texttt{0} interrupções de áudio; proteção UART com resistores limitadores (\texttt{1 k}$\Omega$) e proteção de \texttt{+5VA}. & Robustez \\
     \textbf{RNF04} & \textbf{Supressão de Ruído} & Partida, desligamento e troca de efeitos sem estalos ou zumbido. & Pop físico $< 5\text{ mV}$; ruído $< -80\text{ dBV}$. & Acústica \\
     \textbf{RNF05} & \textbf{Viabilidade Acadêmica} & Projeto em PCB dupla face (CNC) com módulos comerciais e componentes THT. & Custo unitário estimado $\le \text{R\$ } 520{,}00$. & Custo \\
     \textbf{RNF06} & \textbf{Escalabilidade e Uso} & Arquitetura pronta para expandir efeitos/chaves e sincronismo ágil. & Debounce 20~ms; Web/MQTT $\rightarrow$ DSP $\le 200\text{ ms}$. & Usabilidade \\
@@ -245,7 +245,7 @@ A Tabela~\ref{tab:rnf} define os requisitos não funcionais e suas métricas.
   \item \textbf{Núcleo DSP Configurável}: Firmware C++17 na \texttt{WeAct STM32H723VG} com \texttt{SAI1 DMA} duplo, biblioteca modular (\textit{Overdrive}, EQ 3 bandas, \textit{Delay}, extensível no código), mapeamento configurável de efeitos às chaves e \textit{crossfade anti-pop}.
   \item \textbf{Ponte IoT e Aplicação Web/MQTT}: Firmware \texttt{ESP32} conectado a broker MQTT sobre Wi-Fi, que recebe seleção de efeitos, atribuição de chaves e parâmetros de uma aplicação Web e os envia à \texttt{STM32} via UART (CRC-8).
   \item \textbf{Interface Física de Protótipo}: Quatro chaves \texttt{MTS-102} (\texttt{SW1..SW3} para os efeitos atribuídos e \texttt{SW4} para o Modo de Configuração) com quatro LEDs indicadores (\texttt{D2..D5}).
-  \item \textbf{Infraestrutura Analógica e Proteções}: Entrada P10 Hi-Z (\texttt{TL072}), codec \texttt{CS4272} com proteção ativa do ADC, saída filtrada e regulação linear \texttt{CW7805} para $+5\text{ VA}$.
+  \item \textbf{Infraestrutura Analógica e Proteções}: Entrada P10 Hi-Z (\texttt{TL072}), codec \texttt{CS4272} com proteção do ADC por clamp, saída filtrada e regulação linear \texttt{CW7805} para $+5\text{ VA}$.
   \item \textbf{Projeto 3D, PCB e Esquemáticos}: Gabinete paramétrico para impressão FDM, placa de circuito impresso dupla face ($145 \times 95\text{ mm}$) e 7 folhas esquemáticas no KiCad.
 \end{itemize}
 
@@ -367,7 +367,7 @@ O sistema foi particionado em sete subsistemas modulares (Tabela~\ref{tab:subsis
     \textbf{SS02 -- Web e MQTT} & Ponte UART (\texttt{CRC-8}), cliente MQTT e aplicação Web de configuração. & \texttt{ESP32 DevKit V1}, \texttt{R\_UTX/R\_URX}, App Web + Broker MQTT. & {[A definir]} \\
     \textbf{SS03 -- Interface Física} & Leitura das chaves configuráveis (\texttt{SW1..SW3}), chave Config (\texttt{SW4}) e LEDs. & \texttt{SW1..SW4} (\texttt{MTS-102}), LEDs \texttt{D2..D5}, resistores $330\text{ }\Omega$. & {[A definir]} \\
     \textbf{SS04 -- Codec de Áudio} & Amostragem e reconstrução em 24~bits / 48~kHz via I2S e I2C. & \texttt{U2 CS4272} (TSSOP-28 em adaptador) e filtros. & {[A definir]} \\
-    \textbf{SS05 -- Cadeia Analógica} & Buffer Hi-Z, driver diferencial com clamp ativo e filtro RC de saída. & \texttt{J2}, \texttt{J3}, \texttt{U1/U3 TL072}, clamp \texttt{Q5..Q10}. & {[A definir]} \\
+    \textbf{SS05 -- Cadeia Analógica} & Buffer Hi-Z, driver diferencial com clamp por diodos e filtro RC de saída. & \texttt{J2}, \texttt{J3}, \texttt{U1/U3 TL072}, clamp \texttt{1N4007} (\texttt{D6, D7, D13, D14}). & {[A definir]} \\
     \textbf{SS06 -- Alimentação} & Entrada \texttt{12 V DC}, regulação \texttt{+5VA} (\texttt{CW7805}), referências e reset. & \texttt{J1}, \texttt{D1}, \texttt{U5 CW7805}, \texttt{VREF\_OP}, \texttt{ADC\_BIAS}, \texttt{/RST}. & {[A definir]} \\
     \textbf{SS07 -- PCB e Gabinete 3D} & Placa de circuito impresso dupla face (CNC) e gabinete mecânico 3D. & PCB $145\times 95\text{ mm}$ (75 vias) e malhas STL. & {[A definir]} \\
     \bottomrule
@@ -390,7 +390,7 @@ A lista de materiais consolidada no KiCad soma \textbf{92 componentes} (Tabela~\
     \textbf{Amp-Ops} & \texttt{U1, U3 (TL072)} & 2 & Buffer Hi-Z e estágio diferencial & DIP-8 & Em posse \\
     \textbf{Regulador} & \texttt{U5 (CW7805)} & 1 & Trilho analógico \texttt{+5VA} do codec & TO-220 & Em posse \\
     \textbf{Chaves/LEDs} & \texttt{SW1..4 (MTS-102)}, \texttt{D2..5} & 8 & 3 efeitos + 1 Modo Config + LEDs & THT & Adquirir \\
-    \textbf{Discretos} & \texttt{Q5..10}, \texttt{1N4007}, \texttt{J2/J3}, \texttt{R}, \texttt{C} & 78 & Clamp ativo do ADC, acoplamento UART (\texttt{1 k}$\Omega$) e filtros RC & THT / Axial & Adquirir \\
+    \textbf{Discretos} & \texttt{1N4007} (\texttt{D1, D6, D7, D13, D14}), \texttt{J2/J3}, \texttt{R}, \texttt{C} & 78 & Clamp do ADC por diodos, acoplamento UART (\texttt{1 k}$\Omega$) e filtros RC & THT / Axial & Adquirir \\
     \bottomrule
   \end{tabularx}
   \fonte{Elaborado pelos autores (2026).}
@@ -448,7 +448,7 @@ O sistema coordena dois fluxos principais sobre uma alimentação segmentada:
 % ------------------------------------------------------------------------------
 
 \section{Especificação Mecânica e Modelagem Paramétrica}
-O gabinete paramétrico (\texttt{pedaleira\_gabinete\_3d.stl}, dimensões externas $180{,}0 \times 120{,}0 \times 55{,}0\text{ mm}$, parede $3{,}0\text{ mm}$) foi projetado para abrigar a PCB do protótipo ($145 \times 95\text{ mm}$) e ser impresso em FDM (PETG ou ABS, camada $0{,}20\text{ mm}$, preenchimento 25\%--30\%, sem suportes). A Tabela~\ref{tab:mapeamento_3d} lista as coordenadas dos controles e conectores.
+O gabinete paramétrico (\texttt{Gabinete\_3D\_Pedaleira\_Digital\_Imprimivel.stl}, dimensões externas $180{,}0 \times 120{,}0 \times 55{,}0\text{ mm}$, parede $3{,}0\text{ mm}$) foi projetado para abrigar a PCB do protótipo ($145 \times 95\text{ mm}$) e ser impresso em FDM (PETG ou ABS, camada $0{,}20\text{ mm}$, preenchimento 25\%--30\%, sem suportes). A Tabela~\ref{tab:mapeamento_3d} lista as coordenadas dos controles e conectores.
 \begin{table}[htbp]\centering\caption{Mapeamento geométrico dos controles e conectores no gabinete 3D.}\label{tab:mapeamento_3d}
   \footnotesize
   \begin{tabularx}{\textwidth}{L{1.8cm}L{2.8cm}L{3.5cm}L{3.6cm}Y}
@@ -461,7 +461,7 @@ O gabinete paramétrico (\texttt{pedaleira\_gabinete\_3d.stl}, dimensões extern
     \texttt{SW4}+\texttt{D5} & MTS-102 + LED & \textbf{Modo Config (Web/ESP32)} & $X = +57{,}0$, $Y = -20{,}0 / +6{,}0$ & $\varnothing 6{,}5$ / $\varnothing 5{,}2\text{ mm}$ \\
     \texttt{J1} & Jack Barrel & Entrada 12~V DC & $X = -45{,}0, Y = +60{,}0, Z = 24{,}0$ & $\varnothing 11{,}0\text{ mm}$ \\
     \texttt{J2 / J3} & Jacks P10 Mono & \texttt{IN P10} / \texttt{OUT P10} & $X = \pm 90{,}0, Y = 0{,}0, Z = 26{,}0$ & $\varnothing 10{,}5\text{ mm}$ \\
-    \texttt{USB1/2} & Recortes USB & \texttt{STM32} / \texttt{ESP32} & $X = 0{,}0 / +45{,}0, Y = +60{,}0, Z = 24{,}0$ & $13{,}0 \times 8{,}0\text{ mm}$ \\
+    \texttt{USB1/2} & Recortes USB & \texttt{STM32} / \texttt{ESP32} & $X = 0{,}0 / +45{,}0, Y = +60{,}0, Z = 24{,}0$ & $12{,}0 \times 6{,}5\text{ mm}$ \\
     \bottomrule
   \end{tabularx}
   \fonte{Elaborado pelos autores (2026).}
@@ -501,7 +501,7 @@ Antes da montagem física, o caminho analógico de áudio e os algoritmos DSP do
     \toprule
     \textbf{\#} & \textbf{Figura} & \textbf{Domínio} & \textbf{Escopo de Verificação} \\
     \midrule
-    1 & Figura~\ref{fig:sim2} & SPICE (\texttt{ngspice}) & Clamp ativo do ADC (\texttt{Q5..Q10}), cantos PVT (0--70\textdegree{}C) e THD. \\
+    1 & Figura~\ref{fig:sim2} & SPICE (\texttt{ngspice}) & Clamp ativo do ADC (\texttt{Q5..Q10}, variante SPICE; no Anexo~A usa-se clamp por diodos \texttt{1N4007} \texttt{D6, D7, D13, D14}), cantos PVT (0--70\textdegree{}C) e THD. \\
     2 & Figura~\ref{fig:sim4} & SPICE (\texttt{ngspice}) & Resposta em frequência (Bode) e \textit{headroom} da cadeia \texttt{TL072}. \\
     3 & Figura~\ref{fig:sim_reg} & Analítico / Elétrico & Regulação \texttt{CW7805} (\texttt{+5VA}), degrau de $65\text{ mA}$ e referências \texttt{VREF\_OP}/\texttt{ADC\_BIAS}. \\
     4 & Figura~\ref{fig:sim_hiz} & Analítico / Elétrico & Casamento de impedância do buffer Hi-Z (\texttt{U1A}, $1\text{ M}\Omega$) com captador passivo de guitarra. \\
@@ -516,7 +516,7 @@ Antes da montagem física, o caminho analógico de áudio e os algoritmos DSP do
 \section{Validação Elétrica da Cadeia Analógica e Proteções (SPICE)}
 Os ensaios em \texttt{ngspice} verificaram a resposta dos estágios analógicos do protótipo:
 \begin{itemize}
-  \item \textbf{Clamp Ativo do ADC (Figura~\ref{fig:sim2})}: O clamp compensado por $V_{be}$ mantém \texttt{AINA+/-} dentro de $[+0{,}30\text{ V}, +4{,}99\text{ V}]$ em 0--70\textdegree{}C, com $0{,}000\text{ mA}$ de retorno em \texttt{+5VA} e $\text{THD} = 0{,}00088\%$ a $0\text{ dBFS}$.
+  \item \textbf{Clamp Ativo do ADC (Figura~\ref{fig:sim2})}: Na variante simulada em SPICE (com transistores \texttt{Q5..Q10}; no esquemático MVP do Anexo~A simplificada para clamp por diodos \texttt{1N4007} \texttt{D6, D7, D13, D14}), o clamp compensado por $V_{be}$ mantém \texttt{AINA+/-} dentro de $[+0{,}30\text{ V}, +4{,}99\text{ V}]$ em 0--70\textdegree{}C, com $0{,}000\text{ mA}$ de retorno em \texttt{+5VA} e $\text{THD} = 0{,}00088\%$ a $0\text{ dBFS}$.
   \item \textbf{Resposta em Frequência e Headroom (Figura~\ref{fig:sim4})}: Resposta plana de 100~Hz a 10~kHz e excursão interna dentro de $[3{,}85\text{ V}, 6{,}65\text{ V}]$ com fonte a $10{,}5\text{ V}$ (margem de $3{,}85\text{ V}$).
   \item \textbf{Regulação Linear e Referências Analógicas (Figura~\ref{fig:sim_reg})}: Com entrada de $12{,}0\text{ V}$ via \texttt{D1} (\texttt{1N4007}), \texttt{+RAW} estabiliza em $11{,}25\text{ V}$ e o regulador \texttt{CW7805} mantém \texttt{+5VA} em $5{,}00\text{ V}$ com queda de apenas $1{,}95\text{ mV}$ no degrau de $65\text{ mA}$ do \texttt{CS4272}. Os divisores filtrados atingem \texttt{VREF\_OP} $= 5{,}625\text{ V}$ ($\tau = 517\text{ ms}$) e \texttt{ADC\_BIAS} $= 2{,}400\text{ V}$ ($\tau = 624\text{ ms}$).
   \item \textbf{Casamento de Impedância Hi-Z com Captador Passivo (Figura~\ref{fig:sim_hiz})}: Modelando um captador passivo típico ($R_s = 6{,}5\text{ k}\Omega$, $L_s = 2{,}5\text{ H}$, $C_{\text{tot}} = 600\text{ pF}$), o buffer de entrada \texttt{U1A} (\texttt{TL072}, $Z_{\text{in}} = 1\text{ M}\Omega$) preserva o pico de ressonância natural em $\approx 4{,}1\text{ kHz}$ e a resposta plana até a faixa de brilho, evitando a atenuação de agudos superior a $6\text{ dB}$ observada sob carga de baixa impedância ($10\text{ k}\Omega$).
@@ -605,7 +605,7 @@ A Tabela~\ref{tab:orcamento} apresenta a estimativa de custo unitário de refer�
     5 & Fonte \texttt{12 V DC / 1,5 A} + Conector \texttt{J1} & 1 & 38,00 & 38,00 & Varejo BR \\
     6 & Chaves \texttt{MTS-102} (\texttt{SW1..4}) + LEDs (\texttt{D2..5}) & 4 cj. & 6,00 & 24,00 & Loja local \\
     7 & Conectores P10 (\texttt{J2, J3}) e Borne 12~V & 1 kit & 15,00 & 15,00 & Loja local \\
-    8 & Transistores (\texttt{Q5..10}), Diodos (\texttt{1N4007}) e Resistores/Capacitores & 1 kit & 45,00 & 45,00 & Varejo BR \\
+    8 & Diodos (\texttt{1N4007}: \texttt{D1, D6, D7, D13, D14}) e Resistores/Capacitores & 1 kit & 45,00 & 45,00 & Varejo BR \\
     9 & Placa FR4 Virgem ($145 \times 95\text{ mm}$) + Soquetes & 1 kit & 24,00 & 24,00 & Lab. IFPB / Local \\
     \midrule
     \textbf{--} & \textbf{Custo Total Unitário Estimado} & \textbf{--} & \textbf{--} & \textbf{427,50} & \textbf{Resumo} \\
@@ -657,7 +657,7 @@ O escopo obrigatório desta disciplina concentra-se na validação por projeto, 
     \textbf{VER-RF02} & \texttt{RF02} & Revisão de esquemático/PCB (\texttt{SW1..4} e \texttt{D2..5}) e CAD 3D. & Anexo A e Figura~\ref{fig:render3}. & 0 ERC, 0 DRC e furos alinhados. \\
     \textbf{VER-RF03} & \texttt{RF03} & Validação de arquitetura Web/MQTT e protocolo de controle. & Figura~\ref{fig:arquitetura} e código-fonte. & Separação áudio vs. controle IoT. \\
     \textbf{VER-RF04} & \texttt{RF04} & Verificação do protocolo UART binário com \texttt{CRC-8}. & Firmware e revisão de interface. & Quadros validados sem corrupção. \\
-    \textbf{VER-RF05} & \texttt{RF05} & Simulação SPICE do clamp ativo (\texttt{Q5..Q10}) e buffer Hi-Z. & Figuras~\ref{fig:sim2} e~\ref{fig:sim_hiz}. & \texttt{AIN} em $[+0{,}30, +4{,}99]\text{ V}$; $Z_{\text{in}}=1\text{ M}\Omega$. \\
+    \textbf{VER-RF05} & \texttt{RF05} & Simulação SPICE do clamp ativo (\texttt{Q5..Q10}; no Anexo~A usa-se \texttt{1N4007} \texttt{D6/D7/D13/D14}) e buffer Hi-Z. & Figuras~\ref{fig:sim2} e~\ref{fig:sim_hiz}. & \texttt{AIN} em $[+0{,}30, +4{,}99]\text{ V}$; $Z_{\text{in}}=1\text{ M}\Omega$. \\
     \textbf{VER-RF06} & \texttt{RF06} & Simulação Bode \texttt{TL072} e regulação \texttt{CW7805}. & Figuras~\ref{fig:sim4} e~\ref{fig:sim_reg}. & Plana 100~Hz--10~kHz; $+5{,}00\text{ V}$. \\
     \textbf{VER-RF07} & \texttt{RF07} & Simulação do \textit{crossfade} de potência constante ($\cos/\sin$). & Figura~\ref{fig:sim6}. & Atenuação de degrau $\ge 45\text{ dB}$. \\
     \textbf{VER-RNF01} & \texttt{RNF01} & Análise de orçamento de blocos DMA (32--64 amostras @ 48~kHz). & Capítulo 3 e biblioteca DSP. & Latência teórica $\le 10{,}0\text{ ms}$. \\
@@ -678,7 +678,7 @@ A Tabela~\ref{tab:riscos} resume os principais riscos técnicos considerados no 
     \midrule
     \texttt{R01} & Latência $> 10\text{ ms}$ ou \textit{overrun} de DMA & Média / Baixa & Mitigado & Blocos de 32--64 amostras, compilação \texttt{-O3} e FPU Cortex-M7. \\
     \texttt{R02} & Dessincronia entre Web/MQTT e chaves & Média / Média & Mitigado & Quadros UART com \texttt{CRC-8} e chave \texttt{SW4} dedicada ao Modo Config. \\
-    \texttt{R03} & Sobretensão ou retorno elétrico no codec & Alta / Média & Mitigado SPICE & Clamp ativo $V_{be}$ (\texttt{Q5..Q10}), resistores UART \texttt{1 k}$\Omega$ e \texttt{+5VA} dedicado. \\
+    \texttt{R03} & Sobretensão ou retorno elétrico no codec & Alta / Média & Mitigado SPICE & Clamp por diodos \texttt{1N4007} (\texttt{D6, D7, D13, D14}) no Anexo~A (variante ativa \texttt{Q5..Q10} validada em SPICE), resistores UART \texttt{1 k}$\Omega$ e \texttt{+5VA} dedicado. \\
     \texttt{R04} & Perda de agudos com captador passivo & Média / Alta & Mitigado & Buffer JFET Hi-Z (\texttt{U1A TL072}, $1\text{ M}\Omega$) preservando ressonância em $4{,}1\text{ kHz}$. \\
     \texttt{R05} & Estalos audíveis na troca de efeitos & Alta / Alta & Mitigado DSP & \textit{Crossfade} de potência constante ($\cos/\sin$, atenuação de $47{,}0\text{ dB}$). \\
     \texttt{R06} & Incompatibilidade mecânica PCB vs. gabinete & Alta / Média & Mitigado CAD & Furação unificada ($\pm 64, \pm 38\text{ mm}$) e conferência 3D de todos os recortes. \\
@@ -750,7 +750,7 @@ A Tabela~\ref{tab:checklist} verifica os 23 critérios da Seção 32 do Roteiro 
 \partanexos
 
 \chapter{Diagramas Esquemáticos do Circuito Eletrônico}
-Este anexo reúne as 7 folhas esquemáticas do protótipo geradas no KiCad 10 com zero violações ERC. O conjunto inclui alimentação (\texttt{CW7805}) e referências, estágio analógico de entrada com clamp ativo do ADC, codec \texttt{CS4272}, estágio de saída, \texttt{STM32H723VG}, interface UART com o módulo \texttt{ESP32} e chaves físicas com LEDs.
+Este anexo reúne as 7 folhas esquemáticas do protótipo geradas no KiCad 10 com zero violações ERC. O conjunto inclui alimentação (\texttt{CW7805}) e referências, estágio analógico de entrada com clamp por diodos \texttt{1N4007} (\texttt{D6, D7, D13, D14}) do ADC, codec \texttt{CS4272}, estágio de saída, \texttt{STM32H723VG}, interface UART com o módulo \texttt{ESP32} e chaves físicas com LEDs.
 
 \includepdf[pages=-,pagecommand={\thispagestyle{abntheadings}}]{figuras/pedaleira_prototipo_esquematico.pdf}
 
